@@ -1,0 +1,164 @@
+{
+  "lu_le": "2026-12-03T20:15:39.245Z",
+  "resume": [
+    {
+      "categorie": "Salons textuels",
+      "salons": []
+    },
+    {
+      "categorie": "Salons vocaux",
+      "salons": [
+        {
+          "nom": "Général",
+          "type": "vocal"
+        }
+      ]
+    },
+    {
+      "categorie": "📥 Accueil",
+      "salons": [
+        {
+          "nom": "bienvenue",
+          "type": "texte",
+          "sujet": "Commence ici : lis les règles et choisis ton rôle"
+        },
+        {
+          "nom": "règles",
+          "type": "texte",
+          "sujet": "Les règles du serveur"
+        },
+        {
+          "nom": "présentations",
+          "type": "texte",
+          "sujet": "Présente-toi : qui tu es, ce qui t'intéresse"
+        }
+      ]
+    },
+    {
+      "categorie": "📢 Général",
+      "salons": [
+        {
+          "nom": "général",
+          "type": "texte",
+          "sujet": "Discussion libre"
+        },
+        {
+          "nom": "annonces",
+          "type": "texte",
+          "sujet": "Nouveautés et versions à tester"
+        },
+        {
+          "nom": "liens-utiles",
+          "type": "texte",
+          "sujet": "Liens, docs et ressources"
+        }
+      ]
+    },
+    {
+      "categorie": "🎮 Tests & avis",
+      "salons": [
+        {
+          "nom": "à-tester",
+          "type": "forum",
+          "sujet": "Un post par projet : résumé, versions à tester et avis"
+        },
+        {
+          "nom": "avis-et-retours",
+          "type": "texte",
+          "sujet": "Ton ressenti sur ce que tu as testé"
+        },
+        {
+          "nom": "bugs",
+          "type": "texte",
+          "sujet": "Un bug ? Dis quoi, où, et comment le reproduire (capture bienvenue)"
+        },
+        {
+          "nom": "idées",
+          "type": "texte",
+          "sujet": "Propositions de fonctionnalités et d'améliorations"
+        }
+      ]
+    },
+    {
+      "categorie": "🛠️ Atelier",
+      "salons": [
+        {
+          "nom": "dev",
+          "type": "texte",
+          "sujet": "Discussions techniques"
+        },
+        {
+          "nom": "création",
+          "type": "texte",
+          "sujet": "Graphismes, son, design, textes"
+        },
+        {
+          "nom": "tâches-en-cours",
+          "type": "texte",
+          "sujet": "Qui travaille sur quoi en ce moment"
+        }
+      ]
+    },
+    {
+      "categorie": "🤖 Claude",
+      "salons": [
+        {
+          "nom": "résumé-projets",
+          "type": "texte",
+          "sujet": "Résumé quotidien de tous les projets Claude Code"
+        },
+        {
+          "nom": "demandes-claude",
+          "type": "texte",
+          "sujet": "/claude pour une question, /modifier pour un changement"
+        },
+        {
+          "nom": "validations",
+          "type": "texte",
+          "sujet": "Demandes de modification en attente de ta validation"
+        },
+        {
+          "nom": "journal",
+          "type": "texte",
+          "sujet": "Historique des modifications effectuées par Claude"
+        }
+      ]
+    },
+    {
+      "categorie": "🔊 Vocal",
+      "salons": [
+        {
+          "nom": "💬 Discussion",
+          "type": "vocal"
+        },
+        {
+          "nom": "🎮 Session de test",
+          "type": "vocal"
+        },
+        {
+          "nom": "🛠️ Atelier",
+          "type": "vocal"
+        },
+        {
+          "nom": "📣 Réunion projet",
+          "type": "vocal"
+        }
+      ]
+    },
+    {
+      "categorie": "🛡️ Modération",
+      "salons": [
+        {
+          "nom": "demandes-accès",
+          "type": "texte",
+          "sujet": "Validation des nouveaux membres"
+        },
+        {
+          "nom": "logs-modération",
+          "type": "texte",
+          "sujet": "Historique des rôles accordés et refusés"
+        }
+      ]
+    }
+  ]
+}

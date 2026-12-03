@@ -1,0 +1,174 @@
+:root {
+  --fond: #14121f;
+  --panneau: #1f1c30;
+  --bord: #34304f;
+  --texte: #ece8f6;
+  --doux: #a9a3c2;
+  --accent: #f2b84b;
+  --vert: #6cc98a;
+  --bleu: #6aa8e8;
+  --rouge: #e8664f;
+  --violet: #b48ae8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); }
+.visuellement-cache { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+.entete {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  max-width: 1200px; margin: 0 auto; padding: 18px 16px 8px;
+}
+h1 { margin: 0; font-size: 26px; letter-spacing: .5px; }
+h1::before { content: "▣ "; color: var(--accent); }
+.sous-titre { margin: 2px 0 0; color: var(--doux); }
+.etat-direct {
+  font-size: 13px; color: var(--doux); background: var(--panneau); border: 1px solid var(--bord);
+  padding: 6px 10px; border-radius: 999px;
+}
+.etat-direct .point { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px;
+  background: var(--vert); box-shadow: 0 0 8px var(--vert); animation: pulse 2s infinite; }
+.etat-direct.erreur .point { background: var(--rouge); box-shadow: 0 0 8px var(--rouge); }
+@keyframes pulse { 50% { opacity: .35; } }
+
+main { max-width: 1200px; margin: 0 auto; padding: 0 16px 24px; }
+
+/* ---- La scène ---- */
+.defile { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: 6px; }
+.astuce-defile { display: none; margin: 6px 0 0; font-size: 12.5px; color: var(--doux); }
+@media (max-width: 700px) {
+  .scene { min-width: 680px; }
+  .astuce-defile { display: block; }
+}
+.scene-bloc { margin-bottom: 18px; }
+.scene {
+  position: relative; width: 100%; aspect-ratio: 384 / 216;
+  border: 3px solid #0b0a12; border-radius: 6px; overflow: hidden; background: #0b0a12;
+  box-shadow: 0 10px 30px #0008;
+}
+#toile { width: 100%; height: 100%; image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
+.calque { position: absolute; inset: 0; }
+.zone-role {
+  position: absolute; cursor: pointer; border: 0; padding: 0; background: transparent; border-radius: 4px;
+}
+.zone-role:hover, .zone-role:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.etiquette {
+  position: absolute; transform: translateX(-50%); white-space: nowrap; pointer-events: none;
+  font-size: clamp(8px, 1.2vw, 12px); font-weight: 700; color: #fff; background: #0009;
+  padding: 1px 6px; border-radius: 4px;
+}
+.bulle {
+  position: absolute; transform: translate(-50%, -100%); pointer-events: none;
+  max-width: 22%; font-size: clamp(7px, 1vw, 11px); line-height: 1.25; color: #1b1830; background: #fffdf4;
+  border: 2px solid #1b1830; border-radius: 6px; padding: 3px 6px; box-shadow: 2px 2px 0 #0006;
+  opacity: 0; transition: opacity .4s;
+}
+.bulle.visible { opacity: 1; }
+.bulle::after {
+  content: ""; position: absolute; left: 50%; bottom: -7px; transform: translateX(-50%);
+  border: 5px solid transparent; border-top-color: #1b1830;
+}
+.borne {
+  position: absolute; transform: translateX(-50%); font-size: clamp(6px, .8vw, 10px); color: #fff;
+  text-decoration: none; background: #000a; padding: 0 4px; border-radius: 3px; white-space: nowrap;
+}
+.borne:hover { background: var(--accent); color: #1b1830; }
+
+.equipe-texte {
+  list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 6px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+.equipe-texte li {
+  background: var(--panneau); border: 1px solid var(--bord); border-radius: 8px; padding: 6px 10px; font-size: 13px;
+  cursor: pointer;
+}
+.equipe-texte li:hover { border-color: var(--accent); }
+.equipe-texte .nom { font-weight: 700; }
+.equipe-texte .statut { color: var(--doux); }
+.pastille { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+.pastille.travail { background: var(--vert); box-shadow: 0 0 6px var(--vert); }
+.pastille.eveil { background: var(--accent); }
+.pastille.dodo { background: #5b5677; }
+
+/* ---- Panneaux ---- */
+.grille { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.panneau { background: var(--panneau); border: 1px solid var(--bord); border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.panneau-large { grid-column: 1 / -1; }
+.panneau h2 { margin: 0 0 10px; font-size: 17px; }
+
+.tableau { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+.colonne { background: #17152a; border-radius: 8px; padding: 8px; min-height: 80px; }
+.colonne h3 { margin: 2px 4px 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .6px; color: var(--doux); }
+.colonne h3 .compte { float: right; background: var(--bord); color: var(--texte); border-radius: 999px; padding: 0 7px; }
+.carte {
+  display: block; text-decoration: none; color: inherit; background: var(--panneau); border: 1px solid var(--bord);
+  border-left: 4px solid var(--doux); border-radius: 6px; padding: 8px 10px; margin-bottom: 8px;
+}
+.carte:hover { border-color: var(--accent); }
+.carte .titre { font-weight: 700; display: block; }
+.carte .meta { font-size: 12px; color: var(--doux); }
+.carte .pourquoi { font-size: 12.5px; margin: 4px 0 0; color: #cfc9e4; }
+.carte .actions { margin-top: 6px; display: flex; gap: 6px; flex-wrap: wrap; }
+.carte .actions a { font-size: 12px; text-decoration: none; background: var(--bord); color: var(--texte); padding: 2px 8px; border-radius: 4px; }
+.carte .actions a.oui { background: var(--vert); color: #10241a; }
+.c-attente .carte { border-left-color: var(--accent); }
+.c-valide .carte { border-left-color: var(--bleu); }
+.c-cours .carte { border-left-color: var(--violet); }
+.c-fini .carte { border-left-color: var(--vert); }
+.vide { color: var(--doux); font-size: 13px; margin: 4px; }
+details.refusees { margin-top: 8px; font-size: 13px; color: var(--doux); }
+
+.form-idee { display: grid; gap: 10px; }
+.form-idee label { display: grid; gap: 4px; font-size: 13px; color: var(--doux); }
+.form-idee input, .form-idee select, .form-idee textarea {
+  font: inherit; color: var(--texte); background: #17152a; border: 1px solid var(--bord); border-radius: 6px; padding: 8px 10px;
+}
+.form-idee input:focus, .form-idee select:focus, .form-idee textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+.form-idee button {
+  font: inherit; font-weight: 700; color: #1b1830; background: var(--accent); border: 0; border-radius: 6px; padding: 10px;
+  cursor: pointer; box-shadow: 0 3px 0 #a87a22;
+}
+.form-idee button:active { transform: translateY(2px); box-shadow: 0 1px 0 #a87a22; }
+.aide { font-size: 12px; color: var(--doux); margin: 0; }
+
+.jeux { display: grid; gap: 8px; }
+.jeu { display: flex; gap: 10px; align-items: center; background: #17152a; border-radius: 8px; padding: 8px 10px; }
+.jeu .icone { font-size: 22px; width: 32px; text-align: center; }
+.jeu .infos { flex: 1; min-width: 0; }
+.jeu .nom { font-weight: 700; }
+.jeu .type { font-size: 11px; text-transform: uppercase; color: var(--doux); margin-left: 6px; }
+.jeu .resume { font-size: 12.5px; color: #cfc9e4; }
+.jeu .maj { font-size: 12px; color: var(--doux); }
+.jeu a.jouer {
+  text-decoration: none; font-weight: 700; font-size: 13px; color: #1b1830; background: var(--vert);
+  padding: 6px 10px; border-radius: 6px; white-space: nowrap;
+}
+
+.fil { list-style: none; margin: 0; padding: 0; max-height: 420px; overflow: auto; }
+.fil li { display: grid; grid-template-columns: 28px 1fr; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--bord); font-size: 13.5px; }
+.fil li:last-child { border-bottom: 0; }
+.fil .qui { font-size: 18px; text-align: center; }
+.fil .quand { color: var(--doux); font-size: 12px; }
+.fil a { color: inherit; text-decoration: none; }
+.fil a:hover { color: var(--accent); }
+
+.fiche-role {
+  background: var(--panneau); color: var(--texte); border: 2px solid var(--accent); border-radius: 10px;
+  max-width: min(520px, 92vw); padding: 16px 18px;
+}
+.fiche-role::backdrop { background: #000a; }
+.fiche-role .fermer { float: right; background: none; border: 0; color: var(--doux); font-size: 18px; cursor: pointer; }
+.fiche-role h3 { margin: 0 0 4px; }
+.fiche-role ul { padding-left: 18px; }
+
+.pied { text-align: center; color: var(--doux); font-size: 12.5px; padding: 8px 16px 28px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .etat-direct .point { animation: none; }
+}

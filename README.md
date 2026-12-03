@@ -1,5 +1,7 @@
 # Studio
 
+**QG du studio : <https://ceep3.github.io/studio/>** : l'équipe au travail, les propositions, les jeux et la boîte à idées.
+
 Le studio de jeux vidéo privé de CEEP3 : des petits jeux web à jouer entre amis, gratuits, dans le navigateur.
 
 ## Les jeux

@@ -1,0 +1,49 @@
+{
+  "genere_le": "2026-12-03T20:31:28.965Z",
+  "projets": [
+    {
+      "nom": "Ricochet",
+      "resume": "Relier deux pages Wikipédia en un minimum de clics, seul, en défi ou jusqu'à 8 en direct.",
+      "lien": "https://ceep3.github.io/ricochet/",
+      "depot": "CEEP3/ricochet",
+      "etat": "En ligne",
+      "type": "jeu"
+    },
+    {
+      "nom": "Survival Games : L'Arène",
+      "resume": "Battle royale de survie en pixel art, 12 Tributs, solo contre bots ou multijoueur.",
+      "lien": "https://ceep3.github.io/survival-games/",
+      "depot": "CEEP3/survival-games",
+      "etat": "En ligne",
+      "type": "jeu"
+    },
+    {
+      "nom": "Rift Vault",
+      "resume": "Collection, prix et decks pour le jeu de cartes Riftbound, avec scanner de cartes.",
+      "lien": "https://ceep3.github.io/riftbound-vault/",
+      "depot": "CEEP3/riftbound-vault",
+      "etat": "En ligne",
+      "type": "appli"
+    },
+    {
+      "nom": "Coach volley",
+      "resume": "Exercices, séances et ardoise tactique pour l'entraîneur de volley (4-2), hors ligne.",
+      "lien": "https://ceep3.github.io/coach-volley/",
+      "depot": "CEEP3/coach-volley",
+      "etat": "En ligne",
+      "type": "appli"
+    }
+  ],
+  "propositions": [
+    {
+      "fichier": "2026-12-03-qg-du-studio.md",
+      "date": "2026-12-03",
+      "titre": "QG du studio : le site animé du studio",
+      "jeu": "aucun (outil du studio)",
+      "par": "patron humain, rédigé par le patron IA",
+      "statut": "validé (3 décembre 2026, par le patron humain)",
+      "pourquoi": "suivre le studio sans passer par GitHub. En un coup d'œil, on voit qui travaille, ce qui attend une décision et ce qui vient de sortir, et on peut proposer une idée depuis le même endroit, depuis le PC, la tablette ou le téléphone."
+    }
+  ],
+  "annonces": []
+}

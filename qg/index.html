@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QG du studio</title>
+<meta name="description" content="Le QG du studio : l'équipe au travail, les propositions, les jeux et la boîte à idées.">
+<meta name="theme-color" content="#14121f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%2314121f'/%3E%3Crect x='3' y='5' width='10' height='9' fill='%23f2b84b'/%3E%3Crect x='5' y='2' width='6' height='3' fill='%23e8664f'/%3E%3Crect x='5' y='8' width='2' height='2' fill='%2314121f'/%3E%3Crect x='9' y='8' width='2' height='2' fill='%2314121f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="qg.css">
+</head>
+<body>
+<header class="entete">
+  <div>
+    <h1>QG du studio</h1>
+    <p class="sous-titre">L'équipe, les propositions et les jeux, en direct.</p>
+  </div>
+  <div class="etat-direct" id="etat-direct" aria-live="polite">Connexion…</div>
+</header>
+
+<main>
+  <section class="scene-bloc" aria-labelledby="titre-bureaux">
+    <h2 id="titre-bureaux" class="visuellement-cache">Les bureaux</h2>
+    <div class="defile">
+      <div class="scene" id="scene">
+        <canvas id="toile" width="384" height="216" aria-hidden="true"></canvas>
+        <div class="calque" id="calque"></div>
+      </div>
+    </div>
+    <p class="astuce-defile">↔ Fais glisser pour visiter tous les bureaux. Touche un bureau pour voir son travail.</p>
+    <ul class="equipe-texte" id="equipe-texte" aria-label="Ce que fait chaque membre de l'équipe"></ul>
+  </section>
+
+  <div class="grille">
+    <section class="panneau panneau-large" aria-labelledby="titre-tableau">
+      <h2 id="titre-tableau">Tableau des propositions</h2>
+      <div class="tableau" id="tableau"></div>
+    </section>
+
+    <section class="panneau" aria-labelledby="titre-idees">
+      <h2 id="titre-idees">Boîte à idées</h2>
+      <form id="form-idee" class="form-idee">
+        <label>Ton idée en quelques mots
+          <input name="titre" required maxlength="120" placeholder="Ex. : un mode équipe pour Ricochet">
+        </label>
+        <label>Pour quoi ?
+          <select name="projet" id="choix-projet"></select>
+        </label>
+        <label>Raconte (facultatif)
+          <textarea name="details" rows="4" placeholder="Comment ça se jouerait, pourquoi ce serait fun…"></textarea>
+        </label>
+        <button type="submit">Envoyer au patron</button>
+        <p class="aide">GitHub s'ouvre avec ton idée déjà remplie : il ne reste qu'à confirmer. Le patron la transforme
+          ensuite en proposition.</p>
+      </form>
+    </section>
+
+    <section class="panneau" aria-labelledby="titre-jeux">
+      <h2 id="titre-jeux">Salle des jeux</h2>
+      <div class="jeux" id="jeux"></div>
+    </section>
+
+    <section class="panneau" aria-labelledby="titre-fil">
+      <h2 id="titre-fil">Fil d'activité</h2>
+      <ol class="fil" id="fil"></ol>
+    </section>
+  </div>
+</main>
+
+<dialog id="fiche-role" class="fiche-role">
+  <form method="dialog"><button class="fermer" aria-label="Fermer">✕</button></form>
+  <div id="fiche-contenu"></div>
+</dialog>
+
+<footer class="pied">
+  Studio de CEEP3 · données lues sur <a href="https://github.com/CEEP3/studio">GitHub</a>, mises à jour toutes les
+  2 minutes environ.
+</footer>
+<script src="qg.js"></script>
+</body>
+</html>

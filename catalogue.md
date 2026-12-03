@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Ricochet | Relier deux pages Wikipédia en un minimum de clics, seul, en défi ou jusqu'à 8 en direct. | <https://ceep3.github.io/ricochet/> | [CEEP3/ricochet](https://github.com/CEEP3/ricochet) | En ligne |
 | Survival Games : L'Arène | Battle royale de survie en pixel art, 12 Tributs, solo contre bots ou multijoueur. | <https://ceep3.github.io/survival-games/> | [CEEP3/survival-games](https://github.com/CEEP3/survival-games) | En ligne |
-| L'Atelier des époques | Jeu incrémental : du feu de camp jusqu'aux étoiles, invention après invention. | <https://ceep3.github.io/atelier-des-epoques/> | [CEEP3/atelier-des-epoques](https://github.com/CEEP3/atelier-des-epoques) | En préparation |
+| L'Atelier des époques | Jeu incrémental : du feu de camp jusqu'aux étoiles, invention après invention. | <https://ceep3.github.io/atelier-des-epoques/> | [CEEP3/atelier-des-epoques](https://github.com/CEEP3/atelier-des-epoques) | En test (palier 1) |
 
 ## Applications
 

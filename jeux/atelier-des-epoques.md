@@ -13,7 +13,7 @@ Proposition de référence : `propositions/2026-12-03-jeu-incremental.md`.
 
 ## Ce qui existe
 
-Palier 1 (branche `palier-1`) : Préhistoire, Antiquité et Moyen Âge jouables. 11 métiers, 12 bâtiments,
+Palier 1 (en ligne) : Préhistoire, Antiquité et Moyen Âge jouables. 11 métiers, 12 bâtiments,
 29 inventions, 20 jalons, 3 grands chantiers, caravanes, 6 événements, panorama animé qui grandit avec la
 partie (vue zoomée sur le feu au début), sons synthétisés, sauvegarde avec code d'export, gains hors ligne
 (8 h maximum), appli installable et hors ligne. Outils : `npm test` et `npm run sim` (joueur robot).
@@ -51,4 +51,5 @@ Repères d'équilibrage (joueur robot) : Préhistoire ≈ 11 min, Antiquité ≈
 ## Historique
 
 - 2026-12-03 : idée #1 envoyée depuis le QG ; piste B choisie et validée par le patron humain.
-- 2026-12-03 : palier 1 livré (branche `palier-1`), testé dans un navigateur sur PC et téléphone.
+- 2026-12-03 : palier 1 livré, testé dans un navigateur sur PC et téléphone, fusionné et mis en ligne par le
+  patron humain ; publication Discord dans le forum à-tester et annonce.

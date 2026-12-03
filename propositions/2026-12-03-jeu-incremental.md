@@ -1,4 +1,4 @@
-Statut : en cours (palier 1 livré le 3 décembre 2026 sur la branche palier-1, en attente de fusion)
+Statut : en cours (palier 1 en ligne depuis le 3 décembre 2026 ; paliers 2 et 3 à venir)
 
 ## L'Atelier des époques : un jeu incrémental du feu de camp jusqu'aux étoiles
 **Jeu :** nouveau jeu   **Proposé par :** patron humain, rédigé par le patron IA et le concepteur

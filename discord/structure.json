@@ -1,5 +1,5 @@
 {
-  "lu_le": "2026-12-03T20:15:39.245Z",
+  "lu_le": "2026-12-03T20:19:07.398Z",
   "resume": [
     {
       "categorie": "Salons textuels",
@@ -157,6 +157,34 @@
           "nom": "logs-modération",
           "type": "texte",
           "sujet": "Historique des rôles accordés et refusés"
+        }
+      ]
+    }
+  ],
+  "forums": [
+    {
+      "forum": "à-tester",
+      "etiquettes_disponibles": [],
+      "publications": [
+        {
+          "titre": "⚔️ Survival Games",
+          "etiquettes": [],
+          "message": "**Survival Games**\nBattle royale de survie en pixel art, jouable dans le navigateur\n\n🔗 **Tester l'appli : https://ceep3.github.io/survival-games/**\n\n📋 Le résumé du projet est publié ici chaque matin.\n🧪 Les nouvelles versions à tester arrivent dans ce post.\n💬 Vos avis et vos bugs (avec les étapes pour les reproduire) sont les bienvenus en réponse !"
+        },
+        {
+          "titre": "🃏 Rift Vault",
+          "etiquettes": [],
+          "message": "**Rift Vault**\nCollection et decks pour le jeu de cartes Riftbound\n\n🔗 **Tester l'appli : https://ceep3.github.io/riftbound-vault/**\n\n📋 Le résumé du projet est publié ici chaque matin.\n🧪 Les nouvelles versions à tester arrivent dans ce post.\n💬 Vos avis et vos bugs (avec les étapes pour les reproduire) sont les bienvenus en réponse !"
+        },
+        {
+          "titre": "🔗 Ricochet",
+          "etiquettes": [],
+          "message": "**Ricochet**\nJeu Wikipédia, relier deux pages en un minimum de clics\n\n🔗 **Tester l'appli : https://ceep3.github.io/ricochet/**\n\n📋 Le résumé du projet est publié ici chaque matin.\n🧪 Les nouvelles versions à tester arrivent dans ce post.\n💬 Vos avis et vos bugs (avec les étapes pour les reproduire) sont les bienvenus en réponse !"
+        },
+        {
+          "titre": "🏐 Coach volley",
+          "etiquettes": [],
+          "message": "**Coach volley**\nAppli web pour l'entraîneur de volley (exercices, séances, ardoise tactique)\n\n🔗 **Tester l'appli : https://ceep3.github.io/coach-volley/**\n\n📋 Le résumé du projet est publié ici chaque matin.\n🧪 Les nouvelles versions à tester arrivent dans ce post.\n💬 Vos avis et vos bugs (avec les étapes pour les reproduire) sont les bienvenus en réponse !"
         }
       ]
     }

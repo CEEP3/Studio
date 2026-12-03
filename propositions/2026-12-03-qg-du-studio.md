@@ -1,4 +1,4 @@
-Statut : en attente
+Statut : validé (3 décembre 2026, par le patron humain)
 
 ## QG du studio : le site animé du studio
 

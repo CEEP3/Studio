@@ -1,0 +1,43 @@
+# Rift Vault
+
+**Type :** application (pas un jeu)   **Dépôt :** [CEEP3/riftbound-vault](https://github.com/CEEP3/riftbound-vault)
+**Ouvrir :** <https://ceep3.github.io/riftbound-vault/>
+
+## Vision
+
+L'outil de poche du joueur de Riftbound (jeu de cartes de Riot Games) : sa collection, sa valeur et ses decks,
+au même endroit, sur téléphone, même hors ligne.
+
+## Ce qui existe
+
+Catalogue complet des cartes et variantes, collection (normales et foil, valeur, progression par set, sauvegarde
+JSON, export CSV), scanner de cartes par la caméra (OCR dans le navigateur), prix mis à jour chaque nuit, deck
+builder avec vérification des règles, calendrier des sets et cartes à venir. Détail dans le README du dépôt.
+
+## Technique
+
+- TypeScript + Vite, application installable (PWA). Données de l'utilisateur dans le navigateur (IndexedDB).
+- Cartes : API ouverte Riftcodex. Prix : API CardTrader (secret `CARDTRADER_TOKEN` du dépôt), repli sur les
+  fichiers publics Cardmarket. Images : CDN officiel de Riot.
+- Publication sur GitHub Pages à chaque push, puis chaque nuit avec les nouvelles données.
+
+## Contraintes
+
+- Application non officielle : ne jamais utiliser les logos ou marques de Riot Games comme si l'appli était
+  officielle, et garder la mention « non officielle » visible.
+- Les images de cartes restent celles du CDN de Riot : ne pas les copier dans le dépôt.
+- Règles de construction de deck centralisées dans `src/lib/rules.ts`.
+
+## Consignes pour l'équipe
+
+- **Concepteur :** ici, on parle d'ergonomie de collectionneur et de joueur, pas de game design : rapidité pour
+  ajouter une carte, clarté des prix, fiabilité des règles de deck.
+- **Design :** usage surtout sur téléphone, souvent d'une main, parfois en boutique ou en tournoi.
+- **Logique :** ne pas casser les données des utilisateurs (IndexedDB) : toute évolution de format doit migrer
+  l'existant.
+- **Son :** sans objet.
+- **Testeur :** tester hors ligne, le scanner, et l'import/export.
+
+## Historique
+
+- 2026-12 : ajoutée au studio.

@@ -4,7 +4,9 @@ Ce dépôt est le siège d'un petit studio de jeux vidéo privé. Le **patron hu
 `CEEP3`, décide. Claude fait tourner le studio : un producteur (le « patron IA ») et, pour chaque jeu, une
 équipe de spécialistes (voir `.claude/agents/`).
 
-Tout se fait en français : textes des jeux, propositions, messages de commit.
+Tout se fait en français : textes des jeux, propositions, messages de commit. Chaque rôle commence ses messages
+de commit par son nom entre crochets (`[patron]`, `[concepteur]`, `[design]`, `[logique]`, `[son]`, `[testeur]`,
+`[communication]`) : le QG du studio s'en sert pour savoir qui travaille.
 
 ## Règles qui ne se discutent pas
 
@@ -66,7 +68,12 @@ chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.m
    écrit une annonce dans `annonces/`.
 
 Un nouveau jeu validé suit le même circuit, plus deux étapes : le patron IA crée sa fiche `jeux/<jeu>.md` et
-l'ajoute au catalogue, et il demande au patron humain de créer le dépôt GitHub vide du jeu.
+l'ajoute au catalogue, et il demande au patron humain de créer le dépôt GitHub vide du jeu, en lui proposant un
+nom court en minuscules avec des tirets (par exemple `carte-mystere`). Ce nom donne l'adresse du jeu :
+`https://ceep3.github.io/<nom-du-dépôt>/`. La logique ajoute dans le dépôt l'action de publication sur GitHub
+Pages ; le patron humain règle une seule fois **Settings → Pages → Source : GitHub Actions**.
+
+Le studio s'occupe aussi des **applications** du patron humain (voir le catalogue) : mêmes règles, même circuit.
 
 ## Discord et avis des joueurs
 

@@ -1,21 +1,37 @@
 # Discord
 
-- `structure.json` : la trame actuelle du serveur (catégories et salons), relue avec l'action GitHub
-  **Salons Discord → Run workflow → inspecter**. Le rôle communication la lit avant de créer quoi que ce soit.
-- `jeux/<jeu>.json` : un fichier par nouveau jeu mis en test. Dès qu'il est poussé sur `main`, l'action crée sa
-  catégorie ou ses salons en copiant ceux du jeu modèle (mêmes salons, mêmes types, mêmes permissions, mêmes
-  étiquettes de forum, avec le nom du jeu remplacé).
+- `structure.json` : la trame actuelle du serveur (catégories, salons, et publications des forums avec leur
+  premier message), relue avec l'action GitHub **Salons Discord → Run workflow → inspecter**. Le rôle
+  communication la lit avant de créer quoi que ce soit.
+- `jeux/<jeu>.json` : un fichier par nouveau jeu mis en test. Dès qu'il est poussé sur `main`, l'action le traite.
+  Un fichier déjà traité ne se modifie pas, et ce qui existe déjà n'est jamais recréé.
 
-Exemple de `jeux/carte-mystere.json` :
+## Cas du serveur actuel : une publication dans le forum « à-tester »
+
+Dans la catégorie « 🎮 Tests & avis », le forum `à-tester` contient **une publication par projet** : résumé,
+versions à tester et avis. Un nouveau jeu = une nouvelle publication, écrite sur le modèle des publications
+existantes (voir `forums` dans `structure.json`).
 
 ```json
-{ "jeu": "Carte Mystère", "modele": "Ricochet", "dans_categorie": "À tester" }
+{
+  "jeu": "Carte Mystère",
+  "forum": "à-tester",
+  "titre": "Carte Mystère",
+  "etiquettes": ["Jeu"],
+  "message": "Le texte complet de la publication, en Markdown Discord, 2 000 caractères au maximum."
+}
 ```
 
-- `jeu` : le nom du nouveau jeu.
-- `modele` : un jeu déjà en test dont on copie la trame.
-- `dans_categorie` (facultatif) : à mettre quand chaque jeu est un ou plusieurs salons dans une catégorie commune
-  (comme « À tester »). Sans ce champ, si le modèle a sa propre catégorie, une nouvelle catégorie est créée.
-- `nom_categorie` (facultatif) : pour forcer le nom de la nouvelle catégorie.
+- `titre` (facultatif) : par défaut, le nom du jeu.
+- `etiquettes` (facultatif) : seulement des étiquettes qui existent déjà dans le forum.
 
-Un fichier déjà traité ne se modifie pas. Ce qui existe déjà n'est jamais recréé.
+## Autre cas : copier les salons d'un jeu existant
+
+Si un jour chaque jeu a sa propre catégorie ou ses propres salons :
+
+```json
+{ "jeu": "Carte Mystère", "modele": "Ricochet", "dans_categorie": "Tests & avis" }
+```
+
+L'action copie alors les salons du jeu modèle (mêmes types, permissions et étiquettes, nom du jeu remplacé). Le
+bot a besoin pour ça des droits « Gérer les salons » et « Gérer les rôles ».

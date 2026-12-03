@@ -5,7 +5,8 @@
 //       pour que l'équipe connaisse la trame des jeux déjà en test.
 //
 //   node scripts/discord.mjs creer discord/jeux/<jeu>.json
-//       Crée la catégorie et les salons d'un nouveau jeu en copiant la trame d'un jeu existant.
+//       Avec « forum » : crée la publication du nouveau jeu dans ce forum (cas du serveur actuel : « à-tester »).
+//       Avec « modele » : crée la catégorie ou les salons du nouveau jeu en copiant ceux d'un jeu existant.
 //
 // Variables : DISCORD_BOT_TOKEN, DISCORD_GUILD_ID.
 // Test sans Discord : DISCORD_FIXTURE=<structure.json> affiche ce qui serait créé, sans rien créer.
@@ -83,6 +84,29 @@ function copieSalon(src, modele, jeu, parentId) {
   return c;
 }
 
+// Les publications de chaque forum, avec leur premier message : c'est la trame à reproduire.
+async function lireForums(tous) {
+  const forumsSrv = tous.filter((c) => c.type === 15);
+  if (!forumsSrv.length) return [];
+  const actifs = (await api('GET', `/guilds/${GUILD}/threads/active`)).threads ?? [];
+  const sortie = [];
+  for (const f of forumsSrv) {
+    const tags = Object.fromEntries((f.available_tags ?? []).map((t) => [t.id, t.name]));
+    let fils = actifs.filter((t) => t.parent_id === f.id);
+    try {
+      fils = fils.concat((await api('GET', `/channels/${f.id}/threads/archived/public?limit=50`)).threads ?? []);
+    } catch { /* pas le droit de lire l'historique : on garde les publications actives */ }
+    const publications = [];
+    for (const t of fils.slice(0, 30)) {
+      let message = '';
+      try { message = (await api('GET', `/channels/${t.id}/messages/${t.id}`)).content ?? ''; } catch { message = '(illisible)'; }
+      publications.push({ titre: t.name, etiquettes: (t.applied_tags ?? []).map((id) => tags[id] ?? id), message: message.slice(0, 1800) });
+    }
+    sortie.push({ forum: f.name, etiquettes_disponibles: Object.values(tags), publications });
+  }
+  return sortie;
+}
+
 async function inspecter() {
   const tous = await salonsDuServeur();
   const cats = tous.filter((c) => c.type === 4).sort((a, b) => a.position - b.position);
@@ -93,13 +117,41 @@ async function inspecter() {
   }));
   const sans = tous.filter((c) => c.type !== 4 && !c.parent_id).map((c) => ({ nom: c.name, type: TYPES[c.type] ?? c.type }));
   if (sans.length) resume.unshift({ categorie: '(sans catégorie)', salons: sans });
+  const forums = FIXTURE ? [] : await lireForums(tous);
   mkdirSync('discord', { recursive: true });
-  writeFileSync('discord/structure.json', JSON.stringify({ lu_le: new Date().toISOString(), resume }, null, 2) + '\n');
-  console.log(JSON.stringify(resume, null, 2));
+  writeFileSync('discord/structure.json', JSON.stringify({ lu_le: new Date().toISOString(), resume, forums }, null, 2) + '\n');
+  console.log(JSON.stringify({ resume, forums }, null, 2));
+}
+
+// Crée la publication d'un nouveau jeu dans un forum (par exemple « à-tester »).
+async function creerPublication(spec, tous) {
+  const forum = tous.find((c) => c.type === 15 && slug(c.name) === slug(spec.forum))
+    ?? tous.find((c) => c.type === 15 && slug(c.name).includes(slug(spec.forum)));
+  if (!forum) throw new Error(`Forum « ${spec.forum} » introuvable. Lancez « inspecter ».`);
+  const titre = (spec.titre ?? spec.jeu).slice(0, 100);
+  const message = String(spec.message ?? '').trim();
+  if (!message) throw new Error('« message » est obligatoire pour une publication de forum.');
+  if (message.length > 2000) throw new Error(`Message trop long (${message.length} caractères, 2 000 au maximum).`);
+  const parNom = Object.fromEntries((forum.available_tags ?? []).map((t) => [norm(t.name), t.id]));
+  const tags = (spec.etiquettes ?? []).map((n) => parNom[norm(n)]).filter(Boolean).slice(0, 5);
+  const inconnues = (spec.etiquettes ?? []).filter((n) => !parNom[norm(n)]);
+  console.log(`Publication « ${titre} » dans le forum #${forum.name}${tags.length ? ` (${tags.length} étiquette(s))` : ''}`);
+  if (inconnues.length) console.log(`  étiquettes ignorées, absentes du forum : ${inconnues.join(', ')}`);
+  if (FIXTURE) { console.log(message); console.log('(test : rien n\'a été publié)'); return; }
+  const actifs = (await api('GET', `/guilds/${GUILD}/threads/active`)).threads ?? [];
+  if (actifs.some((t) => t.parent_id === forum.id && norm(t.name) === norm(titre))) {
+    console.log('Une publication de ce nom existe déjà : rien à faire.');
+    return;
+  }
+  const corps = { name: titre, message: { content: message, allowed_mentions: { parse: [] } } };
+  if (tags.length) corps.applied_tags = tags;
+  await api('POST', `/channels/${forum.id}/threads`, corps);
+  console.log('Publié.');
 }
 
 async function creer(fichier) {
   const spec = JSON.parse(readFileSync(fichier, 'utf8'));
+  if (spec.forum) return creerPublication(spec, await salonsDuServeur());
   const { jeu, modele } = spec;
   if (!jeu || !modele) throw new Error(`${fichier} : « jeu » et « modele » sont obligatoires.`);
   const tous = await salonsDuServeur();

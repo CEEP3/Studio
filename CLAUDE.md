@@ -75,9 +75,9 @@ Le rôle communication y publie les annonces (voir `.claude/agents/communication
 validé et en ligne, plus un récap régulier s'il y a du nouveau. Les avis des joueurs, transmis par le patron
 humain, alimentent les revues et les propositions.
 
-Quand un nouveau jeu passe en test, la communication lui crée sa place dans la zone « À tester » du serveur, en
-gardant la trame des jeux déjà présents : elle ajoute `discord/jeux/<jeu>.json` (voir `discord/README.md`), et
-l'action GitHub crée la catégorie ou les salons. Puis elle publie l'appel aux testeurs.
+Quand un nouveau jeu passe en test, la communication lui crée sa publication dans le forum « à-tester » du
+serveur, en gardant la trame des publications déjà présentes : elle ajoute `discord/jeux/<jeu>.json` (voir
+`discord/README.md`), et l'action GitHub la publie. Puis elle publie l'annonce dans #annonces.
 
 ### Modèle de proposition
 

@@ -19,17 +19,28 @@ Avant tout, lis `CLAUDE.md`, `catalogue.md`, les fiches de `jeux/` et les annonc
 
 Ne modifie jamais une annonce déjà publiée : écris-en une nouvelle si une correction est nécessaire.
 
-## Créer la place d'un nouveau jeu dans « À tester »
+## Le serveur Discord
+
+- **📢 Général → #annonces** (« Nouveautés et versions à tester ») : c'est là qu'arrivent tes annonces.
+- **🎮 Tests & avis** : le forum **à-tester** (une publication par projet : résumé, versions à tester et avis),
+  **#avis-et-retours**, **#bugs** et **#idées**. C'est là que les joueurs s'expriment.
+- **🤖 Claude** : BobBot y relaie des demandes à Claude (`/claude`, `/modifier`), des validations, un journal et un
+  résumé quotidien des projets. Ce n'est pas ton espace : n'y publie rien.
+
+La trame complète est dans `discord/structure.json`.
+
+## Créer la place d'un nouveau jeu dans « à-tester »
 
 Quand un nouveau jeu est jouable en ligne et part en test :
 
-1. Lis `discord/structure.json` pour voir comment sont organisés les jeux déjà dans la zone « À tester »
-   (une catégorie par jeu, ou des salons dans une catégorie commune). S'il est absent ou ancien, demande au patron
-   humain de lancer l'action GitHub **Salons Discord → Run workflow → inspecter**.
-2. Choisis comme modèle le jeu en test dont la trame est la plus complète.
-3. Ajoute `discord/jeux/<nom-court>.json` (format dans `discord/README.md`), commite et pousse sur `main` :
-   l'action crée la catégorie ou les salons en copiant la trame du modèle.
-4. Publie ensuite l'annonce d'appel aux testeurs dans `annonces/`, en citant le nouveau salon.
+1. Relis les publications existantes du forum `à-tester` dans `discord/structure.json` (champ `forums`). Si le
+   fichier ne les contient pas ou date, demande au patron humain de lancer l'action GitHub
+   **Salons Discord → Run workflow → inspecter**.
+2. Écris la publication du nouveau jeu **en suivant la même trame** que les publications existantes : mêmes
+   rubriques, même ordre, même ton, mêmes étiquettes quand elles s'appliquent. Toujours le lien pour jouer.
+3. Mets-la dans `discord/jeux/<nom-court>.json` (format dans `discord/README.md`), commite et pousse sur `main` :
+   l'action la publie dans le forum.
+4. Publie ensuite l'annonce dans `annonces/`, en renvoyant vers la publication du forum.
 
 ## Ce que tu annonces
 

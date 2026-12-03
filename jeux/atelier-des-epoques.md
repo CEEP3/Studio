@@ -1,6 +1,6 @@
 # L'Atelier des époques
 
-**Dépôt :** CEEP3/atelier-des-epoques (à créer par le patron humain)   **Jouer :**
+**Dépôt :** [CEEP3/atelier-des-epoques](https://github.com/CEEP3/atelier-des-epoques)   **Jouer :**
 <https://ceep3.github.io/atelier-des-epoques/>
 
 ## Vision
@@ -13,9 +13,17 @@ Proposition de référence : `propositions/2026-12-03-jeu-incremental.md`.
 
 ## Ce qui existe
 
-Rien encore : en préparation.
+Palier 1 (branche `palier-1`) : Préhistoire, Antiquité et Moyen Âge jouables. 11 métiers, 12 bâtiments,
+29 inventions, 20 jalons, 3 grands chantiers, caravanes, 6 événements, panorama animé qui grandit avec la
+partie (vue zoomée sur le feu au début), sons synthétisés, sauvegarde avec code d'export, gains hors ligne
+(8 h maximum), appli installable et hors ligne. Outils : `npm test` et `npm run sim` (joueur robot).
 
-## Technique prévue
+Repères d'équilibrage (joueur robot) : Préhistoire ≈ 11 min, Antiquité ≈ 28 min, Moyen Âge ≈ 31 min.
+
+À faire (paliers 2 et 3) : Renaissance, Révolution industrielle, événements de ces époques, puis Ère électrique,
+Ère numérique, Ère spatiale, fusée et nouvelle ère (Reliques).
+
+## Technique
 
 - HTML, CSS, JavaScript sans dépendance ni étape de construction ; PWA installable et hors ligne.
 - Données de jeu (ressources, inventions, jalons, époques) dans un fichier séparé du moteur.
@@ -43,3 +51,4 @@ Rien encore : en préparation.
 ## Historique
 
 - 2026-12-03 : idée #1 envoyée depuis le QG ; piste B choisie et validée par le patron humain.
+- 2026-12-03 : palier 1 livré (branche `palier-1`), testé dans un navigateur sur PC et téléphone.

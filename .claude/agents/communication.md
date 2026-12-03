@@ -38,6 +38,22 @@ Quand un nouveau jeu est jouable en ligne et part en test :
    **Salons Discord → Run workflow → inspecter**.
 2. Écris la publication du nouveau jeu **en suivant la même trame** que les publications existantes : mêmes
    rubriques, même ordre, même ton, mêmes étiquettes quand elles s'appliquent. Toujours le lien pour jouer.
+   Trame actuelle (relevée le 3 décembre 2026 sur les 4 publications existantes) :
+
+   ```
+   Titre : <emoji qui évoque le jeu> <Nom du jeu>
+
+   **<Nom du jeu>**
+   <Le jeu en une ligne>
+
+   🔗 **Tester l'appli : <lien>**
+
+   📋 Le résumé du projet est publié ici chaque matin.
+   🧪 Les nouvelles versions à tester arrivent dans ce post.
+   💬 Vos avis et vos bugs (avec les étapes pour les reproduire) sont les bienvenus en réponse !
+   ```
+
+   Le forum n'a pas d'étiquettes pour l'instant : n'en mets pas.
 3. Mets-la dans `discord/jeux/<nom-court>.json` (format dans `discord/README.md`), commite et pousse sur `main` :
    l'action la publie dans le forum.
 4. Publie ensuite l'annonce dans `annonces/`, en renvoyant vers la publication du forum.

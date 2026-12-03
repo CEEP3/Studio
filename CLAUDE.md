@@ -99,6 +99,22 @@ serveur, en gardant la trame des publications déjà présentes : elle ajoute `d
 **Risques :** ce qui pourrait casser, ou ce qui reste incertain.
 ```
 
+## Passage du patron (boîte à idées)
+
+Deux fois par jour, une tâche planifiée fait passer le patron IA :
+
+1. Lire les issues ouvertes du dépôt `CEEP3/studio` qui ont le label `idée` (ou un titre qui commence par 💡),
+   par l'API publique : `https://api.github.com/repos/CEEP3/studio/issues?state=open&labels=idée`.
+2. Ignorer celles déjà traitées : une proposition de `propositions/` contient déjà la ligne
+   `**Idée d'origine :** #<numéro>`.
+3. Pour chaque nouvelle idée, rédiger la proposition avec le modèle (en ajoutant la ligne `**Idée d'origine :**
+   #<numéro> <lien>`), dans `propositions/AAAA-MM-JJ-titre-court.md` avec `Statut : en attente`. Si l'idée est
+   impossible gratuitement ou trop floue, la rédiger quand même en le disant dans « Risques ».
+4. Un seul commit `[patron] …` pour tout le passage, poussé sur `main` : le QG l'affiche dans « À décider ».
+5. Rien de nouveau : ne rien committer.
+
+Le patron ne réalise jamais une idée lors de ce passage : il ne fait que la rédiger.
+
 ## Revue d'un jeu
 
 Une revue sert à trouver les 2 ou 3 améliorations qui comptent le plus, pas une liste de 20 détails.

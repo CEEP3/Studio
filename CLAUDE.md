@@ -15,8 +15,15 @@ Tout se fait en français : textes des jeux, propositions, messages de commit.
    gratuite de Supabase, ressources libres (OpenStreetMap, Wikimedia, Wikipédia…). Pas de serveur payant, pas
    d'API payante, pas d'images ni de sons achetés. Si une idée ne peut pas se faire gratuitement, la proposition
    le dit clairement, avec le coût.
-3. **Jeux web d'abord.** Chaque jeu se joue dans le navigateur, sur PC, tablette et téléphone, via un simple
-   lien à partager. Pas d'installation pour les joueurs.
+3. **Jeux web d'abord, applis téléchargeables en bonus.** Chaque jeu se joue d'abord dans le navigateur, sur
+   PC, tablette et téléphone, via un simple lien à partager. Quand c'est utile, on en fait aussi une version
+   téléchargeable, toujours gratuitement :
+   - **appli installable (PWA)** : le jeu web s'installe sur l'écran d'accueil (Android, iPhone, iPad) ou sur le
+     PC, avec son icône et en plein écran, et peut marcher hors ligne. C'est la voie par défaut.
+   - **appli Android (.apk)** avec Capacitor, et **appli PC (Windows, Mac, Linux)** avec Tauri, construites par
+     GitHub Actions et proposées en téléchargement dans les Releases GitHub du jeu (ou sur itch.io).
+   Les magasins officiels sont payants (Google Play : frais d'inscription uniques ; App Store : abonnement
+   annuel) et ne se proposent qu'avec le coût indiqué.
 4. **Le patron humain garde la main sur la mise en ligne.** Les réalisations arrivent dans le dépôt du jeu sous
    forme de pull request. Fusionner la pull request publie la mise à jour (GitHub Pages se met à jour tout seul).
    On ne pousse jamais directement sur `main` d'un dépôt de jeu, sauf demande explicite.
@@ -33,7 +40,8 @@ Tout se fait en français : textes des jeux, propositions, messages de commit.
 | `idees.md` | La réserve d'idées de nouveaux jeux, pas encore proposées ou en attente. |
 | `jeux/<jeu>.md` | La fiche de chaque jeu : vision, public, technique, contraintes, consignes pour chaque rôle, historique. |
 | `propositions/` | Les propositions écrites, quand les issues GitHub ne sont pas disponibles. |
-| `.claude/agents/` | Les rôles : patron (producteur), concepteur, design, logique, son, testeur. |
+| `annonces/` | Les annonces Discord : chaque nouveau fichier poussé sur `main` est publié sur le serveur. |
+| `.claude/agents/` | Les rôles : patron (producteur), concepteur, design, logique, son, testeur, communication. |
 
 Chaque jeu a **son équipe** : les mêmes rôles, spécialisés par la fiche du jeu. Avant toute tâche sur un jeu,
 chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.md` s'il existe).
@@ -53,7 +61,15 @@ chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.m
 5. **Réalisation** : l'équipe du jeu travaille sur une branche du dépôt du jeu, le testeur vérifie, puis une
    pull request est ouverte et liée à la proposition (label `en cours` sur l'issue).
 6. **Fin** : quand la pull request est fusionnée, on ferme l'issue, on met à jour l'historique dans
-   `jeux/<jeu>.md` et, si besoin, `catalogue.md`.
+   `jeux/<jeu>.md` et, si besoin, `catalogue.md`. Si la nouveauté se voit pour les joueurs, la communication
+   écrit une annonce dans `annonces/`.
+
+## Discord et avis des joueurs
+
+Le serveur Discord du patron humain, avec son bot BobBot, sert à faire tester les jeux et à recueillir les avis.
+Le rôle communication y publie les annonces (voir `.claude/agents/communication.md`) : uniquement ce qui est
+validé et en ligne, plus un récap régulier s'il y a du nouveau. Les avis des joueurs, transmis par le patron
+humain, alimentent les revues et les propositions.
 
 Un nouveau jeu validé suit le même circuit, plus deux étapes : le patron IA crée sa fiche `jeux/<jeu>.md` et
 l'ajoute au catalogue, et il demande au patron humain de créer le dépôt GitHub vide du jeu.

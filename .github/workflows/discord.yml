@@ -1,0 +1,43 @@
+name: Annonces Discord
+
+# Publie sur Discord chaque nouveau fichier ajouté dans annonces/ sur la branche main.
+# Le patron humain doit enregistrer l'adresse du webhook Discord dans les secrets du dépôt :
+# Settings → Secrets and variables → Actions → New repository secret → DISCORD_WEBHOOK_URL.
+
+on:
+  push:
+    branches: [main]
+    paths: ['annonces/**.md']
+
+permissions:
+  contents: read
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Publier les nouvelles annonces
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          AVANT: ${{ github.event.before }}
+        run: |
+          if [ -z "$WEBHOOK" ]; then
+            echo "::warning::Secret DISCORD_WEBHOOK_URL absent : rien n'est publié."
+            exit 0
+          fi
+          if git cat-file -e "$AVANT" 2>/dev/null; then
+            FICHIERS=$(git diff --name-only --diff-filter=A "$AVANT" HEAD -- 'annonces/*.md')
+          else
+            FICHIERS=$(git show --name-only --diff-filter=A --pretty=format: HEAD -- 'annonces/*.md')
+          fi
+          for f in $FICHIERS; do
+            [ "$(basename "$f")" = "README.md" ] && continue
+            echo "Publication de $f"
+            jq -n --rawfile c "$f" '{content: ($c | .[0:2000]), username: "Studio", allowed_mentions: {parse: []}}' \
+              | curl -fsS -H "Content-Type: application/json" -d @- "$WEBHOOK"
+            sleep 2
+          done

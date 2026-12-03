@@ -16,6 +16,7 @@ Voir le [catalogue](catalogue.md).
 | **Logique** | Le code du jeu, les bots, le multijoueur, Supabase, la publication. |
 | **Son** | Musique et bruitages originaux, synthétisés par le code. |
 | **Testeur** | Vérifie que tout marche avant chaque mise en ligne. |
+| **Communication** | Annonces sur le serveur Discord, appels aux testeurs, récap régulier, synthèse des avis. |
 
 Chaque jeu a sa propre équipe : les mêmes rôles, guidés par la fiche du jeu dans [`jeux/`](jeux/).
 
@@ -31,5 +32,8 @@ Dans Claude (PC, tablette ou téléphone), avec ce dépôt et celui du jeu conce
 Les propositions arrivent dans les **issues** de ce dépôt. Pour décider : ajoutez le label `validé` ou `refusé`,
 ou répondez en commentaire. Les réalisations arrivent en **pull request** dans le dépôt du jeu : la fusionner met
 le jeu à jour en ligne.
+
+Les annonces Discord se publient toutes seules depuis le dossier [`annonces/`](annonces/), une fois le webhook
+enregistré (voir `.github/workflows/discord.yml`).
 
 Les règles complètes du studio sont dans [`CLAUDE.md`](CLAUDE.md).

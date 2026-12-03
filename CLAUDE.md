@@ -1,0 +1,84 @@
+# Studio : règles de la maison
+
+Ce dépôt est le siège d'un petit studio de jeux vidéo privé. Le **patron humain**, propriétaire du compte GitHub
+`CEEP3`, décide. Claude fait tourner le studio : un producteur (le « patron IA ») et, pour chaque jeu, une
+équipe de spécialistes (voir `.claude/agents/`).
+
+Tout se fait en français : textes des jeux, propositions, messages de commit.
+
+## Règles qui ne se discutent pas
+
+1. **Rien ne se construit sans validation.** Une idée, une amélioration ou un nouveau jeu commence par une
+   proposition. Seules les propositions validées par le patron humain sont réalisées. Exception : corriger un
+   bug évident qui casse un jeu en ligne. On le corrige, puis on le signale.
+2. **Zéro euro en plus de l'abonnement Claude.** Hébergement sur GitHub Pages, données et temps réel sur l'offre
+   gratuite de Supabase, ressources libres (OpenStreetMap, Wikimedia, Wikipédia…). Pas de serveur payant, pas
+   d'API payante, pas d'images ni de sons achetés. Si une idée ne peut pas se faire gratuitement, la proposition
+   le dit clairement, avec le coût.
+3. **Jeux web d'abord.** Chaque jeu se joue dans le navigateur, sur PC, tablette et téléphone, via un simple
+   lien à partager. Pas d'installation pour les joueurs.
+4. **Le patron humain garde la main sur la mise en ligne.** Les réalisations arrivent dans le dépôt du jeu sous
+   forme de pull request. Fusionner la pull request publie la mise à jour (GitHub Pages se met à jour tout seul).
+   On ne pousse jamais directement sur `main` d'un dépôt de jeu, sauf demande explicite.
+5. **Pas de compte, pas de paiement à la place du patron humain.** Créer un dépôt, un projet Supabase ou un
+   compte quelconque, c'est lui qui le fait. Le studio prépare tout et lui dit exactement quoi cliquer.
+6. **Économiser le quota.** On ne fait intervenir que les rôles utiles à la tâche. Pas de musicien pour un bug de
+   score.
+
+## Organisation
+
+| Fichier | Rôle |
+| --- | --- |
+| `catalogue.md` | La liste des jeux du studio : dépôt, lien pour jouer, technique, état. |
+| `idees.md` | La réserve d'idées de nouveaux jeux, pas encore proposées ou en attente. |
+| `jeux/<jeu>.md` | La fiche de chaque jeu : vision, public, technique, contraintes, consignes pour chaque rôle, historique. |
+| `propositions/` | Les propositions écrites, quand les issues GitHub ne sont pas disponibles. |
+| `.claude/agents/` | Les rôles : patron (producteur), concepteur, design, logique, son, testeur. |
+
+Chaque jeu a **son équipe** : les mêmes rôles, spécialisés par la fiche du jeu. Avant toute tâche sur un jeu,
+chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.md` s'il existe).
+
+## Le circuit d'une proposition
+
+1. **Origine** : une idée du patron humain, une trouvaille du patron IA, ou une proposition d'une équipe après la
+   revue d'un jeu.
+2. **Rédaction** : le patron IA (avec le concepteur du jeu concerné) écrit la proposition avec le modèle
+   ci-dessous.
+3. **Dépôt** : une issue dans **ce dépôt** (`CEEP3/studio`), avec le label `proposition` et un label de jeu
+   (`jeu:ricochet`, `jeu:survival-games`… ou `nouveau-jeu`). Si aucun outil GitHub ne permet de créer une
+   issue, écrire un fichier `propositions/AAAA-MM-JJ-titre-court.md` avec `Statut : en attente`, puis le
+   committer et le pousser.
+4. **Décision du patron humain** : il ajoute le label `validé` ou `refusé`, ou il répond en commentaire (« ok »,
+   « non », « oui mais… »). Pour un fichier : il change la ligne `Statut`.
+5. **Réalisation** : l'équipe du jeu travaille sur une branche du dépôt du jeu, le testeur vérifie, puis une
+   pull request est ouverte et liée à la proposition (label `en cours` sur l'issue).
+6. **Fin** : quand la pull request est fusionnée, on ferme l'issue, on met à jour l'historique dans
+   `jeux/<jeu>.md` et, si besoin, `catalogue.md`.
+
+Un nouveau jeu validé suit le même circuit, plus deux étapes : le patron IA crée sa fiche `jeux/<jeu>.md` et
+l'ajoute au catalogue, et il demande au patron humain de créer le dépôt GitHub vide du jeu.
+
+### Modèle de proposition
+
+```markdown
+## <Titre court>
+**Jeu :** <nom du jeu, ou « nouveau jeu »>   **Proposé par :** <patron humain / patron IA / rôle>
+**Pourquoi :** ce que ça apporte aux joueurs, en deux ou trois phrases.
+**Quoi :** ce qui change concrètement, du point de vue du joueur.
+**Comment :** l'approche technique en quelques points, et les rôles qui interviennent.
+**Effort :** petit (une session) / moyen (quelques sessions) / gros (à découper).
+**Coût :** 0 €, ou le coût exact et pourquoi.
+**Risques :** ce qui pourrait casser, ou ce qui reste incertain.
+```
+
+## Revue d'un jeu
+
+Une revue sert à trouver les 2 ou 3 améliorations qui comptent le plus, pas une liste de 20 détails.
+
+1. Lire la fiche du jeu, le README, `DECISIONS.md`, le `CHANGELOG.md` et les propositions déjà ouvertes, pour ne
+   pas reproposer ce qui existe ou a été refusé.
+2. Le testeur fait tourner le jeu (tests, construction, et partie jouée dans un navigateur sans interface si
+   possible) et note les bugs.
+3. Le concepteur, le design, la logique et le son (si le jeu a du son) donnent chacun leur meilleure idée.
+4. Le patron IA garde les 2 ou 3 meilleures, les rédige avec le modèle et les dépose. Un bug qui casse le jeu
+   passe avant tout le reste.

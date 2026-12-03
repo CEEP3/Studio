@@ -1,0 +1,58 @@
+# Survival Games : L'Arène
+
+**Dépôt :** [CEEP3/survival-games](https://github.com/CEEP3/survival-games)   **Jouer :**
+<https://ceep3.github.io/survival-games/>
+
+## Vision
+
+Un battle royale de survie en vue de dessus, en pixel art, jouable dans le navigateur en un clic. Douze Tributs,
+une arène générée à chaque partie, la course aux armes de la Corne ou la fuite dans les biomes, et un seul
+survivant. Tendu, lisible, et jouable aussi bien seul contre des bots qu'entre amis.
+
+## Ce qui existe
+
+- Solo contre 1 à 11 bots (4 niveaux), hors ligne possible, trois tailles d'arène.
+- Partie rapide avec matchmaking (sur serveur de jeu) et salon privé à code.
+- Salon privé sans serveur sur la version GitHub Pages : le navigateur de l'hôte fait tourner la partie, mise en
+  relation via Supabase, puis WebRTC entre navigateurs.
+- 9 biomes, coffres, Organisateurs, jour et nuit, faim et soif, spectateurs et sponsors, progression et skins.
+
+Le détail est dans le README et `DECISIONS.md` du dépôt.
+
+## Technique
+
+- TypeScript, Vite, PixiJS v8 ; serveur Node + ws (optionnel, non hébergé gratuitement).
+- `shared/` : simulation déterministe commune au serveur et au mode Solo (Web Worker).
+- Tout le pixel art est généré par le code et tous les sons sont synthétisés en Web Audio : aucun fichier image
+  ou audio.
+- Tests Vitest, typecheck, lint ; publication de la version statique sur GitHub Pages (`VITE_STATIC=1`).
+
+## Contraintes
+
+- Gratuit : la version qui compte est la version GitHub Pages, sans serveur de jeu. Tout ce qui demande un
+  serveur allumé en continu est hors budget.
+- Pas de serveur relais (TURN) gratuit : certains réseaux très verrouillés ne peuvent pas rejoindre une partie.
+- La mise en relation utilise la table `ricochet_messages` du projet Supabase de Ricochet.
+
+## Consignes pour l'équipe
+
+- **Concepteur :** garder des parties courtes et lisibles ; chaque ajout doit marcher aussi contre les bots.
+- **Design :** rester dans le pixel art généré par le code (rendu ~480×270 agrandi, sans lissage) ; penser aux
+  commandes tactiles.
+- **Logique :** toute règle de jeu va dans `shared/` pour rester identique en Solo, en salon privé et sur
+  serveur. Lancer `npm run typecheck`, `npm test` et la construction.
+- **Son :** prolonger le synthétiseur Web Audio existant (`client/audio/`).
+- **Testeur :** tester le Solo, le salon privé sans serveur entre deux onglets (`?p2p&signal=local`), et la taille
+  téléphone en paysage.
+
+## Pistes déjà évoquées
+
+- Idée du patron humain : un bouton « Jouer » qui fait entrer directement dans une partie publique avec des
+  joueurs du monde entier, façon agar.io. S'il n'y a personne, le navigateur crée la partie sans que le joueur le
+  voie, avec des bots remplacés au fur et à mesure par les vrais joueurs ; si l'hôte part, un autre joueur
+  reprend la main. Gratuit, sur la base du salon privé sans serveur. **Mise de côté pour l'instant, à proposer
+  quand le patron humain le souhaitera.**
+
+## Historique
+
+- 2026-12 : fiche créée à l'ouverture du studio.

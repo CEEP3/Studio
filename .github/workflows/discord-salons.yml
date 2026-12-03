@@ -34,13 +34,35 @@ jobs:
 
       - name: Vérifier les secrets
         env:
-          T: ${{ secrets.DISCORD_BOT_TOKEN }}
-          G: ${{ secrets.DISCORD_GUILD_ID }}
+          S_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          S_GUILD: ${{ secrets.DISCORD_GUILD_ID }}
+          V_TOKEN: ${{ vars.DISCORD_BOT_TOKEN }}
+          V_GUILD: ${{ vars.DISCORD_GUILD_ID }}
         run: |
-          if [ -z "$T" ] || [ -z "$G" ]; then
-            echo "::error::Secrets DISCORD_BOT_TOKEN et DISCORD_GUILD_ID nécessaires."
-            exit 1
+          ok=1
+          verifier() {  # nom, valeur du secret, valeur de la variable
+            if [ -n "$2" ]; then
+              echo "OK : le secret $1 est bien présent ($(printf %s "$2" | wc -c) caractères)."
+            elif [ -n "$3" ]; then
+              echo "::error::$1 est rangé dans l'onglet Variables. Il doit être dans Secrets → Repository secrets : recréez-le là, puis supprimez la variable."
+              ok=0
+            else
+              echo "::error::Le secret $1 est introuvable dans Secrets → Repository secrets du dépôt studio (absent, mal nommé, ou rangé dans Environment secrets)."
+              ok=0
+            fi
+          }
+          verifier DISCORD_BOT_TOKEN "$S_TOKEN" "$V_TOKEN"
+          verifier DISCORD_GUILD_ID "$S_GUILD" "$V_GUILD"
+          case "$S_TOKEN" in *" "*) echo "::warning::Le token contient un espace : recollez-le sans espace ni « Bot » devant.";; esac
+          if [ -n "$S_TOKEN" ] && printf %s "$S_TOKEN" | grep -Eq '^[0-9]+$'; then
+            echo "::error::DISCORD_BOT_TOKEN ne contient que des chiffres : c'est un identifiant, pas le token du bot."
+            ok=0
           fi
+          if [ -n "$S_GUILD" ] && ! printf %s "$S_GUILD" | grep -Eq '^[0-9]+$'; then
+            echo "::error::DISCORD_GUILD_ID doit contenir uniquement des chiffres (l'identifiant du serveur)."
+            ok=0
+          fi
+          [ "$ok" = 1 ] || exit 1
 
       - name: Relire la trame du serveur
         if: github.event_name == 'workflow_dispatch'

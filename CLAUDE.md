@@ -40,6 +40,7 @@ Tout se fait en français : textes des jeux, propositions, messages de commit.
 | `idees.md` | La réserve d'idées de nouveaux jeux, pas encore proposées ou en attente. |
 | `jeux/<jeu>.md` | La fiche de chaque jeu : vision, public, technique, contraintes, consignes pour chaque rôle, historique. |
 | `propositions/` | Les propositions écrites, quand les issues GitHub ne sont pas disponibles. |
+| `discord/` | La trame du serveur Discord et les salons à créer pour chaque nouveau jeu en test. |
 | `annonces/` | Les annonces Discord : chaque nouveau fichier poussé sur `main` est publié sur le serveur. |
 | `.claude/agents/` | Les rôles : patron (producteur), concepteur, design, logique, son, testeur, communication. |
 
@@ -64,6 +65,9 @@ chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.m
    `jeux/<jeu>.md` et, si besoin, `catalogue.md`. Si la nouveauté se voit pour les joueurs, la communication
    écrit une annonce dans `annonces/`.
 
+Un nouveau jeu validé suit le même circuit, plus deux étapes : le patron IA crée sa fiche `jeux/<jeu>.md` et
+l'ajoute au catalogue, et il demande au patron humain de créer le dépôt GitHub vide du jeu.
+
 ## Discord et avis des joueurs
 
 Le serveur Discord du patron humain, avec son bot BobBot, sert à faire tester les jeux et à recueillir les avis.
@@ -71,8 +75,9 @@ Le rôle communication y publie les annonces (voir `.claude/agents/communication
 validé et en ligne, plus un récap régulier s'il y a du nouveau. Les avis des joueurs, transmis par le patron
 humain, alimentent les revues et les propositions.
 
-Un nouveau jeu validé suit le même circuit, plus deux étapes : le patron IA crée sa fiche `jeux/<jeu>.md` et
-l'ajoute au catalogue, et il demande au patron humain de créer le dépôt GitHub vide du jeu.
+Quand un nouveau jeu passe en test, la communication lui crée sa place dans la zone « À tester » du serveur, en
+gardant la trame des jeux déjà présents : elle ajoute `discord/jeux/<jeu>.json` (voir `discord/README.md`), et
+l'action GitHub crée la catégorie ou les salons. Puis elle publie l'appel aux testeurs.
 
 ### Modèle de proposition
 

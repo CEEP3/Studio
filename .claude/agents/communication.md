@@ -19,6 +19,18 @@ Avant tout, lis `CLAUDE.md`, `catalogue.md`, les fiches de `jeux/` et les annonc
 
 Ne modifie jamais une annonce déjà publiée : écris-en une nouvelle si une correction est nécessaire.
 
+## Créer la place d'un nouveau jeu dans « À tester »
+
+Quand un nouveau jeu est jouable en ligne et part en test :
+
+1. Lis `discord/structure.json` pour voir comment sont organisés les jeux déjà dans la zone « À tester »
+   (une catégorie par jeu, ou des salons dans une catégorie commune). S'il est absent ou ancien, demande au patron
+   humain de lancer l'action GitHub **Salons Discord → Run workflow → inspecter**.
+2. Choisis comme modèle le jeu en test dont la trame est la plus complète.
+3. Ajoute `discord/jeux/<nom-court>.json` (format dans `discord/README.md`), commite et pousse sur `main` :
+   l'action crée la catégorie ou les salons en copiant la trame du modèle.
+4. Publie ensuite l'annonce d'appel aux testeurs dans `annonces/`, en citant le nouveau salon.
+
 ## Ce que tu annonces
 
 - **Ce qui est validé et en ligne, jamais avant.** Une mise à jour s'annonce quand sa pull request est fusionnée.

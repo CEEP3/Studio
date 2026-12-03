@@ -1,0 +1,69 @@
+name: Salons Discord
+
+# Crée la catégorie et les salons Discord d'un nouveau jeu, en copiant la trame d'un jeu déjà en test.
+# Secrets à enregistrer (Settings → Secrets and variables → Actions) :
+#   DISCORD_BOT_TOKEN : la clé du bot (BobBot), qui doit avoir les droits « Gérer les salons » et « Gérer les rôles »
+#   DISCORD_GUILD_ID  : l'identifiant du serveur Discord
+
+on:
+  push:
+    branches: [main]
+    paths: ['discord/jeux/*.json']
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "inspecter = relire la trame du serveur dans discord/structure.json"
+        required: true
+        default: inspecter
+        type: choice
+        options: [inspecter]
+
+permissions:
+  contents: write
+
+jobs:
+  salons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Vérifier les secrets
+        env:
+          T: ${{ secrets.DISCORD_BOT_TOKEN }}
+          G: ${{ secrets.DISCORD_GUILD_ID }}
+        run: |
+          if [ -z "$T" ] || [ -z "$G" ]; then
+            echo "::error::Secrets DISCORD_BOT_TOKEN et DISCORD_GUILD_ID nécessaires."
+            exit 1
+          fi
+
+      - name: Relire la trame du serveur
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+        run: |
+          node scripts/discord.mjs inspecter
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add discord/structure.json
+          git diff --cached --quiet || (git commit -m "Discord : trame du serveur mise à jour" && git push)
+
+      - name: Créer les salons des nouveaux jeux
+        if: github.event_name == 'push'
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+          AVANT: ${{ github.event.before }}
+        run: |
+          if git cat-file -e "$AVANT" 2>/dev/null; then
+            FICHIERS=$(git diff --name-only --diff-filter=A "$AVANT" HEAD -- 'discord/jeux/*.json')
+          else
+            FICHIERS=$(git show --name-only --diff-filter=A --pretty=format: HEAD -- 'discord/jeux/*.json')
+          fi
+          for f in $FICHIERS; do node scripts/discord.mjs creer "$f"; done

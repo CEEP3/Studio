@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le QG du studio a déménagé</title>
+<script>
+  // Garde la fin de l'adresse (#…, ?…, sous-page) en passant sur le serveur CEEP3.
+  (function () {
+    var base = '/studio/', p = location.pathname, reste = '';
+    if (p.toLowerCase().indexOf(base.toLowerCase()) === 0) reste = p.slice(base.length);
+    location.replace('https://serveur.tail43c9a7.ts.net/studio/' + reste + location.search + location.hash);
+  })();
+</script>
+<meta http-equiv="refresh" content="1; url=https://serveur.tail43c9a7.ts.net/studio/">
+</head>
+<body style="font-family: system-ui, sans-serif; max-width: 32rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.5">
+<h1>Le QG du studio a déménagé</h1>
+<p>Nouvelle adresse : <a href="https://serveur.tail43c9a7.ts.net/studio/">https://serveur.tail43c9a7.ts.net/studio/</a></p>
+<p>Si tu avais installé l'appli, réinstalle-la depuis cette nouvelle adresse.</p>
+</body>
+</html>

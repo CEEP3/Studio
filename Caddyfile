@@ -1,0 +1,19 @@
+# Petit serveur web de l'appli sur le serveur CEEP3 (dans son conteneur Docker).
+# Le Caddy du serveur lui transmet les visites de /<nom-de-l-appli>/… sans ce préfixe.
+{
+	admin off
+}
+
+:8080 {
+	root * /srv
+	encode zstd gzip
+
+	# Pages, manifeste, service worker et données : le navigateur vérifie toujours s'il y a du neuf
+	@frais path / *.html /sw.js /registerSW.js /manifest.webmanifest *.json /data/*
+	header @frais Cache-Control "no-cache"
+
+	@manifeste path *.webmanifest
+	header @manifeste Content-Type "application/manifest+json"
+
+	file_server
+}

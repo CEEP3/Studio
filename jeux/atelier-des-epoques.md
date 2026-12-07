@@ -1,7 +1,7 @@
 # L'Atelier des époques
 
 **Dépôt :** [CEEP3/atelier-des-epoques](https://github.com/CEEP3/atelier-des-epoques)   **Jouer :**
-<https://ceep3.github.io/atelier-des-epoques/>
+<https://serveur.tail43c9a7.ts.net/atelier-des-epoques/>
 
 ## Vision
 
@@ -28,7 +28,7 @@ Repères d'équilibrage (joueur robot) : Préhistoire ≈ 11 min, Antiquité ≈
 - HTML, CSS, JavaScript sans dépendance ni étape de construction ; PWA installable et hors ligne.
 - Données de jeu (ressources, inventions, jalons, époques) dans un fichier séparé du moteur.
 - Sauvegarde dans le navigateur + code d'export/import. Pas de compte dans la première version.
-- Publication sur GitHub Pages par une action.
+- Servi par le serveur CEEP3 (Docker + Caddy), mis à jour à chaque modification de `main`.
 
 ## Contraintes
 

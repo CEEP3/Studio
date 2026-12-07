@@ -20,7 +20,7 @@
     {
       "nom": "Rift Vault",
       "resume": "Collection, prix et decks pour le jeu de cartes Riftbound, avec scanner de cartes.",
-      "lien": "https://ceep3.github.io/riftbound-vault/",
+      "lien": "https://serveur.tail43c9a7.ts.net/riftbound-vault/",
       "depot": "CEEP3/riftbound-vault",
       "etat": "En ligne",
       "type": "appli"
@@ -28,7 +28,7 @@
     {
       "nom": "Coach volley",
       "resume": "Exercices, séances et ardoise tactique pour l'entraîneur de volley (4-2), hors ligne.",
-      "lien": "https://ceep3.github.io/coach-volley/",
+      "lien": "https://serveur.tail43c9a7.ts.net/coach-volley/",
       "depot": "CEEP3/coach-volley",
       "etat": "En ligne",
       "type": "appli"

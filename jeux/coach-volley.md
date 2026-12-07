@@ -1,7 +1,7 @@
 # Coach volley
 
 **Type :** application (pas un jeu)   **Dépôt :** [CEEP3/coach-volley](https://github.com/CEEP3/coach-volley)
-**Ouvrir :** <https://ceep3.github.io/coach-volley/>
+**Ouvrir :** <https://serveur.tail43c9a7.ts.net/coach-volley/>
 
 ## Vision
 
@@ -18,7 +18,7 @@ Détail dans le README du dépôt.
 
 - Fichiers statiques (`index.html`, service worker `sw.js`, manifeste) : application installable et hors ligne.
 - Données sur l'appareil (stockage du navigateur), avec sauvegarde et import.
-- Publication sur GitHub Pages à chaque modification de `main`.
+- Servie par le serveur CEEP3 (Docker + Caddy), mise à jour à chaque modification de `main`.
 
 ## Contraintes
 

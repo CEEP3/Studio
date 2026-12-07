@@ -1,7 +1,7 @@
 # Rift Vault
 
 **Type :** application (pas un jeu)   **Dépôt :** [CEEP3/riftbound-vault](https://github.com/CEEP3/riftbound-vault)
-**Ouvrir :** <https://ceep3.github.io/riftbound-vault/>
+**Ouvrir :** <https://serveur.tail43c9a7.ts.net/riftbound-vault/>
 
 ## Vision
 
@@ -19,7 +19,8 @@ builder avec vérification des règles, calendrier des sets et cartes à venir. 
 - TypeScript + Vite, application installable (PWA). Données de l'utilisateur dans le navigateur (IndexedDB).
 - Cartes : API ouverte Riftcodex. Prix : API CardTrader (secret `CARDTRADER_TOKEN` du dépôt), repli sur les
   fichiers publics Cardmarket. Images : CDN officiel de Riot.
-- Publication sur GitHub Pages à chaque push, puis chaque nuit avec les nouvelles données.
+- Servie par le serveur CEEP3 (Docker + Caddy) : reconstruite à chaque modification de `main`, et chaque nuit
+  avec les nouvelles cartes et les prix du jour.
 
 ## Contraintes
 

@@ -13,7 +13,7 @@ de commit par son nom entre crochets (`[patron]`, `[concepteur]`, `[design]`, `[
 1. **Rien ne se construit sans validation.** Une idée, une amélioration ou un nouveau jeu commence par une
    proposition. Seules les propositions validées par le patron humain sont réalisées. Exception : corriger un
    bug évident qui casse un jeu en ligne. On le corrige, puis on le signale.
-2. **Zéro euro en plus de l'abonnement Claude.** Hébergement sur GitHub Pages, données et temps réel sur l'offre
+2. **Zéro euro en plus de l'abonnement Claude.** Hébergement sur le serveur de la maison (serveur CEEP3) ou GitHub Pages, données et temps réel sur l'offre
    gratuite de Supabase, ressources libres (OpenStreetMap, Wikimedia, Wikipédia…). Pas de serveur payant, pas
    d'API payante, pas d'images ni de sons achetés. Si une idée ne peut pas se faire gratuitement, la proposition
    le dit clairement, avec le coût.
@@ -27,7 +27,7 @@ de commit par son nom entre crochets (`[patron]`, `[concepteur]`, `[design]`, `[
    Les magasins officiels sont payants (Google Play : frais d'inscription uniques ; App Store : abonnement
    annuel) et ne se proposent qu'avec le coût indiqué.
 4. **Le patron humain garde la main sur la mise en ligne.** Les réalisations arrivent dans le dépôt du jeu sous
-   forme de pull request. Fusionner la pull request publie la mise à jour (GitHub Pages se met à jour tout seul).
+   forme de pull request. Fusionner la pull request publie la mise à jour (le serveur CEEP3, ou GitHub Pages, se met à jour tout seul).
    On ne pousse jamais directement sur `main` d'un dépôt de jeu, sauf demande explicite.
 5. **Pas de compte, pas de paiement à la place du patron humain.** Créer un dépôt, un projet Supabase ou un
    compte quelconque, c'est lui qui le fait. Le studio prépare tout et lui dit exactement quoi cliquer.
@@ -70,8 +70,11 @@ chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.m
 Un nouveau jeu validé suit le même circuit, plus deux étapes : le patron IA crée sa fiche `jeux/<jeu>.md` et
 l'ajoute au catalogue, et il demande au patron humain de créer le dépôt GitHub vide du jeu, en lui proposant un
 nom court en minuscules avec des tirets (par exemple `carte-mystere`). Ce nom donne l'adresse du jeu :
-`https://ceep3.github.io/<nom-du-dépôt>/`. La logique ajoute dans le dépôt l'action de publication sur GitHub
-Pages ; le patron humain règle une seule fois **Settings → Pages → Source : GitHub Actions**.
+`https://serveur.tail43c9a7.ts.net/<nom-du-dépôt>/`. La logique ajoute dans le dépôt un `Dockerfile`, un
+`compose.yml` (port lié à 127.0.0.1, sur un port libre) et un `Caddyfile`, sur le modèle de `coach-volley`, et le
+jeu n'utilise que des chemins relatifs. Après la fusion, Claude installe le jeu sur le serveur : clone dans
+`~/apps/<nom-du-dépôt>`, puis route `/<nom-du-dépôt>/` dans le Caddy du serveur. Ensuite, chaque fusion sur
+`main` le met à jour tout seul.
 
 Le studio s'occupe aussi des **applications** du patron humain (voir le catalogue) : mêmes règles, même circuit.
 

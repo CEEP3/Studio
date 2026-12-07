@@ -1,6 +1,6 @@
 name: QG du studio
 
-# Publie le QG (dossier qg/) sur GitHub Pages à chaque mise à jour de main.
+# Le QG est servi par le serveur CEEP3 (https://serveur.tail43c9a7.ts.net/studio/) ; GitHub Pages ne publie plus qu'une redirection.
 # Réglage à faire une seule fois : Settings → Pages → Source : « GitHub Actions ».
 
 on:
@@ -25,14 +25,10 @@ jobs:
       url: ${{ steps.deploiement.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Préparer les données du QG
-        run: node scripts/qg-data.mjs
+      # Le QG est maintenant servi par le serveur CEEP3 : Pages ne publie plus qu'une redirection.
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: qg
+          path: pages-redirection
       - id: deploiement
         uses: actions/deploy-pages@v4

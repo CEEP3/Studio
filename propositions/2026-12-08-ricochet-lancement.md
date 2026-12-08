@@ -1,4 +1,4 @@
-Statut : en attente (dossier de lancement, phase 5 : décisions du patron humain en cours, 3 sur 8 prises, voir la fin)
+Statut : validé (8/12/2026, avec les choix listés dans « Décisions prises »)
 
 ## Ricochet : dossier de lancement public
 
@@ -322,6 +322,14 @@ seulement si** le jeu dépasse durablement 2 000 joueurs actifs par mois ; **C n
   Cloudflare Tunnel (décision 3 : sans objet, il demande un domaine). Ricochet reste à son adresse actuelle ;
   l'option A de la nuit reste possible gratuitement avec l'adresse offerte par Cloudflare Pages (`….pages.dev`),
   qui demande seulement un compte Cloudflare gratuit.
+- **1. Nuit (8/12/2026) : option A**, pages du jeu sur Cloudflare Pages (adresse gratuite `….pages.dev`), comptes et
+  multijoueur toujours sur le serveur (endormis la nuit, avec un message clair).
+- **4. Mentions légales : anonymat pour l'instant**, Cloudflare Pages étant l'hébergeur des pages ; contact sans
+  adresse e-mail personnelle.
+- **6. Plan de communication : dès que possible**, avec les semaines 3 et 7 remplacées (corrections d'après les
+  premiers retours ; défis à thème).
+- **7. Revenus : dons (Liberapay)**, bouton discret, sans avantage dans le jeu.
+- **8. Licence de Wikipédia : oui**, tout de suite.
 
 ## Sources consultées (décembre 2026)
 

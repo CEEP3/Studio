@@ -8,8 +8,14 @@
 //       Avec « forum » : crée la publication du nouveau jeu dans ce forum (cas du serveur actuel : « à-tester »).
 //       Avec « modele » : crée la catégorie ou les salons du nouveau jeu en copiant ceux d'un jeu existant.
 //
+//   node scripts/discord.mjs message discord/messages/<fichier>.json
+//       Écrit un message dans des publications déjà existantes d'un forum (par exemple pour annoncer une
+//       nouvelle adresse dans la publication de chaque appli), et peut corriger un texte (un lien) dans le
+//       premier message de la publication, s'il a été écrit par le bot. Un message déjà présent n'est pas reposté.
+//
 // Variables : DISCORD_BOT_TOKEN, DISCORD_GUILD_ID.
 // Test sans Discord : DISCORD_FIXTURE=<structure.json> affiche ce qui serait créé, sans rien créer.
+// Essai sur le vrai serveur sans rien publier : DISCORD_ESSAI=1 (lecture seule, pour « message »).
 
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
@@ -17,6 +23,7 @@ const API = 'https://discord.com/api/v10';
 const TOKEN = process.env.DISCORD_BOT_TOKEN;
 const GUILD = process.env.DISCORD_GUILD_ID;
 const FIXTURE = process.env.DISCORD_FIXTURE;
+const ESSAI = process.env.DISCORD_ESSAI === '1';
 
 const TYPES = { 0: 'texte', 2: 'vocal', 4: 'catégorie', 5: 'annonces', 13: 'conférence', 15: 'forum', 16: 'média' };
 const pause = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -202,11 +209,60 @@ async function creer(fichier) {
   console.log('Terminé.');
 }
 
+// Écrit dans des publications existantes d'un forum. Fichier :
+// { "forum": "à-tester", "messages": [ { "publication": "Coach volley", "message": "…",
+//   "remplacer": { "ancien texte": "nouveau texte" } } ] }
+async function messages(fichier) {
+  const spec = JSON.parse(readFileSync(fichier, 'utf8'));
+  if (!spec.forum || !Array.isArray(spec.messages)) throw new Error(`${fichier} : « forum » et « messages » sont obligatoires.`);
+  const tous = await salonsDuServeur();
+  const forum = tous.find((c) => c.type === 15 && slug(c.name) === slug(spec.forum))
+    ?? tous.find((c) => c.type === 15 && slug(c.name).includes(slug(spec.forum)));
+  if (!forum) throw new Error(`Forum « ${spec.forum} » introuvable.`);
+  const moi = (await api('GET', '/users/@me')).id;
+  let fils = ((await api('GET', `/guilds/${GUILD}/threads/active`)).threads ?? []).filter((t) => t.parent_id === forum.id);
+  try {
+    fils = fils.concat((await api('GET', `/channels/${forum.id}/threads/archived/public?limit=100`)).threads ?? []);
+  } catch { /* historique illisible : publications actives seulement */ }
+  let erreurs = 0;
+  for (const m of spec.messages) {
+    const texte = String(m.message ?? '').trim();
+    const cible = slug(m.publication ?? '');
+    const pub = fils.find((t) => slug(t.name) === cible) ?? fils.find((t) => slug(t.name).includes(cible));
+    if (!pub) { console.log(`❌ Publication « ${m.publication} » introuvable dans #${forum.name}.`); erreurs++; continue; }
+    if (!texte || texte.length > 2000) { console.log(`❌ « ${pub.name} » : message vide ou trop long (${texte.length}/2000).`); erreurs++; continue; }
+    console.log(`Publication « ${pub.name} »${pub.thread_metadata?.locked ? ' (verrouillée)' : ''}`);
+
+    // 1. Corriger le premier message (s'il vient du bot)
+    if (m.remplacer && Object.keys(m.remplacer).length) {
+      try {
+        const premier = await api('GET', `/channels/${pub.id}/messages/${pub.id}`);
+        let nouveau = premier.content ?? '';
+        for (const [a, b] of Object.entries(m.remplacer)) nouveau = nouveau.split(a).join(b);
+        if (nouveau === premier.content) console.log('  premier message : rien à corriger');
+        else if (premier.author?.id !== moi) console.log('  premier message : écrit par quelqu\'un d\'autre que le bot, à corriger à la main');
+        else if (ESSAI) console.log('  premier message : serait corrigé');
+        else { await api('PATCH', `/channels/${pub.id}/messages/${pub.id}`, { content: nouveau, allowed_mentions: { parse: [] } }); console.log('  premier message : corrigé'); }
+      } catch (e) { console.log(`  premier message : illisible (${e.message.slice(0, 80)})`); }
+    }
+
+    // 2. Poster le message, sauf s'il y est déjà
+    const recents = await api('GET', `/channels/${pub.id}/messages?limit=50`);
+    if (recents.some((r) => (r.content ?? '').trim() === texte)) { console.log('  message : déjà publié, rien à faire'); continue; }
+    if (ESSAI) { console.log('  message : serait publié :\n' + texte.replace(/^/gm, '    | ')); continue; }
+    await api('POST', `/channels/${pub.id}/messages`, { content: texte, allowed_mentions: { parse: [] } });
+    console.log('  message : publié');
+  }
+  if (ESSAI) console.log('(essai : rien n\'a été publié ni modifié)');
+  if (erreurs) throw new Error(`${erreurs} publication(s) non traitée(s).`);
+}
+
 const [cmd, arg] = process.argv.slice(2);
 try {
   if (cmd === 'inspecter') await inspecter();
   else if (cmd === 'creer' && arg) await creer(arg);
-  else { console.error('Usage : node scripts/discord.mjs inspecter | creer discord/jeux/<jeu>.json'); process.exit(2); }
+  else if (cmd === 'message' && arg) await messages(arg);
+  else { console.error('Usage : node scripts/discord.mjs inspecter | creer discord/jeux/<jeu>.json | message discord/messages/<fichier>.json'); process.exit(2); }
 } catch (e) {
   console.error(e.message);
   process.exit(1);

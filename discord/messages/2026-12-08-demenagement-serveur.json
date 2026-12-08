@@ -1,0 +1,26 @@
+{
+  "forum": "à-tester",
+  "messages": [
+    {
+      "publication": "Coach volley",
+      "message": "🏠 **Coach volley a déménagé** : https://serveur.tail43c9a7.ts.net/coach-volley/\n\nSur chaque appareil, ouvrez une fois l'ancien lien (ou l'appli déjà installée) : vos joueurs, équipes et séances vous suivent tout seuls jusqu'à la nouvelle adresse. Ensuite, réinstallez l'appli depuis la nouvelle adresse et supprimez l'ancienne icône.\n\nLe lien en haut de cette publication est à jour. Un souci avec le déménagement ? Dites-le ici 👇",
+      "remplacer": {
+        "https://ceep3.github.io/coach-volley/": "https://serveur.tail43c9a7.ts.net/coach-volley/"
+      }
+    },
+    {
+      "publication": "Rift Vault",
+      "message": "🏠 **Rift Vault a déménagé** : https://serveur.tail43c9a7.ts.net/riftbound-vault/\n\nSur chaque appareil, ouvrez une fois l'ancien lien (ou l'appli déjà installée) : votre collection, vos decks et votre liste de souhaits vous suivent tout seuls jusqu'à la nouvelle adresse. Ensuite, réinstallez l'appli depuis la nouvelle adresse et supprimez l'ancienne icône.\n\nLe lien en haut de cette publication est à jour. Un souci avec le déménagement ? Dites-le ici 👇",
+      "remplacer": {
+        "https://ceep3.github.io/riftbound-vault/": "https://serveur.tail43c9a7.ts.net/riftbound-vault/"
+      }
+    },
+    {
+      "publication": "Atelier des époques",
+      "message": "🏠 **L'Atelier des époques a déménagé** : https://serveur.tail43c9a7.ts.net/atelier-des-epoques/\n\nSur chaque appareil, ouvrez une fois l'ancien lien (ou l'appli déjà installée) : votre partie et vos réglages vous suivent tout seuls jusqu'à la nouvelle adresse. Ensuite, réinstallez l'appli depuis la nouvelle adresse et supprimez l'ancienne icône.\n\nLe lien en haut de cette publication est à jour. Un souci avec le déménagement ? Dites-le ici 👇",
+      "remplacer": {
+        "https://ceep3.github.io/atelier-des-epoques/": "https://serveur.tail43c9a7.ts.net/atelier-des-epoques/"
+      }
+    }
+  ]
+}

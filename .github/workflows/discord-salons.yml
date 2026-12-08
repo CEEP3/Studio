@@ -1,6 +1,7 @@
 name: Salons Discord
 
-# Crée la catégorie et les salons Discord d'un nouveau jeu, en copiant la trame d'un jeu déjà en test.
+# Crée la catégorie et les salons Discord d'un nouveau jeu, en copiant la trame d'un jeu déjà en test,
+# et écrit dans des publications existantes du forum (fichiers discord/messages/*.json).
 # Secrets à enregistrer (Settings → Secrets and variables → Actions) :
 #   DISCORD_BOT_TOKEN : la clé du bot (BobBot), qui doit avoir les droits « Gérer les salons » et « Gérer les rôles »
 #   DISCORD_GUILD_ID  : l'identifiant du serveur Discord
@@ -8,7 +9,7 @@ name: Salons Discord
 on:
   push:
     branches: [main]
-    paths: ['discord/jeux/*.json']
+    paths: ['discord/jeux/*.json', 'discord/messages/*.json']
   workflow_dispatch:
     inputs:
       action:
@@ -89,3 +90,17 @@ jobs:
             FICHIERS=$(git show --name-only --diff-filter=A --pretty=format: HEAD -- 'discord/jeux/*.json')
           fi
           for f in $FICHIERS; do node scripts/discord.mjs creer "$f"; done
+
+      - name: Écrire dans les publications existantes
+        if: github.event_name == 'push'
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ secrets.DISCORD_GUILD_ID }}
+          AVANT: ${{ github.event.before }}
+        run: |
+          if git cat-file -e "$AVANT" 2>/dev/null; then
+            FICHIERS=$(git diff --name-only --diff-filter=A "$AVANT" HEAD -- 'discord/messages/*.json')
+          else
+            FICHIERS=$(git show --name-only --diff-filter=A --pretty=format: HEAD -- 'discord/messages/*.json')
+          fi
+          for f in $FICHIERS; do node scripts/discord.mjs message "$f"; done

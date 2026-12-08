@@ -328,7 +328,8 @@ seulement si** le jeu dépasse durablement 2 000 joueurs actifs par mois ; **C n
   adresse e-mail personnelle.
 - **6. Plan de communication : dès que possible**, avec les semaines 3 et 7 remplacées (corrections d'après les
   premiers retours ; défis à thème).
-- **7. Revenus : dons (Liberapay)**, bouton discret, sans avantage dans le jeu.
+- **7. Revenus : aucun** (8/12/2026). Les dons ont été écartés : ils auraient obligé à publier l'identité de
+  l'éditeur (incompatible avec l'anonymat choisi en 4).
 - **8. Licence de Wikipédia : oui**, tout de suite.
 
 ## Sources consultées (décembre 2026)

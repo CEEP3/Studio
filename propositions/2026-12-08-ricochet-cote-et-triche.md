@@ -1,4 +1,4 @@
-Statut : validée le 8 décembre 2026 par le patron humain (barème tel quel : victoire ≥ +2, 1 clic d'effort par 10 s, réduction d'abandon ≤ 10)
+Statut : réalisée le 8 décembre 2026 (PR ricochet n°4 et n°5) ; validée le 8 décembre 2026 par le patron humain (barème tel quel : victoire ≥ +2, 1 clic d'effort par 10 s, réduction d'abandon ≤ 10)
 
 ## Ricochet : cote plus juste, défi du jour sans triche, retour au menu
 

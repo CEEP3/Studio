@@ -56,3 +56,7 @@ Le détail des règles et du score est dans le README du dépôt.
   `propositions/2026-12-08-ricochet-pocketbase.md` (PR ricochet n°1, 2, 3 et Studio n°7). Compte joueur unique du
   studio ; comptes et progression repris de Supabase (mots de passe compris) ; multijoueur en direct ; l'ancien lien
   GitHub Pages redirige et emporte les données de l'appareil. Supabase gardé deux semaines en secours.
+- 2026-12-08 : cote plus juste et défi du jour sans triche, proposition `propositions/2026-12-08-ricochet-cote-et-triche.md`
+  (idée #8, PR ricochet n°4 et n°5). Défis d'amis et parcours choisis = parties amicales sans cote (aussi sans compte),
+  étiquette Classée/Amicale ; trajets du classement du jour envoyés seulement à qui l'a joué ; barème : victoire ≥ +2,
+  abandon −20 réduit de 1 par clic (au plus un par 10 s) jusqu'à −10 ; bouton « Menu principal » en fin de partie.

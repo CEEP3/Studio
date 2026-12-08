@@ -1,4 +1,4 @@
-Statut : en attente (dossier de lancement, phase 5 : décisions du patron humain en cours, 1 sur 8 prise, voir la fin)
+Statut : en attente (dossier de lancement, phase 5 : décisions du patron humain en cours, 3 sur 8 prises, voir la fin)
 
 ## Ricochet : dossier de lancement public
 
@@ -318,6 +318,10 @@ seulement si** le jeu dépasse durablement 2 000 joueurs actifs par mois ; **C n
 - **5. Android (8/12/2026) : pas pour l'instant.** Ricochet reste un site web (avec l'appli installable déjà
   existante). Pas de Capacitor, pas de Google Play, pas d'`.apk`. Conséquence sur le plan de communication :
   la semaine 3 (testeurs Android) et la semaine 7 (sortie Google Play) sont à remplacer.
+- **Budget (8/12/2026) : aucune dépense pour l'instant.** Donc pas de nom de domaine (décision 2 : aucun) et pas de
+  Cloudflare Tunnel (décision 3 : sans objet, il demande un domaine). Ricochet reste à son adresse actuelle ;
+  l'option A de la nuit reste possible gratuitement avec l'adresse offerte par Cloudflare Pages (`….pages.dev`),
+  qui demande seulement un compte Cloudflare gratuit.
 
 ## Sources consultées (décembre 2026)
 

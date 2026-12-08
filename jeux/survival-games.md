@@ -1,7 +1,7 @@
 # Survival Games : L'Arène
 
 **Dépôt :** [CEEP3/survival-games](https://github.com/CEEP3/survival-games)   **Jouer :**
-<https://ceep3.github.io/survival-games/>
+<https://serveur.tail43c9a7.ts.net/survival/>
 
 ## Vision
 
@@ -13,8 +13,8 @@ survivant. Tendu, lisible, et jouable aussi bien seul contre des bots qu'entre a
 
 - Solo contre 1 à 11 bots (4 niveaux), hors ligne possible, trois tailles d'arène.
 - Partie rapide avec matchmaking (sur serveur de jeu) et salon privé à code.
-- Salon privé sans serveur sur la version GitHub Pages : le navigateur de l'hôte fait tourner la partie, mise en
-  relation via Supabase, puis WebRTC entre navigateurs.
+- Salon privé sans serveur (option `?p2p`, ancienne version GitHub Pages) : le navigateur de l'hôte fait tourner la
+  partie, mise en relation via Supabase, puis WebRTC entre navigateurs.
 - 9 biomes, coffres, Organisateurs, jour et nuit, faim et soif, spectateurs et sponsors, progression et skins.
 
 Le détail est dans le README et `DECISIONS.md` du dépôt.
@@ -25,12 +25,12 @@ Le détail est dans le README et `DECISIONS.md` du dépôt.
 - `shared/` : simulation déterministe commune au serveur et au mode Solo (Web Worker).
 - Tout le pixel art est généré par le code et tous les sons sont synthétisés en Web Audio : aucun fichier image
   ou audio.
-- Tests Vitest, typecheck, lint ; publication de la version statique sur GitHub Pages (`VITE_STATIC=1`).
+- Tests Vitest, typecheck, lint ; servi par le serveur CEEP3 avec son serveur de jeu (https://serveur.tail43c9a7.ts.net/survival/) ;
+  GitHub Pages ne publie plus qu'une redirection qui emporte la progression.
 
 ## Contraintes
 
-- Gratuit : la version qui compte est la version GitHub Pages, sans serveur de jeu. Tout ce qui demande un
-  serveur allumé en continu est hors budget.
+- Gratuit : le serveur de jeu tourne sur le serveur de la maison (serveur CEEP3), sans frais d'hébergement.
 - Pas de serveur relais (TURN) gratuit : certains réseaux très verrouillés ne peuvent pas rejoindre une partie.
 - La mise en relation utilise la table `ricochet_messages` du projet Supabase de Ricochet.
 

@@ -14,7 +14,7 @@ survivant. Tendu, lisible, et jouable aussi bien seul contre des bots qu'entre a
 - Solo contre 1 à 11 bots (4 niveaux), hors ligne possible, trois tailles d'arène.
 - Partie rapide avec matchmaking (sur serveur de jeu) et salon privé à code.
 - Salon privé sans serveur (option `?p2p`, ancienne version GitHub Pages) : le navigateur de l'hôte fait tourner la
-  partie, mise en relation via Supabase, puis WebRTC entre navigateurs.
+  partie, mise en relation par le serveur CEEP3 (PocketBase), puis WebRTC entre navigateurs.
 - 9 biomes, coffres, Organisateurs, jour et nuit, faim et soif, spectateurs et sponsors, progression et skins.
 
 Le détail est dans le README et `DECISIONS.md` du dépôt.
@@ -32,7 +32,8 @@ Le détail est dans le README et `DECISIONS.md` du dépôt.
 
 - Gratuit : le serveur de jeu tourne sur le serveur de la maison (serveur CEEP3), sans frais d'hébergement.
 - Pas de serveur relais (TURN) gratuit : certains réseaux très verrouillés ne peuvent pas rejoindre une partie.
-- La mise en relation utilise la table `ricochet_messages` du projet Supabase de Ricochet.
+- La mise en relation (mode `?p2p`) utilise la collection `survival_salons` de PocketBase, sur le serveur CEEP3
+  (dossier `serveur/` du dépôt).
 
 ## Consignes pour l'équipe
 
@@ -58,3 +59,5 @@ Le détail est dans le README et `DECISIONS.md` du dépôt.
 - 2026-12 : fiche créée à l'ouverture du studio.
 - 2026-12-08 : déménagement sur le serveur CEEP3 (https://serveur.tail43c9a7.ts.net/survival/) ; l'ancien lien GitHub Pages redirige et emporte la progression et les réglages
   enregistrés dans le navigateur. Version complète avec serveur de jeu. Annonce Discord et message dans la publication du forum à-tester.
+- 2026-12-08 : mise en relation des salons privés sans serveur de jeu (`?p2p`) par PocketBase au lieu de Supabase
+  (proposition `propositions/2026-12-08-survival-mise-en-relation.md`, PR n°4 et n°5).

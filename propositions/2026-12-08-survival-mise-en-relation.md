@@ -1,4 +1,4 @@
-Statut : validée le 8 décembre 2026 par le patron humain (choix A : le mode de secours `?p2p` continue après Supabase)
+Statut : réalisée le 8 décembre 2026 (PR survival-games n°4 et n°5) ; validée le 8 décembre 2026 par le patron humain (choix A : le mode de secours `?p2p` continue après Supabase)
 
 ## Survival Games : mise en relation des salons privés par le serveur
 

@@ -1,4 +1,4 @@
-Statut : validée le 8 décembre 2026 par le patron humain (Ricochet déménage sur le serveur : oui ; export : par le
+Statut : réalisée le 8 décembre 2026 (PR ricochet n°1, 2, 3 et Studio n°7) ; validée le 8 décembre 2026 par le patron humain (Ricochet déménage sur le serveur : oui ; export : par le
 serveur, le plus rapide ; risque « PC éteint = Ricochet en ligne indisponible » : accepté)
 
 ## Ricochet passe de Supabase à PocketBase, avec un compte joueur unique pour tout le studio

@@ -1,0 +1,12 @@
+{
+  "forum": "à-tester",
+  "messages": [
+    {
+      "publication": "Ricochet",
+      "message": "🏠 **Ricochet a déménagé** : https://serveur.tail43c9a7.ts.net/ricochet/\n\n👤 Avec un compte : reconnecte-toi une fois avec ton pseudo et ton mot de passe habituels, toute ta progression est là. Sans compte : ouvre une fois l'ancien lien sur chaque appareil, tes parties et ton pseudo te suivent tout seuls.\n\n⚡ Le multijoueur s'affiche maintenant en direct.\n\nLe lien en haut de cette publication est à jour. Un souci avec le déménagement ? Dis-le ici 👇",
+      "remplacer": {
+        "https://ceep3.github.io/ricochet/": "https://serveur.tail43c9a7.ts.net/ricochet/"
+      }
+    }
+  ]
+}

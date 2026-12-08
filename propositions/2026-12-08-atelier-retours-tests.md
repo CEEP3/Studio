@@ -1,4 +1,4 @@
-Statut : en attente (5 points à valider séparément ; les points 1 et 4 attendent aussi l'accord sur l'arbre et la liste des époques)
+Statut : point 5 validé le 8 décembre 2026 par le patron humain et réalisé (branche `plus-de-clic` du jeu, pull request à ouvrir) ; points 1 à 4 en attente (les points 1 et 4 attendent aussi l'accord sur l'arbre et la liste des époques)
 
 ## L'Atelier des époques : améliorations après les premiers tests
 

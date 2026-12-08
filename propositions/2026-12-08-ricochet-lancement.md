@@ -315,6 +315,11 @@ seulement si** le jeu dépasse durablement 2 000 joueurs actifs par mois ; **C n
 
 ### Décisions prises
 
+**Avancement (8/12/2026) : en pause à la demande du patron humain.** Fait : licence Wikipédia, pages légales,
+Cloudflare Workers (https://ricochet.ceep3.workers.dev). Prochaine étape à la reprise : semaine 1 du plan de
+communication (kit de présentation, page itch.io).
+
+
 - **5. Android (8/12/2026) : pas pour l'instant.** Ricochet reste un site web (avec l'appli installable déjà
   existante). Pas de Capacitor, pas de Google Play, pas d'`.apk`. Conséquence sur le plan de communication :
   la semaine 3 (testeurs Android) et la semaine 7 (sortie Google Play) sont à remplacer.

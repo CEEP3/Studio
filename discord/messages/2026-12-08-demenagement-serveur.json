@@ -2,6 +2,13 @@
   "forum": "à-tester",
   "messages": [
     {
+      "publication": "Survival Games",
+      "message": "🏠 **Survival Games a déménagé** : https://serveur.tail43c9a7.ts.net/survival/\n\nC'est la version complète, avec le serveur de jeu : partie rapide et salons privés. Sur chaque appareil, ouvrez une fois l'ancien lien : votre progression (niveau, skins) et vos réglages vous suivent tout seuls jusqu'à la nouvelle adresse.\n\nLe lien en haut de cette publication est à jour. Un souci avec le déménagement ? Dites-le ici 👇",
+      "remplacer": {
+        "https://ceep3.github.io/survival-games/": "https://serveur.tail43c9a7.ts.net/survival/"
+      }
+    },
+    {
       "publication": "Coach volley",
       "message": "🏠 **Coach volley a déménagé** : https://serveur.tail43c9a7.ts.net/coach-volley/\n\nSur chaque appareil, ouvrez une fois l'ancien lien (ou l'appli déjà installée) : vos joueurs, équipes et séances vous suivent tout seuls jusqu'à la nouvelle adresse. Ensuite, réinstallez l'appli depuis la nouvelle adresse et supprimez l'ancienne icône.\n\nLe lien en haut de cette publication est à jour. Un souci avec le déménagement ? Dites-le ici 👇",
       "remplacer": {

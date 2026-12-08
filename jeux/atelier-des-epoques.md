@@ -53,3 +53,8 @@ Repères d'équilibrage (joueur robot) : Préhistoire ≈ 11 min, Antiquité ≈
 - 2026-12-03 : idée #1 envoyée depuis le QG ; piste B choisie et validée par le patron humain.
 - 2026-12-03 : palier 1 livré, testé dans un navigateur sur PC et téléphone, fusionné et mis en ligne par le
   patron humain ; publication Discord dans le forum à-tester et annonce.
+- 2026-12-08 : déménagement sur le serveur CEEP3 (https://serveur.tail43c9a7.ts.net/atelier-des-epoques/) ; l'ancien lien GitHub Pages redirige et emporte la partie
+  enregistrée dans le navigateur. Annonce Discord et message dans la publication du forum à-tester.
+- 2026-12-08 : bug corrigé (hors ligne) : au ménage de ses anciennes versions, l'appli effaçait aussi les copies hors
+  ligne des autres applis de la même adresse (Rift Vault, Coach volley), qui ne s'ouvraient plus sans internet. Testé sans
+  internet dans un vrai navigateur, fusionné par le patron humain.

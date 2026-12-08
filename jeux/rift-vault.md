@@ -42,3 +42,6 @@ builder avec vérification des règles, calendrier des sets et cartes à venir. 
 ## Historique
 
 - 2026-12 : ajoutée au studio.
+- 2026-12-08 : déménagement sur le serveur CEEP3 (https://serveur.tail43c9a7.ts.net/riftbound-vault/) ; l'ancien lien GitHub Pages redirige et emporte la collection, les decks et la liste de souhaits
+  enregistrés dans le navigateur. Annonce Discord et message dans la publication du forum à-tester.
+  Cartes et prix (dont prix par langue CardTrader) mis à jour chaque nuit par le serveur.

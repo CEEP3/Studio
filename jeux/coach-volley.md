@@ -38,3 +38,8 @@ Détail dans le README du dépôt.
 ## Historique
 
 - 2026-12 : ajoutée au studio.
+- 2026-12-08 : déménagement sur le serveur CEEP3 (https://serveur.tail43c9a7.ts.net/coach-volley/) ; l'ancien lien GitHub Pages redirige et emporte les joueurs, équipes et séances
+  enregistrés dans le navigateur. Annonce Discord et message dans la publication du forum à-tester.
+- 2026-12-08 : bug corrigé (hors ligne) : au ménage de ses anciennes versions, l'appli effaçait aussi les copies hors
+  ligne des autres applis de la même adresse (Rift Vault, l'Atelier), qui ne s'ouvraient plus sans internet. Testé sans
+  internet dans un vrai navigateur, fusionné par le patron humain.

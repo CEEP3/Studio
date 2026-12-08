@@ -56,3 +56,5 @@ Le détail est dans le README et `DECISIONS.md` du dépôt.
 ## Historique
 
 - 2026-12 : fiche créée à l'ouverture du studio.
+- 2026-12-08 : déménagement sur le serveur CEEP3 (https://serveur.tail43c9a7.ts.net/survival/) ; l'ancien lien GitHub Pages redirige et emporte la progression et les réglages
+  enregistrés dans le navigateur. Version complète avec serveur de jeu. Annonce Discord et message dans la publication du forum à-tester.

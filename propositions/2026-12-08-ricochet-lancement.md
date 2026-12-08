@@ -1,4 +1,4 @@
-Statut : en attente (dossier de lancement, phase 5 : décisions du patron humain attendues, voir la fin)
+Statut : en attente (dossier de lancement, phase 5 : décisions du patron humain en cours, 1 sur 8 prise, voir la fin)
 
 ## Ricochet : dossier de lancement public
 
@@ -312,6 +312,12 @@ seulement si** le jeu dépasse durablement 2 000 joueurs actifs par mois ; **C n
 7. **Revenus** : dons (A) au lancement, rien pour l'instant, ou autre ?
 8. **À faire tout de suite quoi qu'il arrive (proposé) :** la mention de licence de Wikipédia et le « non affilié à
    Wikimédia » dans le jeu.
+
+### Décisions prises
+
+- **5. Android (8/12/2026) : pas pour l'instant.** Ricochet reste un site web (avec l'appli installable déjà
+  existante). Pas de Capacitor, pas de Google Play, pas d'`.apk`. Conséquence sur le plan de communication :
+  la semaine 3 (testeurs Android) et la semaine 7 (sortie Google Play) sont à remplacer.
 
 ## Sources consultées (décembre 2026)
 

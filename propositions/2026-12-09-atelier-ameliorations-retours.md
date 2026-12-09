@@ -1,4 +1,4 @@
-Statut : en attente
+Statut : validé (9/12/2026 : les 5 points, dans l'ordre 5, 1, 3, 2, 4 ; arbre des bâtiments et liste des époques acceptés)
 
 # L'Atelier des époques : améliorations après les premiers retours
 

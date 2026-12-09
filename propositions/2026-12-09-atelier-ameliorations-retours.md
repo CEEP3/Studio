@@ -205,4 +205,4 @@ point arrive dans sa propre pull request, dans l'ordre des priorités.
 - Point 4, Révolution industrielle : PR n°13, fusionnée (fin du palier 2).
 - Faits des fiches vérifiés sur internet (10 corrections, dont Mejyritch et Schöningen redatés en 2025).
 - Point 4, palier 3 : Ère électrique, Ère numérique, Ère spatiale, fusée et Reliques : PR n°14, fusionnée.
-- Variantes de partie, 3 faits corrigés, correctif d'un blocage (savoir) : PR n°15, à fusionner. Les 5 points sont alors faits.
+- Variantes de partie, 3 faits corrigés, correctif d'un blocage (savoir) : PR n°15, fusionnée. Les 5 points sont faits ; annonce Discord publiée.

@@ -64,3 +64,7 @@ Repères d'équilibrage (joueur robot) : Préhistoire ≈ 11 min, Antiquité ≈
   fiches d'histoire « Le saviez-vous ? » et Carnet d'histoire, 99 fiches dont les faits délicats ont été vérifiés sur
   internet (n°11), Renaissance (n°12) et Révolution industrielle (n°13). Tout fusionné et en ligne (atelier-v1.7).
   Reste le palier 3 (Ère électrique, Ère numérique, Ère spatiale), à détailler et valider.
+- 2026-12-09 (nuit) : palier 3 (Ère électrique, Ère numérique, Ère spatiale, fusée et Reliques, PR n°14) et variantes
+  de nouvelle ère, 3 faits corrigés, correctif d'un blocage de savoir à la Révolution industrielle (n°15). Fusionnés,
+  en ligne (atelier-v1.9). Les 5 points des retours sont faits. Annonce Discord publiée
+  (`annonces/2026-12-09-atelier-grande-mise-a-jour.md`).

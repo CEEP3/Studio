@@ -200,8 +200,8 @@ point arrive dans sa propre pull request, dans l'ordre des priorités.
 - Point 5 (répartition rapide) : PR n°7, fusionnée.
 - Point 1 (évolution des bâtiments) : PR n°8, fusionnée (et n°9 : correctif de cache).
 - Point 3 (événements bonus/malus) : PR n°10, fusionnée.
-- Point 2 (fiches d'histoire et carnet) : PR n°11, à fusionner.
-- Point 4, Renaissance : PR n°12, à fusionner **après** la n°11.
-- Point 4, Révolution industrielle : PR n°13, à fusionner après la n°12 (fin du palier 2).
+- Point 2 (fiches d'histoire et carnet) : PR n°11, fusionnée.
+- Point 4, Renaissance : PR n°12, fusionnée.
+- Point 4, Révolution industrielle : PR n°13, fusionnée (fin du palier 2).
 - Faits des fiches vérifiés sur internet (10 corrections, dont Mejyritch et Schöningen redatés en 2025).
 - Point 4, reste : palier 3 (Ère électrique, Ère numérique, Ère spatiale, fusée et Reliques).

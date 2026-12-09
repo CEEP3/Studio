@@ -58,3 +58,9 @@ Repères d'équilibrage (joueur robot) : Préhistoire ≈ 11 min, Antiquité ≈
 - 2026-12-08 : bug corrigé (hors ligne) : au ménage de ses anciennes versions, l'appli effaçait aussi les copies hors
   ligne des autres applis de la même adresse (Rift Vault, Coach volley), qui ne s'ouvraient plus sans internet. Testé sans
   internet dans un vrai navigateur, fusionné par le patron humain.
+- 2026-12-09 : retours du patron humain (proposition `2026-12-09-atelier-ameliorations-retours.md`, 5 points validés) :
+  répartition rapide −10…+10 / Max / « Répartir les libres » et construction par lots (PR n°7), évolution des
+  bâtiments (n°8), correctif de cache du Caddyfile (n°9), événements avec bonus et malus affichés, parades (n°10),
+  fiches d'histoire « Le saviez-vous ? » et Carnet d'histoire, 99 fiches dont les faits délicats ont été vérifiés sur
+  internet (n°11), Renaissance (n°12) et Révolution industrielle (n°13). Tout fusionné et en ligne (atelier-v1.7).
+  Reste le palier 3 (Ère électrique, Ère numérique, Ère spatiale), à détailler et valider.

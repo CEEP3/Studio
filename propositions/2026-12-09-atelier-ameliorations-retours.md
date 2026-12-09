@@ -204,4 +204,5 @@ point arrive dans sa propre pull request, dans l'ordre des priorités.
 - Point 4, Renaissance : PR n°12, fusionnée.
 - Point 4, Révolution industrielle : PR n°13, fusionnée (fin du palier 2).
 - Faits des fiches vérifiés sur internet (10 corrections, dont Mejyritch et Schöningen redatés en 2025).
-- Point 4, reste : palier 3 (Ère électrique, Ère numérique, Ère spatiale, fusée et Reliques).
+- Point 4, palier 3 : Ère électrique, Ère numérique, Ère spatiale, fusée et Reliques : PR n°14, à fusionner.
+- Reste (facultatif) : les « variantes de partie » des nouvelles ères.

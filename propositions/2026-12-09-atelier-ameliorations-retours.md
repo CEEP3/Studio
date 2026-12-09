@@ -194,3 +194,12 @@ point arrive dans sa propre pull request, dans l'ordre des priorités.
 3. Point 1 : l'**arbre d'évolution** du tableau ci-dessus vous convient-il (noms, regroupement remise et grenier en
    entrepôt, deux nouveaux bâtiments) ?
 4. Point 4 : la liste des 5 époques, leurs ressources et leurs mécaniques vous conviennent-elles ?
+
+## Avancement (9-10/12/2026)
+
+- Point 5 (répartition rapide) : PR n°7, fusionnée.
+- Point 1 (évolution des bâtiments) : PR n°8, fusionnée (et n°9 : correctif de cache).
+- Point 3 (événements bonus/malus) : PR n°10, fusionnée.
+- Point 2 (fiches d'histoire et carnet) : PR n°11, à fusionner.
+- Point 4, Renaissance : PR n°12, à fusionner **après** la n°11.
+- Point 4, reste : Révolution industrielle, Ère électrique, Ère numérique, Ère spatiale (à suivre).

@@ -1,4 +1,4 @@
-Statut : en cours
+Statut : terminé
 
 ## Temps limite par manche en multijoueur
 **Jeu :** Ricochet   **Proposé par :** patron humain

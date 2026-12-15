@@ -61,3 +61,4 @@ Le détail des règles et du score est dans le README du dépôt.
   étiquette Classée/Amicale ; trajets du classement du jour envoyés seulement à qui l'a joué ; barème : victoire ≥ +2,
   abandon −20 réduit de 1 par clic (au plus un par 10 s) jusqu'à −10 ; bouton « Menu principal » en fin de partie.
 - 2026-12-08 : préparation du lancement public (dossier de lancement, phase 5) : mention de licence Wikipédia sous chaque article, pages légales (`infos.html`, éditeur anonyme), pages du jeu servies aussi par Cloudflare Workers sur https://ricochet.ceep3.workers.dev (jouable la nuit sans compte). Pas d'appli Android, pas de domaine, pas de dons pour l'instant. PR n°6, 7 et 8.
+- 2026-12-15 : temps limite par manche en multijoueur (durée et déclenchement au choix de l'hôte : dès le départ, ou quand 1, 2 ou 3 joueurs ont trouvé ; « hors temps » = 0 point), proposition `propositions/2026-12-15-ricochet-temps-limite.md` (PR ricochet n°10).

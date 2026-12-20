@@ -15,22 +15,37 @@ le monde peut jouer ensemble sans console ni appli à installer : chacun prend s
   pensées pour des adultes : humour, questions piquantes, et un **mode « soirée »** plus osé (sous-entendus,
   questions coquines, rien d'explicite) que l'hôte active ou non au moment de créer le salon. Un classement de la
   soirée cumule les points de tous les jeux.
-- **Lot 1, pour le réveillon du 24/12** (4 jeux) :
-  1. **Le Quiz éclair** : questions à choix, plus on répond vite, plus on marque. Thèmes : culture générale, cinéma
-     et séries, musique, années 2000-2010, insolite (plusieurs centaines de questions en français).
-  2. **Le Juste Nombre** : « Combien de marches dans la tour Eiffel ? » Chacun tape un nombre, le plus proche
-     gagne.
-  3. **Qui de nous ?** : « Qui de nous finira la soirée en premier sous la table ? » Chacun vote pour un membre de la tablée, on
-     dévoile les résultats. Fous rires garantis, zéro culture générale nécessaire.
-  4. **L'Intrus** : tout le monde reçoit le même mot secret… sauf un. Chacun donne un indice à voix haute, puis
-     on vote pour démasquer l'intrus.
-- **Lot 2, pour le Nouvel An (31/12)** (4 jeux de plus) :
-  5. **Le Dessin qui voyage** : chacun écrit une phrase, le voisin la dessine, le suivant devine le dessin… On
-     découvre à la fin comment la phrase s'est transformée.
-  6. **Le Mot mystère** : un mot rare est donné ; chacun invente une fausse définition, on vote pour la vraie.
-  7. **Mime en équipes** : le téléphone affiche un mot à mimer, l'équipe a 60 s pour en faire deviner un
-     maximum.
-  8. **Le Plus Rapide** : épreuves de réflexe (toucher dès que l'écran devient vert, taper le plus vite, etc.).
+- **La compétition avant tout.** Chaque jeu rapporte des points au **tournoi de la soirée** : classement
+  en direct, podium animé entre deux jeux, titres rigolos (« Le Picasso du dimanche », « Le pouce le plus
+  rapide »…) et revanche en un bouton. On peut aussi jouer **en équipes** (par exemple deux familles de cousins).
+- **Lot 1, pour le réveillon du 24/12** (4 jeux, dont un dessin et une course) :
+  1. **Le Dessin qui voyage** (dans l'esprit du « téléphone arabe dessiné ») : chacun écrit une phrase, le
+     voisin la dessine, le suivant devine le dessin, et ainsi de suite. À la fin, on rejoue chaque chaîne sur
+     le grand écran, puis on vote pour la plus drôle (points au tournoi).
+  2. **Le Quiz éclair** : questions à choix, plus on répond vite, plus on marque. Thèmes : culture générale,
+     cinéma et séries, musique, années 2000-2010, insolite (plusieurs centaines de questions en français).
+  3. **Qui de nous ?** : « Qui de nous finira la soirée en premier sous la table ? » Chacun vote pour un membre de
+     la tablée, on dévoile les résultats. Points pour ceux qui ont voté comme la majorité.
+  4. **La Course du pouce** : chacun a son coureur sur la piste (affichée sur le grand écran ou sur chaque
+     téléphone) ; on tapote le plus vite possible pour avancer, avec des pièges (zones où il faut alterner deux
+     boutons, bonus à saisir). 30 secondes par course, en manches éliminatoires.
+- **Lot 2, pour le Nouvel An (31/12)** :
+  5. **Devine mon dessin** : un joueur dessine, les autres tapent leur réponse ; le plus rapide marque, le
+     dessinateur aussi si on trouve.
+  6. **Dessin express** : tout le monde dessine le même mot en 60 s, puis vote pour le meilleur (et le pire).
+  7. **La Course secouée** : on secoue son téléphone pour faire avancer son coureur (avec l'accéléromètre ; repli
+     sur le tapotage si le téléphone refuse).
+  8. **La Course d'obstacles** : on incline le téléphone pour diriger sa bille sur un parcours, le premier
+     arrivé gagne.
+  9. **Le Plus Rapide** : épreuves de réflexe (toucher dès que l'écran devient vert, retenir une suite, compter
+     des objets…), éliminations jusqu'au champion.
+  10. **L'Intrus** : tout le monde reçoit le même mot secret… sauf un. Indices à voix haute, puis vote.
+  11. **Le Juste Nombre** : « Combien de marches dans la tour Eiffel ? » Le plus proche gagne.
+  12. **Le Mot mystère** : chacun invente une fausse définition d'un mot rare, on vote pour la vraie.
+  13. **Mime en équipes** : le téléphone affiche un mot à mimer, l'équipe a 60 s pour en faire deviner un
+      maximum.
+- **Mécaniques inspirées de jeux connus, mais tout est à nous** : noms, règles détaillées, dessins et textes
+  sont créés par le studio, sans rien reprendre (ni nom, ni visuel) des jeux existants.
 
 **Comment :**
 - Appli web (PWA) dans un nouveau dépôt, nom proposé : **`la-tablee`** → adresse
@@ -46,8 +61,8 @@ le monde peut jouer ensemble sans console ni appli à installer : chacun prend s
   sur la préversion, et essai sur vrais téléphones Android et iPhone).
 - Sonde Uptime Kuma « La Tablée » ajoutée après la mise en ligne.
 
-**Effort :** gros, découpé : lot 1 (plateforme + 4 jeux) en 2 à 3 sessions, pour une pull request à tester
-le **22 ou 23/12** ; lot 2 avant le 30/12.
+**Effort :** gros, découpé : lot 1 (plateforme, tournoi + 4 jeux) en 2 à 3 sessions, pour une pull request à tester
+le **22 ou 23/12** ; lot 2 avant le 30/12, par ordre de priorité (les jeux non finis passent après les fêtes).
 **Coût :** 0 €. Attention au **quota Claude Pro** (partagé) : construire le lot 1 en 3 jours va en consommer
 beaucoup ; les autres tâches du studio passent après.
 
@@ -57,10 +72,14 @@ beaucoup ; les autres tâches du studio passent après.
   du 24 au 25/12 et du 31/12 au 1/1 (et pour les déjeuners), sinon les parties seraient coupées net.
 - **Internet obligatoire** : chaque téléphone doit avoir le Wi-Fi ou la 4G (le jeu passe par le serveur de la
   maison, comme Ricochet en multijoueur). Le jeu sera aussi léger que possible.
+- **Courses en direct** : le serveur reçoit la position de chaque coureur quelques fois par seconde ; un petit
+  décalage (0,1 à 0,3 s) est possible, c'est le serveur qui décide de l'arrivée pour que ce soit juste.
+- **Accéléromètre** : sur iPhone, il faut toucher « Autoriser » au début de la course ; certains vieux
+  téléphones ne l'ont pas (repli sur le tapotage).
 - **Charge** : 16 téléphones sur le vieux PC, c'est peu pour PocketBase, mais le testeur le vérifiera à 16
   joueurs simulés avant la fusion.
 - **Délai serré** : si le lot 1 n'est pas prêt et testé le 23/12, on livre seulement les jeux qui marchent
-  (le Quiz et Qui de nous ? en priorité).
+  (le Dessin qui voyage et le Quiz en priorité).
 - **Contenus** : questions écrites par le studio, à relire rapidement par le patron humain ; le mode « soirée »
   reste coupé par défaut. Les salons sont privés (code de 4 lettres), mais l'adresse du jeu est publique :
   l'écran d'accueil précise que le jeu est réservé aux adultes.

@@ -58,3 +58,5 @@ les équipes en dehors du mime.
   beaux graphismes. Arcade 2 : bowling en 3D, flipper redessiné, effets (confettis…) partout, Roule-boule, Pêche aux
   canards, Lancer d'anneaux, Course de chevaux, Bowling chacun son tour, Air hockey en duel et Ping-pong (40 jeux) ;
   pull request CEEP3/la-tablee#4.
+- 2026-12-20 : arcade 2 fusionnée et en ligne (40 jeux). Publication « 🍽️ La Tablée » créée dans le forum à-tester
+  (`discord/jeux/la-tablee.json`) et annonce dans #annonces, à la demande du patron humain.

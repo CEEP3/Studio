@@ -40,4 +40,5 @@ Tout le monde, dès 8 ans : parties de 3 à 6 minutes, au doigt sur téléphone 
 ## Historique
 
 - 20/12/2026 : proposition validée, dépôt créé par le patron humain ; plan « jeu long » (5 chapitres, atelier,
-  étoiles, héroïque, Survie, défi du jour) ajouté à la proposition. Lot 1 en cours.
+  étoiles, héroïque, Survie, défi du jour) ajouté à la proposition. Lot 1 (chapitre 1 : 10 niveaux, 7 robots,
+  6 Gloubs, boss, atelier) en relecture : pull request CEEP3/rempart-lunaire#1.

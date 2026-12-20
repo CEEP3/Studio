@@ -52,3 +52,5 @@ les équipes en dehors du mime.
 - 2026-12-20 : lot 1 fusionné et en ligne sur `/la-tablee/` (sonde Kuma n°15). Le patron humain veut un Grand Prix
   en vraie vue de course : version 3D (caméra derrière ou dans le kart, volant à gauche, gaz/frein/objet à droite),
   pull request CEEP3/la-tablee#2.
+- 2026-12-20 : Grand Prix 3D fusionné. Nouvelle demande du patron humain : la salle d'arcade (14 jeux de 1 à 20
+  joueurs), proposition `propositions/2026-12-20-la-tablee-arcade.md`.

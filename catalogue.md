@@ -8,6 +8,7 @@
 | Survival Games : L'Arène | Battle royale de survie en pixel art, 12 Tributs, solo contre bots ou multijoueur. | <https://serveur.tail43c9a7.ts.net/survival/> | [CEEP3/survival-games](https://github.com/CEEP3/survival-games) | En ligne |
 | L'Atelier des époques | Jeu incrémental : du feu de camp jusqu'aux étoiles, invention après invention. | <https://serveur.tail43c9a7.ts.net/atelier-des-epoques/> | [CEEP3/atelier-des-epoques](https://github.com/CEEP3/atelier-des-epoques) | En test (palier 1) |
 | La Tablée | Mini-jeux de soirée à plusieurs sur téléphone (dessin, karts, courses, quiz), jusqu'à 20 avec un code. | <https://serveur.tail43c9a7.ts.net/la-tablee/> | [CEEP3/la-tablee](https://github.com/CEEP3/la-tablee) | En ligne (lot 1) |
+| Rempart lunaire | Défendre une base lunaire couloir par couloir avec des robots, contre les Gloubs (50 niveaux prévus). | <https://serveur.tail43c9a7.ts.net/rempart-lunaire/> (bientôt) | [CEEP3/rempart-lunaire](https://github.com/CEEP3/rempart-lunaire) | En développement (lot 1) |
 
 ## Applications
 

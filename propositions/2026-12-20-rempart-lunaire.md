@@ -1,4 +1,4 @@
-Statut : en attente
+Statut : validé
 
 ## Rempart lunaire : défendre une base sur la Lune, couloir par couloir
 **Jeu :** nouveau jeu   **Proposé par :** patron humain (rédigé par le patron IA)
@@ -43,6 +43,27 @@ des cratères et marchent vers les dômes. L'équipe n'a que des robots bricolé
 - **Le confort** : pause, vitesse ×2, partie sauvegardée sur l'appareil, sons générés dans le navigateur.
   Interface entièrement en français.
 
+**Un jeu long (demande du patron humain, 20/12) :** les jeux de ce genre tiennent des dizaines d'heures en
+mélangeant plusieurs choses. On fait pareil :
+- **5 chapitres de 10 niveaux (50 niveaux)** au lieu de 3 × 8, chacun avec sa règle, ses robots et ses Gloubs :
+  Mer de la Tranquillité (apprendre), Face cachée (nuit), Pôle Sud (glace, cratères), Cratère Tycho (pluies de
+  météores qui détruisent des cases), Orbite (on défend la station en apesanteur, le vaisseau-mère géant à la fin).
+  Un **boss** à la fin de chaque chapitre, et des **niveaux spéciaux** au milieu (tapis roulant : les cartes
+  arrivent toutes seules ; énigme : robots imposés, trouver comment tenir ; sans soleil ; contre la montre).
+- **L'atelier** : chaque niveau rapporte des **pièces de lune**. On les dépense pour améliorer ses robots
+  (3 crans chacun : plus de vie, tir plus rapide…), gagner des emplacements de cartes (6 → 8), de l'énergie de
+  départ, un deuxième drone balai… On a toujours une raison de rejouer un niveau.
+- **Les étoiles** : 3 objectifs par niveau (finir ; ne perdre aucun drone ; un défi propre au niveau, par exemple
+  « sans mur » ou « moins de 1 000 cristaux »). Il faut des étoiles pour ouvrir les chapitres suivants et
+  certains robots.
+- **Le mode héroïque** : une fois l'histoire finie, les 50 niveaux se rejouent en version difficile (Gloubs
+  plus nombreux et plus rapides, nouveaux mélanges) : le jeu double de taille.
+- **La Survie** (vagues sans fin, record) et le **défi du jour** (le même niveau tiré au sort pour tout le monde
+  ce jour-là, classement comme dans Ricochet), avec le compte joueur du studio.
+- **Le carnet des Gloubs et les succès** : une fiche par Gloub rencontré, des badges à collectionner.
+
+Durée visée : 4 à 5 heures pour l'histoire, autant pour l'héroïque, puis la Survie et le défi du jour sans fin.
+
 **Comment (technique) :**
 - Page web en HTML, CSS et JavaScript, dessin sur canevas 2D, sans moteur ni bibliothèque payante. Tous les
   dessins sont faits dans le code ou à la main par l'équipe, aucune image ni aucun son achetés.
@@ -55,15 +76,17 @@ des cratères et marchent vers les dômes. L'équipe n'a que des robots bricolé
 - Tests : une simulation sans écran joue chaque niveau avec une défense type, pour vérifier qu'il est gagnable et
   pas trop facile ; un parcours navigateur (Playwright) vérifie qu'on peut jouer sans erreur.
 
-**Livraison en deux lots :**
-1. **Lot 1** : le chapitre 1 complet (8 niveaux, 6 robots, 5 Gloubs, vaisseau-mère), le choix des cartes, la
-   sauvegarde, la publication « à-tester » sur le Discord.
-2. **Lot 2** : les chapitres 2 et 3, le reste des robots et des Gloubs, le mode Survie.
+**Livraison en lots :**
+1. **Lot 1** : le chapitre 1 complet (10 niveaux, dont un spécial et le boss), 7 robots, 6 Gloubs, le choix des
+   cartes, les étoiles, l'atelier (premiers achats), la sauvegarde ; publication « à-tester » sur le Discord.
+2. **Lot 2** : chapitres 2 et 3.
+3. **Lot 3** : chapitres 4 et 5, le vaisseau-mère final.
+4. **Lot 4** : mode héroïque, Survie, défi du jour et classements (compte du studio), carnet et succès.
 
-**Effort :** gros, découpé en deux lots (le lot 1 en quelques sessions). Rôles : concepteur (niveaux, équilibre),
+**Effort :** gros, découpé en quatre lots (le lot 1 en quelques sessions). Rôles : concepteur (niveaux, équilibre),
 design (dessins des robots, des Gloubs et de la base), logique, son, testeur, communication.
 **Risques :** l'équilibre des niveaux (trop facile ou trop dur) : la simulation sans écran sert à le régler ; la
 place à l'écran sur un petit téléphone (9 cases × 5 couloirs + les cartes) : cases agrandies et cartes en bas.
 
 **Coût :** zéro euro. **Ce qu'il faut au patron humain :** valider cette proposition et créer le dépôt GitHub
-vide `CEEP3/rempart-lunaire` (nom proposé, modifiable).
+vide `CEEP3/rempart-lunaire` : validé et fait le 20/12/2026.

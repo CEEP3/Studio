@@ -14,8 +14,9 @@ Proposition de référence : `propositions/2026-12-20-la-tablee.md`.
 
 ## Ce qui existe
 
-Rien encore. Lot 1 visé pour le 24/12/2026 : salons, tournoi, Le Dessin qui voyage, Le Quiz éclair, Qui de nous ?,
-La Course du pouce. Lot 2 pour le 31/12, puis la réserve de jeux (voir la proposition).
+Lot 1 en relecture (pull request CEEP3/la-tablee#1) : salons jusqu'à 20 joueurs, grand écran, tournoi, trois
+ambiances et **19 jeux**, dont Le Grand Prix (karts). Reportés : Les Enchères, Le Duel, la Course d'obstacles,
+les équipes en dehors du mime.
 
 ## Technique
 
@@ -46,3 +47,5 @@ La Course du pouce. Lot 2 pour le 31/12, puis la réserve de jeux (voir la propo
 
 - 2026-12-20 : idée du patron humain (jeux de fêtes à 12 et plus), proposition rédigée et validée dans la
   conversation : site ouvert à tous, trois ambiances, 21 jeux prévus en trois lots.
+- 2026-12-20 : ajout du Grand Prix (karts) à la demande du patron humain. Lot 1 produit d'un coup (19 jeux),
+  simulation à 20 joueurs et parcours navigateur réussis ; pull request CEEP3/la-tablee#1.

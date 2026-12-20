@@ -54,3 +54,7 @@ les équipes en dehors du mime.
   pull request CEEP3/la-tablee#2.
 - 2026-12-20 : Grand Prix 3D fusionné. Nouvelle demande du patron humain : la salle d'arcade (14 jeux de 1 à 20
   joueurs), proposition `propositions/2026-12-20-la-tablee-arcade.md`.
+- 2026-12-20 : salle d'arcade fusionnée (PR #3). Demande suivante du patron humain : « toutes les idées » et de plus
+  beaux graphismes. Arcade 2 : bowling en 3D, flipper redessiné, effets (confettis…) partout, Roule-boule, Pêche aux
+  canards, Lancer d'anneaux, Course de chevaux, Bowling chacun son tour, Air hockey en duel et Ping-pong (40 jeux) ;
+  pull request CEEP3/la-tablee#4.

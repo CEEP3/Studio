@@ -49,3 +49,6 @@ les équipes en dehors du mime.
   conversation : site ouvert à tous, trois ambiances, 21 jeux prévus en trois lots.
 - 2026-12-20 : ajout du Grand Prix (karts) à la demande du patron humain. Lot 1 produit d'un coup (19 jeux),
   simulation à 20 joueurs et parcours navigateur réussis ; pull request CEEP3/la-tablee#1.
+- 2026-12-20 : lot 1 fusionné et en ligne sur `/la-tablee/` (sonde Kuma n°15). Le patron humain veut un Grand Prix
+  en vraie vue de course : version 3D (caméra derrière ou dans le kart, volant à gauche, gaz/frein/objet à droite),
+  pull request CEEP3/la-tablee#2.

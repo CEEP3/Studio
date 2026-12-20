@@ -7,6 +7,7 @@
 | Ricochet | Relier deux pages Wikipédia en un minimum de clics, seul, en défi ou jusqu'à 8 en direct. | <https://ricochet.ceep3.workers.dev/> (aussi <https://serveur.tail43c9a7.ts.net/ricochet/>) | [CEEP3/ricochet](https://github.com/CEEP3/ricochet) | En ligne |
 | Survival Games : L'Arène | Battle royale de survie en pixel art, 12 Tributs, solo contre bots ou multijoueur. | <https://serveur.tail43c9a7.ts.net/survival/> | [CEEP3/survival-games](https://github.com/CEEP3/survival-games) | En ligne |
 | L'Atelier des époques | Jeu incrémental : du feu de camp jusqu'aux étoiles, invention après invention. | <https://serveur.tail43c9a7.ts.net/atelier-des-epoques/> | [CEEP3/atelier-des-epoques](https://github.com/CEEP3/atelier-des-epoques) | En test (palier 1) |
+| La Tablée | Mini-jeux de soirée à plusieurs sur téléphone (dessin, courses, quiz), jusqu'à 16 avec un code. | <https://serveur.tail43c9a7.ts.net/la-tablee/> | [CEEP3/la-tablee](https://github.com/CEEP3/la-tablee) | En préparation |
 
 ## Applications
 

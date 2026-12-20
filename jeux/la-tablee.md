@@ -1,0 +1,48 @@
+# La Tablée
+
+**Dépôt :** [CEEP3/la-tablee](https://github.com/CEEP3/la-tablee) (à créer par le patron humain)   **Jouer :**
+<https://serveur.tail43c9a7.ts.net/la-tablee/>
+
+## Vision
+
+Des mini-jeux courts à plusieurs, chacun sur son téléphone : repas de famille, soirée entre potes, réveillon.
+On rejoint un salon avec un code (comme le multijoueur de Ricochet), on s'affronte sur des dessins, des courses,
+des quiz et des votes, et un tournoi de la soirée désigne le champion. Site ouvert à tous, sans compte.
+Au moins 12 joueurs en même temps, jusqu'à 16.
+
+Proposition de référence : `propositions/2026-12-20-la-tablee.md`.
+
+## Ce qui existe
+
+Rien encore. Lot 1 visé pour le 24/12/2026 : salons, tournoi, Le Dessin qui voyage, Le Quiz éclair, Qui de nous ?,
+La Course du pouce. Lot 2 pour le 31/12, puis la réserve de jeux (voir la proposition).
+
+## Technique
+
+- HTML, CSS, JavaScript sans dépendance lourde ; PWA installable.
+- Temps réel et salons sur le PocketBase du serveur (collections `tablee_*`, code serveur dans `serveur/`,
+  copié par le déployeur), données effacées après 24 h. Pas de compte : jeton de salon.
+- Servi par le serveur CEEP3 (Docker + Caddy, port 3017), mis à jour à chaque modification de `main`.
+
+## Contraintes
+
+- Mécaniques de jeux de soirée connues, mais noms, règles détaillées, textes et visuels originaux.
+- Trois ambiances : Tout public (par défaut), Entre potes, Soirée (18+, rien d'explicite).
+- Tout se joue au pouce, en portrait, sur un petit écran ; le grand écran (télé, PC) est facultatif.
+- Le serveur fait foi : points, réponses et arrivées des courses sont vérifiés côté serveur.
+
+## Consignes pour l'équipe
+
+- **Concepteur :** une règle en une phrase par jeu, parties de 3 à 10 min ; contenus séparés par ambiance,
+  faciles à relire ; viser le fou rire autant que la compétition.
+- **Design :** gros boutons, couleurs franches, emoji des joueurs partout, podium animé ; lisible de loin en mode
+  grand écran.
+- **Logique :** l'hôte mène, le serveur vérifie ; reprise si un téléphone se met en veille ou si l'hôte part ;
+  message clair si le serveur dort (extinction de nuit).
+- **Son :** sons courts fabriqués dans le navigateur (bonne réponse, départ, arrivée, podium), coupables.
+- **Testeur :** partie simulée à 16 navigateurs sur la préversion, puis essai sur vrais Android et iPhone.
+
+## Historique
+
+- 2026-12-20 : idée du patron humain (jeux de fêtes à 12 et plus), proposition rédigée et validée dans la
+  conversation : site ouvert à tous, trois ambiances, 21 jeux prévus en trois lots.

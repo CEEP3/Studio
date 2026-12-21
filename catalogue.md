@@ -9,7 +9,7 @@
 | L'Atelier des époques | Jeu incrémental : du feu de camp jusqu'aux étoiles, invention après invention. | <https://serveur.tail43c9a7.ts.net/atelier-des-epoques/> | [CEEP3/atelier-des-epoques](https://github.com/CEEP3/atelier-des-epoques) | En test (palier 1) |
 | La Tablée | Mini-jeux de soirée à plusieurs sur téléphone (dessin, karts, courses, quiz), jusqu'à 20 avec un code. | <https://serveur.tail43c9a7.ts.net/la-tablee/> | [CEEP3/la-tablee](https://github.com/CEEP3/la-tablee) | En ligne (lot 1) |
 | Rempart lunaire | Défendre une base lunaire couloir par couloir avec des robots, contre les Gloubs (50 niveaux). | <https://serveur.tail43c9a7.ts.net/rempart-lunaire/> | [CEEP3/rempart-lunaire](https://github.com/CEEP3/rempart-lunaire) | En ligne (5 chapitres) |
-| Bloomfall | Jeu incrémental 3D : reverdir une planète morte, des machines puis des colons, seul ou à plusieurs (PC, puis Steam). | (après le lot 1) | CEEP3/bloomfall (à créer) | En préparation |
+| Bloomfall | Jeu incrémental 3D : reverdir une planète morte, des machines puis des colons, seul ou à plusieurs (PC, puis Steam). | <https://serveur.tail43c9a7.ts.net/bloomfall/> (et `Bloomfall.exe` à la même adresse) | [CEEP3/bloomfall](https://github.com/CEEP3/bloomfall) | En ligne (lot 1) |
 
 ## Applications
 

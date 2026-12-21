@@ -1,7 +1,7 @@
 # Bloomfall
 
-**Dépôt :** CEEP3/bloomfall (à créer par le patron humain)   **Jouer (version web) :**
-<https://serveur.tail43c9a7.ts.net/bloomfall/> (après le lot 1)
+**Dépôt :** CEEP3/bloomfall   **Jouer (version web) :**
+<https://serveur.tail43c9a7.ts.net/bloomfall/> ; Windows : `Bloomfall.exe` à la même adresse
 
 ## Vision
 
@@ -54,3 +54,5 @@ pour la version 1.0 : 20 à 25 h.
 - 20/12/2026 : proposition validée par le patron humain (toutes les idées : colons, jeu à plusieurs tôt, jardins
   des amis, coin de l'écran, herbier, météo, mode photo). Nom choisi : Bloomfall (Seedfall déjà pris sur Steam).
   En attente de la création du dépôt `bloomfall`.
+- 21/12/2026 : lot 1 fusionné et en ligne (PR n°1). Planète ronde, dix véhicules, Arche et animaux, villages, histoire et fin,
+  jeu à plusieurs (six joueurs, code), salle d'arcade, première personne, voix off.

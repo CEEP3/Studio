@@ -1,6 +1,6 @@
 # Bloomfall : les colons bâtissent leur monde
 
-Statut : en attente
+Statut : validé (21/12/2026, par le patron humain : « je valide absolument tout »)
 
 **Jeu :** Bloomfall   **Proposé par :** patron humain (rédigé par le patron IA)
 

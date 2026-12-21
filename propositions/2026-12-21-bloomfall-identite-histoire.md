@@ -1,6 +1,6 @@
 # Bloomfall : une identité à nous, une histoire et une fin
 
-Statut : en attente
+Statut : validé (21/12/2026, par le patron humain : « je valide tout » ; pour Pousse : un robot utile plutôt qu’humanoïde, dessin laissé au studio)
 
 **Jeu :** Bloomfall   **Proposé par :** patron humain (rédigé par le patron IA)
 
@@ -20,9 +20,11 @@ le progrès :
 ## Quoi
 1. **Essai de style** : une maison de chaque rang, Pousse et un colon, visibles dans la version d'essai. Le patron humain
    juge avant que tout le reste soit fait.
-2. **Pousse** : un corps complet (bras, jambes, mains) dans une combinaison d'astronaute, un casque rond avec un visage
-   expressif, et toujours sa pousse verte. Il reste un robot : c'est ce que raconte l'histoire. Vraies animations :
-   marcher, arroser, planter, conduire. Les colons reçoivent des tenues mieux finies, différentes selon le métier.
+2. **Pousse** : un robot jardinier **utile**, où chaque partie sert. Le corps est une citerne dont on voit le niveau
+   d'eau ; un bras porte la lance d'arrosage, l'autre une pince à trois doigts pour planter ; de larges pieds ronds pour ne
+   pas écraser les pousses ; un visage-écran expressif ; et sur la tête, sous une petite serre, sa pousse verte. Vraies
+   animations : marcher, arroser, planter, conduire. Les colons reçoivent des tenues mieux finies, différentes selon le
+   métier.
 3. **Vaisseaux des colons et champs** : descente avec flammes et poussière, train d'atterrissage, porte qui s'ouvre, colons
    qui sortent ; vraies cultures qui grandissent par étapes, irrigation, récolte visible.
 4. **QG, Arche et garage** : on **entre** dans le QG, une vraie pièce en 3D. Chaque information a son objet : écran de la

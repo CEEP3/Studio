@@ -1,5 +1,5 @@
 ## Bloomfall : la salle d'arcade du QG
-Statut : en attente
+Statut : validé (Cécilien, 21/12/2026)
 
 **Jeu :** Bloomfall   **Proposé par :** patron humain
 **Pourquoi :** à plusieurs, on a besoin d'un endroit pour souffler et se chambrer entre deux corvées d'arrosage. Une salle

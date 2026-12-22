@@ -5,6 +5,7 @@ Statut : en attente
 
 **Choix déjà faits (22/12/2026) :** version C, les donjons, en gardant la forge à la main, la gestion des stocks et
 de la boutique, le recrutement et la personnalisation des aventuriers, et le choix de leurs missions. En 2D.
+Ajouts du même soir : mort définitive des aventuriers, niveaux gagnés en mission, livre du héros, mentor et élève.
 Versions écartées : A (surtout la forge) et B (surtout la gestion) ; leurs meilleures idées sont reprises ici.
 
 **Pourquoi :** dans les jeux d'aventure, l'arme légendaire se trouve dans un coffre. Ici, c'est nous qui l'avons
@@ -53,14 +54,52 @@ qu'elle revienne vivante de la crypte ?
   nouveaux clients et agrandit le lieu : échoppe, boutique, grande maison, forge royale.
 
 ## 4. La guilde : on choisit ses héros
-- **Recruter** : quelques candidats passent chaque soir à la taverne, chacun avec un métier, un trait et un salaire.
+- **Recruter** : quelques candidats passent chaque soir à la taverne, chacun avec un métier, un trait et un prix
+  d'engagement en or. Presque tous arrivent au niveau 1 ; une bonne réputation attire parfois un niveau 2.
 - **Métiers** : guerrier, rôdeur, voleur, mage, soigneur.
 - **Traits** qui changent les missions : courageux (ne fuit pas), gourmand (coûte plus cher), chanceux (meilleur butin),
   peur du noir (mal à l'aise dans les cryptes).
 - **Personnaliser** : nom, visage, coiffure, couleurs, devise, et bannière de la guilde.
 - **Équiper** : arme, armure, artefact. L'équipement choisi se voit sur le personnage.
-- **Progresser** : niveaux, amitiés dans une équipe, préférence pour une arme qu'ils portent depuis longtemps.
-- **Pas de mort définitive** : un vaincu revient blessé et se repose quelques jours ; son matériel est abîmé.
+
+### Progresser : cinq niveaux, pas plus
+Une mission réussie donne de l'expérience, davantage si elle est dangereuse. La première réussite suffit pour passer
+au niveau 2, puis chaque niveau en demande plus.
+
+| Niveau | Réussites (environ) | Ce qu'il gagne |
+| --- | --- | --- |
+| 1. Recrue | 0 | Son trait de départ |
+| 2. Aventurier | 1 | Un peu plus de vie et de force |
+| 3. Vétéran | 3 | Un **passif** à choisir parmi deux |
+| 4. Héros | 7 | Il peut devenir **mentor** |
+| 5. Légende | 12 | Un second passif et un titre, « Brunhilde la Brise-Trolls » |
+
+- Exemples de passifs : protège le compagnon le plus faible, frappe plus fort les morts-vivants, abîme moins ses armes,
+  trouve plus de gemmes.
+- Un niveau rend plus efficace, mais **le matériel compte toujours autant** : une légende mal équipée reste en danger.
+
+### Mentor et élève
+Un héros de niveau 4 peut prendre sous son aile une recrue de niveau 1, un seul élève à la fois.
+- Ils partent ensemble : l'élève apprend deux fois plus vite et le mentor le protège une fois par mission.
+- En échange, l'élève occupe une place dans l'équipe et rend l'expédition un peu plus risquée.
+- Au niveau 3, l'élève s'émancipe et choisit parmi ses passifs celui de son mentor. Le lien reste dans leurs livres.
+- Si le mentor meurt, l'élève peut hériter de son arme et gagne le trait « Serment » : plus fort contre ce qui l'a tué.
+
+### La mort est définitive
+- **D'abord à terre** : à zéro point de vie, l'aventurier tombe. Un compagnon, un soigneur ou une potion peut le
+  relever ; une retraite réussie le ramène blessé. Sinon, il meurt pour de bon.
+- **Jamais une surprise** : la fiche affiche le danger avant le départ, et un avertissement signale un risque de mort.
+  Les missions faciles peuvent blesser, mais ne tuent pas.
+- **Pas de retour en arrière** : la partie s'enregistre dès le départ de l'expédition.
+- **Son matériel** : les survivants le rapportent. Si personne ne revient, l'arme reste dans le donjon et une mission
+  « Retrouver Aube-Rouge » apparaît.
+- **La veillée** : la taverne lui rend hommage, et son portrait rejoint le mur des héros avec son livre.
+- **Jamais bloqué** : si la guilde est vide et la caisse aussi, une recrue accepte de partir contre une simple arme.
+
+### Le livre du héros
+Chaque aventurier a son livre, comme chaque arme : date d'arrivée, missions, monstres vaincus, blessures, armes portées,
+compagnons, mentor ou élèves, et sa fin s'il tombe. **Les deux livres sont reliés** : depuis une épée, on ouvre la page
+de ceux qui l'ont portée, et inversement.
 
 ## 5. Les missions : on décide qui part, et où
 Un tableau de missions propose 3 à 5 contrats. Chaque fiche montre les monstres probables, le danger, la durée et la
@@ -79,7 +118,8 @@ récompense.
   passage direct au résultat.
 - **Notre métier compte à l'écran** : une épée grossière peut se briser, une lame de feu fait reculer les trolls, un
   bon bouclier sauve un compagnon.
-- **Une seule intervention du joueur** par expédition : sonner la retraite ou lancer une potion.
+- **Une seule intervention du joueur** par expédition : sonner la retraite ou lancer une potion. C'est souvent elle
+  qui sauve une vie.
 - **Résultat expliqué** : « Oswin a été blessé, son armure de fer ne protège pas du feu. » On sait quoi forger ensuite.
 
 ## 6. Les armes qui deviennent des légendes
@@ -119,9 +159,10 @@ Après le dragon, la partie continue avec des donjons sans fin. Durée visée : 
 ## 9. Livraison en lots
 1. **Lot 1, une journée complète en petit** : 3 objets en fer (épée, hache, bouclier) forgés à la main ; stock, prix
    et 3 types de clients ; 2 aventuriers à recruter, nommer et équiper ; 3 missions dont la mine aux gobelins, avec
-   le combat visible ; nom et livre des armes ; 3 améliorations ; sauvegarde.
+   le combat visible ; niveaux 1 à 3, mort définitive et nouvelles recrues ; livres des armes et des héros ;
+   3 améliorations ; sauvegarde.
 2. **Lot 2, la vraie boutique et la vraie guilde** : chapitre 2, commandes, demande changeante, apprentis, équipes de
-   3, traits, armures, personnalisation complète.
+   3, traits, armures, personnalisation complète, niveaux 4 et 5, mentor et élève, mur des héros.
 3. **Lot 3, la magie** : chapitre 3, gemmes, parchemins, enchantements, titres et marques sur les armes.
 4. **Lot 4, la légende** : chapitre 4, dragon, vitrine, donjons sans fin, compte joueur, `.apk` Android.
 
@@ -131,7 +172,12 @@ puis communication.
 **Risques :**
 - Beaucoup de systèmes : le lot 1 les contient tous en petit, et chaque chapitre n'ajoute que quelques nouveautés.
 - Une forge répétitive : gestes différents par objet, puis apprentis.
+- Une mort peut décourager : danger annoncé, état « à terre », héritage de l'arme, recrue de secours. La simulation
+  vérifie qu'on peut toujours se relever après avoir perdu toute son équipe.
 - Une seule stratégie gagnante (tout vendre ou tout équiper) : la simulation compare les deux.
 - Les combats demandent beaucoup de dessins : monstres en pièces réutilisables, 3 monstres seulement au lot 1.
+
+**Titres proposés :** Aube-Rouge ; La Dernière Braise ; Forgé pour eux ; Le Serment du forgeron ; L'Enclume et le
+Dragon ; Braise et Bravoure ; Lames de légende (nom provisoire). Disponibilité à vérifier pour le titre retenu.
 
 **À décider :** valider la proposition, choisir le nom du jeu, puis créer le dépôt GitHub vide à ce nom.

@@ -41,3 +41,5 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
   vrai iPhone.
 - 22/12/2026 : lot 2 (graphismes refaits, chapitre 2, acier, armures, apprentis, commandes, mentors) fusionné (PR #2) et
   en ligne ; les parties du lot 1 continuent.
+- 22/12/2026 : 0.3.0 (affluence variable, forgeron, matériaux de quête, gemmes, runes à aura, grotte, crêtes et dragon)
+  fusionnée (PR #3) et en ligne. Fluidité et affichage à vérifier sur un vrai iPhone.

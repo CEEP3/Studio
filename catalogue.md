@@ -10,6 +10,7 @@
 | La Tablée | Mini-jeux de soirée à plusieurs sur téléphone (dessin, karts, courses, quiz), jusqu'à 20 avec un code. | <https://serveur.tail43c9a7.ts.net/la-tablee/> | [CEEP3/la-tablee](https://github.com/CEEP3/la-tablee) | En ligne (lot 1) |
 | Rempart lunaire | Défendre une base lunaire couloir par couloir avec des robots, contre les Gloubs (50 niveaux). | <https://serveur.tail43c9a7.ts.net/rempart-lunaire/> | [CEEP3/rempart-lunaire](https://github.com/CEEP3/rempart-lunaire) | En ligne (5 chapitres) |
 | Bloomfall | Jeu incrémental 3D : reverdir une planète morte, des machines puis des colons, seul ou à plusieurs (PC, puis Steam). | <https://serveur.tail43c9a7.ts.net/bloomfall/> (et `Bloomfall.exe` à la même adresse) | [CEEP3/bloomfall](https://github.com/CEEP3/bloomfall) | En ligne (lot 1) |
+| La Dernière Braise | Forgeron, marchand et maître de guilde : forger des armes, tenir boutique et envoyer ses héros au donjon (solo, téléphone). | — | `CEEP3/la-derniere-braise` (à créer) | En préparation |
 
 ## Applications
 

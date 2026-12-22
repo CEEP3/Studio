@@ -1,0 +1,38 @@
+# La Dernière Braise
+
+**Dépôt :** `CEEP3/la-derniere-braise` (à créer par le patron humain)   **Jouer :** pas encore en ligne
+
+## Vision
+
+On joue le forgeron, pas le héros. On forge des armes à la main, on tient la boutique, on recrute des aventuriers à
+la taverne et on choisit leurs missions. Chaque arme et chaque héros ont un livre qui garde leur histoire ; la mort
+est définitive. Ambiance médiévale fantastique chaleureuse : auberge, feu de camp, donjons.
+
+Proposition de référence : `propositions/2026-12-22-forge-et-guilde.md` (validée le 22/12/2026).
+
+## Public
+
+Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de jeu de 5 minutes.
+
+## Technique
+
+- HTML, CSS, JavaScript sans dépendance, dessin au canevas 2D par le code. PWA, hors ligne, `.apk` au lot 4.
+- Moteur séparé de l'affichage, hasard à graine, partie enregistrée à chaque action (pas de retour en arrière).
+
+## Contraintes
+
+- Univers, noms, textes, dessins et sons originaux.
+- Jamais de partie bloquée : une recrue de secours et des missions répétables existent toujours.
+- Le danger est annoncé avant le départ : une mort ne doit jamais sembler injuste.
+
+## Consignes par rôle
+
+- **Concepteur** : le choix « vendre ou équiper » reste le cœur ; ouvrir les systèmes un par un.
+- **Design** : lumière du feu, tons chauds, tout à portée du pouce.
+- **Logique** : équilibrage dans les données, moteur testable sans écran.
+- **Son** : marteau, braises, auberge ; généré par WebAudio, coupable.
+- **Testeur** : simulation de nombreuses journées + parcours Playwright en taille téléphone.
+
+## Historique
+
+- 22/12/2026 : proposition validée par le patron humain, titre choisi, lot 1 commencé.

@@ -1,11 +1,13 @@
-Statut : en attente
+Statut : validé
 
-## Lames de légende (nom provisoire) : artisan, marchand et maître de guilde
+## La Dernière Braise : artisan, marchand et maître de guilde
 **Jeu :** nouveau jeu (solo, 2D, téléphone)   **Proposé par :** patron humain et un ami (rédigé par le patron IA)
 
 **Choix déjà faits (22/12/2026) :** version C, les donjons, en gardant la forge à la main, la gestion des stocks et
 de la boutique, le recrutement et la personnalisation des aventuriers, et le choix de leurs missions. En 2D.
 Ajouts du même soir : mort définitive des aventuriers, niveaux gagnés en mission, livre du héros, mentor et élève.
+Avec la validation : la crypte, le cellier et les festins, les monstres répétables et uniques, les boss qui demandent un
+héros d'un certain niveau.
 Versions écartées : A (surtout la forge) et B (surtout la gestion) ; leurs meilleures idées sont reprises ici.
 
 **Pourquoi :** dans les jeux d'aventure, l'arme légendaire se trouve dans un coffre. Ici, c'est nous qui l'avons
@@ -93,8 +95,20 @@ Un héros de niveau 4 peut prendre sous son aile une recrue de niveau 1, un seul
 - **Pas de retour en arrière** : la partie s'enregistre dès le départ de l'expédition.
 - **Son matériel** : les survivants le rapportent. Si personne ne revient, l'arme reste dans le donjon et une mission
   « Retrouver Aube-Rouge » apparaît.
-- **La veillée** : la taverne lui rend hommage, et son portrait rejoint le mur des héros avec son livre.
+- **La veillée** : la taverne lui rend hommage, et il rejoint la crypte avec son livre.
 - **Jamais bloqué** : si la guilde est vide et la caisse aussi, une recrue accepte de partir contre une simple arme.
+
+### La crypte
+Sous la taverne, chaque disparu a sa tombe : portrait, niveau, date et lieu de sa mort, monstre responsable. On peut
+écrire son épitaphe, allumer une bougie et rouvrir son livre à tout moment.
+
+### Le cellier : soigner et donner du courage
+La taverne a son propre stock de **vivres** et de **boissons**, payé avec l'or de la boutique et rangé dans la même
+réserve que le métal et les armes.
+- **Repas** : un blessé récupère tout de suite une partie de sa vie, au lieu d'attendre plusieurs nuits.
+- **Chope** : un héros gagne du courage et ne craint plus la peur pendant la prochaine expédition.
+- **Festin** : toute la guilde récupère et gagne **Bravoure** (plus de force, aucune peur) pour la prochaine expédition.
+- **La peur** : certains monstres effraient ; un héros effrayé frappe deux fois moins fort pendant quelques tours.
 
 ### Le livre du héros
 Chaque aventurier a son livre, comme chaque arme : date d'arrivée, missions, monstres vaincus, blessures, armes portées,
@@ -113,6 +127,15 @@ récompense.
 | Ruine ou crypte | Des parchemins d'enchantement |
 | Donjon à boss | Une pièce unique et un nouveau quartier |
 
+### Le bestiaire
+- **Monstres répétables** : rats, loups, gobelins… Leurs missions reviennent toujours, pour gagner de quoi vivre et
+  former de nouvelles recrues.
+- **Monstres uniques** : les boss de l'histoire, avec un nom, un pouvoir à eux et une seule vie. Vaincus, ils entrent
+  dans le bestiaire avec le nom de ceux qui les ont abattus.
+- **Un héros du bon niveau est exigé** pour affronter un boss. Si on perd son vétéran juste avant, il faut en former un
+  autre. Les missions répétables restent toujours ouvertes, donc on n'est jamais coincé.
+
+### L'expédition
 - On compose une équipe de **1 à 3 aventuriers**, on donne le matériel, et une consigne : prudent, équilibré, audacieux.
 - **Le combat se regarde** : l'équipe avance de salle en salle et se bat seule, en 1 à 2 minutes, avec vitesse ×2 et
   passage direct au résultat.
@@ -159,10 +182,11 @@ Après le dragon, la partie continue avec des donjons sans fin. Durée visée : 
 ## 9. Livraison en lots
 1. **Lot 1, une journée complète en petit** : 3 objets en fer (épée, hache, bouclier) forgés à la main ; stock, prix
    et 3 types de clients ; 2 aventuriers à recruter, nommer et équiper ; 3 missions dont la mine aux gobelins, avec
-   le combat visible ; niveaux 1 à 3, mort définitive et nouvelles recrues ; livres des armes et des héros ;
+   le combat visible ; niveaux 1 à 3, mort définitive et nouvelles recrues ; livres des armes et des héros, crypte ;
+   cellier (repas, chope, festin) ; monstres répétables et 2 monstres uniques, avec niveau exigé ;
    3 améliorations ; sauvegarde.
 2. **Lot 2, la vraie boutique et la vraie guilde** : chapitre 2, commandes, demande changeante, apprentis, équipes de
-   3, traits, armures, personnalisation complète, niveaux 4 et 5, mentor et élève, mur des héros.
+   3, traits, armures, personnalisation complète, niveaux 4 et 5, mentor et élève.
 3. **Lot 3, la magie** : chapitre 3, gemmes, parchemins, enchantements, titres et marques sur les armes.
 4. **Lot 4, la légende** : chapitre 4, dragon, vitrine, donjons sans fin, compte joueur, `.apk` Android.
 
@@ -177,7 +201,5 @@ puis communication.
 - Une seule stratégie gagnante (tout vendre ou tout équiper) : la simulation compare les deux.
 - Les combats demandent beaucoup de dessins : monstres en pièces réutilisables, 3 monstres seulement au lot 1.
 
-**Titres proposés :** Aube-Rouge ; La Dernière Braise ; Forgé pour eux ; Le Serment du forgeron ; L'Enclume et le
-Dragon ; Braise et Bravoure ; Lames de légende (nom provisoire). Disponibilité à vérifier pour le titre retenu.
-
-**À décider :** valider la proposition, choisir le nom du jeu, puis créer le dépôt GitHub vide à ce nom.
+**Décidé le 22/12/2026 :** proposition validée, titre « La Dernière Braise ». Reste à créer le dépôt GitHub vide
+`CEEP3/la-derniere-braise`.

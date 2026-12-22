@@ -43,3 +43,5 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
   en ligne ; les parties du lot 1 continuent.
 - 22/12/2026 : 0.3.0 (affluence variable, forgeron, matériaux de quête, gemmes, runes à aura, grotte, crêtes et dragon)
   fusionnée (PR #3) et en ligne. Fluidité et affichage à vérifier sur un vrai iPhone.
+- 22/12/2026 : 0.4.0 (navigation par onglets sans défilement, carte plein écran ; jeu plus dur : ennemis redoutables,
+  lieux agités, convalescence, niveaux plus longs) fusionnée (PR #4) et en ligne. À vérifier sur un vrai iPhone.

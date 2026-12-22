@@ -39,3 +39,5 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
 - 22/12/2026 : proposition validée par le patron humain, titre choisi. Lot 1 (chapitre 1 : forge au doigt, boutique, guilde,
   mort définitive, crypte, cellier, 2 boss) fusionné (PR #1) et en ligne (port 3020, sonde Kuma n°18). À vérifier sur un
   vrai iPhone.
+- 22/12/2026 : lot 2 (graphismes refaits, chapitre 2, acier, armures, apprentis, commandes, mentors) fusionné (PR #2) et
+  en ligne ; les parties du lot 1 continuent.

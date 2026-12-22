@@ -56,3 +56,4 @@ pour la version 1.0 : 20 à 25 h.
   En attente de la création du dépôt `bloomfall`.
 - 21/12/2026 : lot 1 fusionné et en ligne (PR n°1). Planète ronde, dix véhicules, Arche et animaux, villages, histoire et fin,
   jeu à plusieurs (six joueurs, code), salle d'arcade, première personne, voix off.
+- 22/12/2026 : version 1.1, musique pendant la partie, carnet d'objectifs et alerte de nouvelle version (PR n°7).

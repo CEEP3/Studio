@@ -60,3 +60,6 @@ les équipes en dehors du mime.
   pull request CEEP3/la-tablee#4.
 - 2026-12-20 : arcade 2 fusionnée et en ligne (40 jeux). Publication « 🍽️ La Tablée » créée dans le forum à-tester
   (`discord/jeux/la-tablee.json`) et annonce dans #annonces, à la demande du patron humain.
+- 2026-12-22 : vérification pour le 24 (40 jeux à 20 joueurs, soirée simulée de 38 minutes avec coupures sur l'adresse publique) ;
+  correctif : un téléphone qui décroche juste avant le départ n'est plus écarté de la manche (CEEP3/la-tablee#6). Plus de fusion
+  avant la soirée.

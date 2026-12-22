@@ -1,4 +1,4 @@
-Statut : validé
+Statut : en cours
 
 ## La Dernière Braise : artisan, marchand et maître de guilde
 **Jeu :** nouveau jeu (solo, 2D, téléphone)   **Proposé par :** patron humain et un ami (rédigé par le patron IA)
@@ -201,5 +201,5 @@ puis communication.
 - Une seule stratégie gagnante (tout vendre ou tout équiper) : la simulation compare les deux.
 - Les combats demandent beaucoup de dessins : monstres en pièces réutilisables, 3 monstres seulement au lot 1.
 
-**Décidé le 22/12/2026 :** proposition validée, titre « La Dernière Braise ». Reste à créer le dépôt GitHub vide
-`CEEP3/la-derniere-braise`.
+**Décidé le 22/12/2026 :** proposition validée, titre « La Dernière Braise ». Dépôt créé par le
+patron humain, lot 1 en ligne le même soir.

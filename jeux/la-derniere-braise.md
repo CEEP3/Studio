@@ -1,6 +1,7 @@
 # La Dernière Braise
 
-**Dépôt :** `CEEP3/la-derniere-braise` (à créer par le patron humain)   **Jouer :** pas encore en ligne
+**Dépôt :** [CEEP3/la-derniere-braise](https://github.com/CEEP3/la-derniere-braise)   **Jouer :**
+<https://serveur.tail43c9a7.ts.net/la-derniere-braise/>
 
 ## Vision
 
@@ -35,4 +36,6 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
 
 ## Historique
 
-- 22/12/2026 : proposition validée par le patron humain, titre choisi, lot 1 commencé.
+- 22/12/2026 : proposition validée par le patron humain, titre choisi. Lot 1 (chapitre 1 : forge au doigt, boutique, guilde,
+  mort définitive, crypte, cellier, 2 boss) fusionné (PR #1) et en ligne (port 3020, sonde Kuma n°18). À vérifier sur un
+  vrai iPhone.

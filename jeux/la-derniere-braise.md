@@ -17,12 +17,14 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
 
 ## Technique
 
-- HTML, CSS, JavaScript sans dépendance, dessin au canevas 2D par le code. PWA, hors ligne, `.apk` au lot 4.
+- HTML, CSS, JavaScript ; 3D avec Three.js (MIT, rangé dans le dépôt), dessins 2D en secours. PWA, hors ligne,
+  `.apk` au lot 4.
 - Moteur séparé de l'affichage, hasard à graine, partie enregistrée à chaque action (pas de retour en arrière).
 
 ## Contraintes
 
-- Univers, noms, textes, dessins et sons originaux.
+- Univers, noms, textes et sons originaux. Modèles 3D libres **CC0 seulement** (3D demandée par le patron humain le
+  22/12/2026), sources dans `modeles/LISEZMOI.md` du dépôt.
 - Jamais de partie bloquée : une recrue de secours et des missions répétables existent toujours.
 - Le danger est annoncé avant le départ : une mort ne doit jamais sembler injuste.
 
@@ -45,3 +47,5 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
   fusionnée (PR #3) et en ligne. Fluidité et affichage à vérifier sur un vrai iPhone.
 - 22/12/2026 : 0.4.0 (navigation par onglets sans défilement, carte plein écran ; jeu plus dur : ennemis redoutables,
   lieux agités, convalescence, niveaux plus longs) fusionnée (PR #4) et en ligne. À vérifier sur un vrai iPhone.
+- 23/12/2026 : lot 3, 0.5.0 (jeu en 3D, magie : bâtons et parchemins à tracer, chapitre 3, argent, morts-vivants, armes
+  éveillées) fusionné (PR #5) et en ligne. Fluidité et chauffe à vérifier sur de vrais téléphones, surtout iPhone.

@@ -1,6 +1,6 @@
 # La Grotte aux marées (titre provisoire)
 
-**Dépôt :** CEEP3/grotte-aux-marees (à créer par le patron humain)   **Jouer :**
+**Dépôt :** CEEP3/grotte-aux-marees   **Jouer :**
 <https://serveur.tail43c9a7.ts.net/grotte-aux-marees/> (une fois en ligne) ; Windows : `.exe` à la même adresse
 
 ## Vision
@@ -67,3 +67,5 @@ Export Windows et web.
 
 - 24/12/2026 : version C (« La Grotte aux marées ») validée en 3D par le patron humain, surtout pour PC. En attente
   de la création du dépôt `grotte-aux-marees`.
+- 24/12/2026 : dépôt créé par le patron humain. Lot 1 prêt en pull request (PR n°1) : grotte 3D, marée, filaments,
+  six bâtiments, énergie, objectifs, sauvegarde et absence, versions web et Windows.

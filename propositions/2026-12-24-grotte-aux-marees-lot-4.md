@@ -1,4 +1,4 @@
-Statut : en attente
+Statut : validé (« C'est fusionné, continue », patron humain, 25/12/2026)
 
 ## La Grotte aux marées, lot 4 : le Phare englouti (une vraie fin) et les outils des grandes usines
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA (revue après le lot 3)

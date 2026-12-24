@@ -70,3 +70,5 @@ Export Windows et web.
 - 24/12/2026 : dépôt créé par le patron humain. Lot 1 prêt en pull request (PR n°1) : grotte 3D, marée, filaments,
   six bâtiments, énergie, objectifs, sauvegarde et absence, versions web et Windows.
 - 24/12/2026 : lot 1 fusionné (PR n°1) et installé sur le serveur (port 3021, route `/grotte-aux-marees/`, sonde Kuma n°19).
+- 24/12/2026 : lot 2 en pull request (PR n°2) : Galerie du Fer et Lagune de nacre, fer, nacre, circuits, lentilles,
+  lanternes de marée, répartiteur, assembleur, nasse (ne travaille qu'à marée haute), sons et musique.

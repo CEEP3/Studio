@@ -18,7 +18,7 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
 ## Technique
 
 - HTML, CSS, JavaScript ; 3D avec Three.js (MIT, rangé dans le dépôt), dessins 2D en secours. PWA, hors ligne,
-  `.apk` au lot 4.
+  appli Android (`construire/apk.sh`, clé hors dépôt).
 - Moteur séparé de l'affichage, hasard à graine, partie enregistrée à chaque action (pas de retour en arrière).
 
 ## Contraintes
@@ -49,3 +49,6 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
   lieux agités, convalescence, niveaux plus longs) fusionnée (PR #4) et en ligne. À vérifier sur un vrai iPhone.
 - 23/12/2026 : lot 3, 0.5.0 (jeu en 3D, magie : bâtons et parchemins à tracer, chapitre 3, argent, morts-vivants, armes
   éveillées) fusionné (PR #5) et en ligne. Fluidité et chauffe à vérifier sur de vrais téléphones, surtout iPhone.
+- 24/12/2026 : lot 4, 0.6.0 (mur des trophées, chapitre 4 et fin de l'histoire, mithril, vitrine, gouffre sans fond, compte
+  joueur, appli Android) fusionné (PR #6) et en ligne ; annonce et publication « à-tester ». Idée du jeu : Obnivios.
+  À vérifier : vrais téléphones, appli Android installée ; l'or s'accumule en fin de partie.

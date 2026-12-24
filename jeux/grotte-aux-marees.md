@@ -1,0 +1,69 @@
+# La Grotte aux marées (titre provisoire)
+
+**Dépôt :** CEEP3/grotte-aux-marees (à créer par le patron humain)   **Jouer :**
+<https://serveur.tail43c9a7.ts.net/grotte-aux-marees/> (une fois en ligne) ; Windows : `.exe` à la même adresse
+
+## Vision
+
+Un **jeu d'usine en 3D** (genre « Satisfactory », mais original), dans une **grotte marine**. On fait pousser des
+filaments lumineux qui servent de tapis, on installe des machines (champignons-cornues en laiton, moulins à
+marée) et on automatise des chaînes de production de plus en plus longues pour ouvrir de nouvelles galeries.
+
+**La règle qui rend le jeu unique : la marée.** Toutes les quelques minutes, la mer entre puis ressort de la grotte.
+Les cases basses, inondées à marée haute, sont les plus riches en minerai, et les moulins à marée y produisent
+l'énergie. Le joueur choisit sans cesse : construire en bas (riche, mais noyé une partie du temps) ou en hauteur
+(sûr, mais loin et moins rentable).
+
+Proposition de référence : `propositions/2026-12-24-jeu-usine.md` (version C validée en 3D le 24/12/2026).
+
+## Public
+
+Joueurs **PC** (souris et clavier) qui aiment construire, optimiser et regarder une usine tourner toute seule.
+Dès 10 ans. Steam envisageable plus tard.
+
+## Technique
+
+- **Godot 4.8**, en GDScript, image du serveur `ceep3/godot:4.8` (mode d'emploi : `~/outils/godot/LISEZMOI.md`),
+  même chaîne que Bloomfall.
+- **3D en vue de dessus inclinée** (caméra qu'on déplace, tourne et zoome), construction sur une grille.
+- **Versions** : Windows (`.exe`) d'abord, Linux et web ensuite. Version web servie par le serveur CEEP3 (Docker + Caddy,
+  port libre proposé : 3021).
+- **Simulation séparée de l'affichage**, à pas fixe (10 tics/s) : un tapis est une file avec un débit (on ne
+  calcule pas chaque objet un par un), une machine = recette + réserves d'entrée et de sortie. Affichage des
+  objets par MultiMesh.
+- **Hors ligne** : au retour, débit de la chaîne (son goulot) × temps écoulé.
+- Sauvegarde sur l'appareil ; compte joueur du studio (PocketBase) et extension « Colis » plus tard.
+
+## Contraintes
+
+- Genre connu, mais univers, noms, machines, textes et visuels entièrement originaux. Aucune référence à
+  Satisfactory ni à un autre jeu.
+- Se distinguer de Bloomfall (lui aussi en 3D Godot) : grotte sombre et lumineuse, pas de planète verte ; usine
+  placée à la main, pas de chiffres qui montent tout seuls.
+- Ressources gratuites et vendables seulement (CC0), notées dans `CREDITS.md`.
+- Fluide sur un PC moyen, avec un réglage de qualité graphique.
+- Constructions et essais lourds : `--cpus 4`, un à la fois (le processeur du serveur chauffe).
+
+## Consignes par rôle
+
+- **Concepteur** : la marée doit rester lisible (compte à rebours, aperçu de la zone inondée). Chaque nouvelle
+  galerie apporte un nouveau minerai ou une nouvelle contrainte. Les 10 premières minutes doivent être
+  limpides : une mine, un tapis, un four.
+- **Design** : fond bleu nuit et charbon, filaments turquoise phosphorescents, cuivre et ambre, spores lumineuses,
+  eau qui brille. Le sens du flux se voit par des points lumineux qui circulent, jamais par la couleur seule.
+- **Logique** : simulation déterministe, données des machines et recettes dans des fichiers à part, raccourcis
+  clavier (R tourner, Suppr, copier-coller d'une zone), annuler.
+- **Son** : gouttes, ressac, bourdonnement doux des machines ; la marée s'entend venir.
+- **Testeur** : joueur robot pour les durées, captures sous `xvfb-run`, `.exe` qui démarre.
+- **Communication** : captures marée basse / marée haute.
+
+## Lot 1 (proposé)
+
+Une petite grotte, la marée qui monte et descend, un minerai, une mine, des filaments-tapis tracés à la souris,
+un four, un coffre, un moulin à marée. Pose, rotation, suppression, annuler, sauvegarde et calcul hors ligne.
+Export Windows et web.
+
+## Historique
+
+- 24/12/2026 : version C (« La Grotte aux marées ») validée en 3D par le patron humain, surtout pour PC. En attente
+  de la création du dépôt `grotte-aux-marees`.

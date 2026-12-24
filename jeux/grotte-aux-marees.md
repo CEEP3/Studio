@@ -72,3 +72,5 @@ Export Windows et web.
 - 24/12/2026 : lot 1 fusionné (PR n°1) et installé sur le serveur (port 3021, route `/grotte-aux-marees/`, sonde Kuma n°19).
 - 24/12/2026 : lot 2 en pull request (PR n°2) : Galerie du Fer et Lagune de nacre, fer, nacre, circuits, lentilles,
   lanternes de marée, répartiteur, assembleur, nasse (ne travaille qu'à marée haute), sons et musique.
+- 24/12/2026 : lot 2 fusionné (PR n°2) et en ligne (version 0.2.0, mise à jour par le déployeur).
+- 24/12/2026 : lot 3 validé (compte joueur, sauvegarde en ligne, amis, Quai des colis), en préparation.

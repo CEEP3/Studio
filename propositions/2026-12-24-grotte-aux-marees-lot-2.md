@@ -1,4 +1,4 @@
-Statut : en cours (PR n°2) ; validé (« Fais tout ce que tu peux faire », patron humain, 24/12/2026)
+Statut : réalisé (PR n°2 fusionnée le 24/12/2026, en ligne) ; validé (« Fais tout ce que tu peux faire », patron humain, 24/12/2026)
 
 ## La Grotte aux marées, lot 2 : deux galeries, le fer, la nacre et le son
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA

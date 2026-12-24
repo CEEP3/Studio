@@ -1,7 +1,7 @@
 # La Grotte aux marées (titre provisoire)
 
 **Dépôt :** CEEP3/grotte-aux-marees   **Jouer :**
-<https://serveur.tail43c9a7.ts.net/grotte-aux-marees/> (une fois en ligne) ; Windows : `.exe` à la même adresse
+<https://serveur.tail43c9a7.ts.net/grotte-aux-marees/> ; Windows : `.exe` à la même adresse
 
 ## Vision
 
@@ -69,3 +69,4 @@ Export Windows et web.
   de la création du dépôt `grotte-aux-marees`.
 - 24/12/2026 : dépôt créé par le patron humain. Lot 1 prêt en pull request (PR n°1) : grotte 3D, marée, filaments,
   six bâtiments, énergie, objectifs, sauvegarde et absence, versions web et Windows.
+- 24/12/2026 : lot 1 fusionné (PR n°1) et installé sur le serveur (port 3021, route `/grotte-aux-marees/`, sonde Kuma n°19).

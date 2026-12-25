@@ -74,3 +74,6 @@ Export Windows et web.
   lanternes de marée, répartiteur, assembleur, nasse (ne travaille qu'à marée haute), sons et musique.
 - 24/12/2026 : lot 2 fusionné (PR n°2) et en ligne (version 0.2.0, mise à jour par le déployeur).
 - 24/12/2026 : lot 3 en pull request (PR n°3) : compte joueur, sauvegarde en ligne, amis, quai des colis.
+- 25/12/2026 : lot 3 fusionné (PR n°3) et en ligne (version 0.3.0) ; code serveur copié dans PocketBase, reparti sans erreur.
+- 25/12/2026 : lot 4 en pull request (PR n°4) : Phare englouti (fin en 5 étapes), grandes marées, corail, verre,
+  miroirs, tableau des débits, copier-coller, version Linux.

@@ -1,4 +1,4 @@
-Statut : en cours (PR n°3) ; validé (« C'est fusionné, continue », patron humain, 24/12/2026)
+Statut : réalisé (PR n°3 fusionnée le 25/12/2026, en ligne) ; validé (« C'est fusionné, continue », patron humain, 24/12/2026)
 
 ## La Grotte aux marées, lot 3 : le compte joueur et les colis entre amis
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA

@@ -78,3 +78,4 @@ Export Windows et web.
 - 25/12/2026 : lot 4 en pull request (PR n°4) : Phare englouti (fin en 5 étapes), grandes marées, corail, verre,
   miroirs, tableau des débits, copier-coller, version Linux.
 - 25/12/2026 : lot 4 fusionné (PR n°4) et en ligne (version 0.4.0, avec `GrotteAuxMarees.x86_64` pour Linux). Lot 5 proposé.
+- 25/12/2026 : lot 5 en pull request (PR n°5) : mini-carte, vitesse ×1 à ×3, flèche-guide, trois parties, taille du texte.

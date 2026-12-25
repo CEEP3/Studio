@@ -1,4 +1,4 @@
-Statut : validé (« Ok pour le lot 5, continue », patron humain, 25/12/2026)
+Statut : en cours (PR n°5) ; validé (« Ok pour le lot 5, continue », patron humain, 25/12/2026)
 
 ## La Grotte aux marées, lot 5 : le confort des longues parties
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA (revue après le lot 4)

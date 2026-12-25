@@ -52,3 +52,5 @@ Joueurs solo, sur téléphone (Android et iPhone) tenu en hauteur ; journées de
 - 24/12/2026 : lot 4, 0.6.0 (mur des trophées, chapitre 4 et fin de l'histoire, mithril, vitrine, gouffre sans fond, compte
   joueur, appli Android) fusionné (PR #6) et en ligne ; annonce et publication « à-tester ». Idée du jeu : Obnivios.
   À vérifier : vrais téléphones, appli Android installée ; l'or s'accumule en fin de partie.
+- 25/12/2026 : 0.6.1 (retour d'un joueur : plus de fer vers le 12e jour, sans doute la réserve pleine) fusionnée (PR #7) et
+  en ligne : achat du métal depuis la forge, refus expliqués, réserve de départ à 16 places.

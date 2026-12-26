@@ -1,4 +1,4 @@
-Statut : en attente
+Statut : en cours ; validé (« Vasy », patron humain, 26/12/2026) ; partie A puis partie B
 
 ## Bloomfall : une vraie gestion de population à l'arrivée des colons
 **Jeu :** Bloomfall   **Proposé par :** patron humain (« Le jeu se finit trop rapidement, vois si tu peux rajouter de la vraie

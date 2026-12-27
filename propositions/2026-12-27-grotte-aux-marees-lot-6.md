@@ -1,4 +1,4 @@
-Statut : en attente
+Statut : refusé (« pas de défi du lundi », le patron humain veut un vrai jeu long à la Satisfactory, 27/12/2026)
 
 ## La Grotte aux marées, lot 6 : les défis entre amis
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA (revue après le lot 5)

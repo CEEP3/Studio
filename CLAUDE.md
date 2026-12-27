@@ -13,8 +13,9 @@ de commit par son nom entre crochets (`[patron]`, `[concepteur]`, `[design]`, `[
 1. **Rien ne se construit sans validation.** Une idée, une amélioration ou un nouveau jeu commence par une
    proposition. Seules les propositions validées par le patron humain sont réalisées. Exception : corriger un
    bug évident qui casse un jeu en ligne. On le corrige, puis on le signale.
-2. **Zéro euro en plus de l'abonnement Claude.** Hébergement sur le serveur de la maison (serveur CEEP3) ou GitHub Pages, données et temps réel sur l'offre
-   gratuite de Supabase, ressources libres (OpenStreetMap, Wikimedia, Wikipédia…). Pas de serveur payant, pas
+2. **Zéro euro en plus de l'abonnement Claude.** Hébergement sur le serveur de la maison (serveur CEEP3), comptes et données dans
+   PocketBase sur ce même serveur (voir `docs/compte-joueur.md`), temps réel par un petit relais Node du jeu ou
+   en WebRTC, ressources libres (OpenStreetMap, Wikimedia, Wikipédia…). Pas de serveur payant, pas
    d'API payante, pas d'images ni de sons achetés. Si une idée ne peut pas se faire gratuitement, la proposition
    le dit clairement, avec le coût.
 3. **Jeux web d'abord, applis téléchargeables en bonus.** Chaque jeu se joue d'abord dans le navigateur, sur
@@ -29,7 +30,7 @@ de commit par son nom entre crochets (`[patron]`, `[concepteur]`, `[design]`, `[
 4. **Le patron humain garde la main sur la mise en ligne.** Les réalisations arrivent dans le dépôt du jeu sous
    forme de pull request. Fusionner la pull request publie la mise à jour (le serveur CEEP3, ou GitHub Pages, se met à jour tout seul).
    On ne pousse jamais directement sur `main` d'un dépôt de jeu, sauf demande explicite.
-5. **Pas de compte, pas de paiement à la place du patron humain.** Créer un dépôt, un projet Supabase ou un
+5. **Pas de compte, pas de paiement à la place du patron humain.** Créer un dépôt ou un
    compte quelconque, c'est lui qui le fait. Le studio prépare tout et lui dit exactement quoi cliquer.
 6. **Économiser le quota.** On ne fait intervenir que les rôles utiles à la tâche. Pas de musicien pour un bug de
    score.
@@ -44,7 +45,8 @@ de commit par son nom entre crochets (`[patron]`, `[concepteur]`, `[design]`, `[
 | `propositions/` | Les propositions écrites, quand les issues GitHub ne sont pas disponibles. |
 | `discord/` | La trame du serveur Discord et les salons à créer pour chaque nouveau jeu en test. |
 | `annonces/` | Les annonces Discord : chaque nouveau fichier poussé sur `main` est publié sur le serveur. |
-| `.claude/agents/` | Les rôles : patron (producteur), concepteur, design, logique, son, testeur, communication. |
+| `.claude/agents/` | Les rôles : patron (producteur), concepteur, design, logique, son, testeur, communication. Chaque fiche finit par un **carnet d'astuces** que le rôle complète lui-même. |
+| `docs/` | Les notices communes (compte joueur du studio…). |
 
 Chaque jeu a **son équipe** : les mêmes rôles, spécialisés par la fiche du jeu. Avant toute tâche sur un jeu,
 chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.md` s'il existe).
@@ -75,6 +77,29 @@ nom court en minuscules avec des tirets (par exemple `carte-mystere`). Ce nom do
 jeu n'utilise que des chemins relatifs. Après la fusion, Claude installe le jeu sur le serveur : clone dans
 `~/apps/<nom-du-dépôt>`, puis route `/<nom-du-dépôt>/` dans le Caddy du serveur. Ensuite, chaque fusion sur
 `main` le met à jour tout seul.
+
+## Ce que chaque rôle doit savoir de la maison
+
+- **Mise en ligne automatique.** Le serveur vérifie GitHub toutes les 5 minutes : quand `main` d'un dépôt change, il
+  reconstruit le jeu (`docker compose up -d --build`). Chaque pull request web a aussi une **préversion privée**
+  (`:8443/preview/<dépôt>/<numéro>/`, pour le patron humain) : la donner dans la pull request.
+- **Code serveur d'un jeu** (comptes, scores, salons) : fichiers `serveur/pb_hooks/<jeu>*.js` et
+  `serveur/pb_migrations/<n>_<jeu>_*.js` du dépôt du jeu. Le serveur les copie dans PocketBase après la fusion et
+  revient à l'ancien code s'il ne redémarre pas. Notice : `docs/compte-joueur.md`.
+- **Deux familles de jeux.** Web sans construction (HTML/JS servis par Caddy) ou avec construction (Vite, Node) ;
+  et 3D avec **Godot 4.8** (Bloomfall, La Grotte aux marées : image `ceep3/godot:4.8`, mode d'emploi
+  `~/outils/godot/LISEZMOI.md` sur le serveur).
+- **Le PC chauffe.** Essais lourds (exports Godot, navigateurs) : un à la fois, avec `--cpus 4` pour Docker.
+- **Le serveur s'éteint la nuit** (de 2 h 30 à 12 h 30, heure de Paris) : rien ne doit dépendre d'une tâche à ces
+  heures-là.
+- **Avant de pousser sur une pull request, vérifier qu'elle n'est pas déjà fusionnée.**
+
+## Carnets d'astuces
+
+Chaque fiche de rôle se termine par un carnet : les pièges déjà rencontrés et les bonnes méthodes. Quand un rôle
+perd du temps sur quelque chose qui resservira, il ajoute **une ligne** à son carnet (dans le même commit que son
+travail). Un carnet reste court : 15 lignes au plus ; au-delà, on fusionne ou on retire ce qui ne sert plus.
+Jamais de secret, de mot de passe ni de détail privé dans un carnet (le dépôt est public).
 
 Le studio s'occupe aussi des **applications** du patron humain (voir le catalogue) : mêmes règles, même circuit.
 

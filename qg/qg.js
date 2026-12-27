@@ -67,11 +67,17 @@ let pauseJusqua = 0;
 async function github(chemin) {
   const cle = 'gh:' + chemin;
   const cache = stocker.lire(cle);
+  if (cache?.prive && Date.now() - cache.prive < 86400000) { const e = new Error('privé'); e.prive = true; throw e; }
   if (Date.now() < pauseJusqua) return cache?.corps ?? null;
   const entetes = { Accept: 'application/vnd.github+json' };
   if (cache?.etag) entetes['If-None-Match'] = cache.etag;
   const rep = await fetch('https://api.github.com' + chemin, { headers: entetes });
   if (rep.status === 304) return cache.corps;
+  // Dépôt privé (ou renommé) : l'API publique répond 404. Ce n'est pas une panne, on le passe sans rien afficher.
+  if (rep.status === 404) {
+    stocker.ecrire(cle, { prive: Date.now() }); // on ne redemande qu'une fois par jour
+    const e = new Error('privé'); e.prive = true; throw e;
+  }
   if (rep.status === 403 || rep.status === 429) {
     const reset = +rep.headers.get('x-ratelimit-reset') * 1000;
     pauseJusqua = reset > Date.now() ? reset : Date.now() + 10 * 60000;
@@ -116,7 +122,7 @@ async function chargerDirect() {
     try {
       const liste = await github(`/repos/${COMPTE}/${d}/commits?per_page=20`);
       for (const c of liste || []) commits.push(analyserCommit(d, c));
-    } catch (e) { erreur = e.message; }
+    } catch (e) { if (!e.prive) erreur = e.message; }
   }
   try {
     etat.issues = (await github(`/repos/${COMPTE}/${DEPOT_STUDIO}/issues?state=all&per_page=50`)) || [];
@@ -395,8 +401,14 @@ function construireCalque() {
     calque.append(el('a', {
       class: 'borne', href: pr.lien, target: '_blank', rel: 'noopener', title: `Ouvrir ${pr.nom}`,
       style: `left:${pct(s.x + 14 + i * 22, W)};top:${pct(s.y + 72 + (i % 2) * 8, H)}`,
-    }, pr.nom.split(/[ :]/)[0]));
+    }, nomCourt(pr.nom)));
   });
+}
+
+// « La Tablée » → « Tablée », « Survival Games : L'Arène » → « Survival » : un mot qui tient sur la borne.
+function nomCourt(nom) {
+  const mots = nom.split(/[ :]+/).filter(Boolean);
+  return (/^(la|le|les)$/i.test(mots[0]) && mots[1] ? mots[1] : mots[0]) || nom;
 }
 
 function ouvrirFiche(role) {
@@ -429,7 +441,7 @@ function rendreEquipeTexte() {
 function normaliserStatut(s) {
   const t = (s || '').toLowerCase();
   if (/refus/.test(t)) return 'refuse';
-  if (/termin|fini|fait/.test(t)) return 'fini';
+  if (/termin|fini|fait|réalis|realis/.test(t)) return 'fini';
   if (/en cours/.test(t)) return 'cours';
   if (/valid/.test(t)) return 'valide';
   return 'attente';

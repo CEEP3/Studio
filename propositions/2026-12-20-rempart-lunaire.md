@@ -1,4 +1,4 @@
-Statut : validé
+Statut : en cours (lots 1 à 3 en ligne le 20/12/2026, PR n°1 à n°4 ; reste le lot 4 : héroïque, Survie, classements) ; validé
 
 ## Rempart lunaire : défendre une base sur la Lune, couloir par couloir
 **Jeu :** nouveau jeu   **Proposé par :** patron humain (rédigé par le patron IA)

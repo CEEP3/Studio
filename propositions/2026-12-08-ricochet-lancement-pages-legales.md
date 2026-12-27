@@ -1,4 +1,4 @@
-Statut : brouillons (annexe du dossier `2026-12-08-ricochet-lancement.md`), à adapter selon les décisions du patron humain
+Statut : réalisé (pages légales en ligne dans `infos.html`, PR ricochet n°6 du 8/12/2026)
 
 # Ricochet : brouillons des pages obligatoires
 

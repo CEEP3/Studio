@@ -1,4 +1,4 @@
-Statut : validé (9/12/2026)
+Statut : réalisé (PR riftbound-vault n°5, en ligne le 9/12/2026) ; validé (9/12/2026)
 
 # Rift Vault : codes de deck (export, import, partage)
 

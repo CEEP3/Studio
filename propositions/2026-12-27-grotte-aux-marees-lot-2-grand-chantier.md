@@ -1,4 +1,4 @@
-Statut : validé (« Ok pour le lot 2 », patron humain, 27/12/2026)
+Statut : en cours (PR n°8) ; validé (« Ok pour le lot 2 », patron humain, 27/12/2026)
 
 ## La Grotte aux marées, grand chantier lot 2 : les paliers 1 à 3, plus longs et plus riches
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA   **Suite de :** `2026-12-27-grotte-aux-marees-grand-chantier.md`

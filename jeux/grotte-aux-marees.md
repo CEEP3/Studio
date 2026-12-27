@@ -83,3 +83,4 @@ Export Windows et web.
 - 27/12/2026 : lot 6 refusé (« vraiment un jeu comme Satisfactory »). Grand chantier validé en première personne ; lot 0 (la première personne) en pull request (PR n°6, version 0.6.0).
 - 27/12/2026 : lot 0 fusionné et en ligne (0.6.0). Lot 1 du grand chantier fusionné et en ligne (PR n°7, 0.7.0) : Grand chantier (grotte 4 fois plus grande, Grand Phare en 8 phases, Socle et jalons), moteur des grandes usines (image de 98 à 9 ms), sauvegarde compacte.
 - 27/12/2026 : lot 2 du grand chantier proposé (paliers 1 à 3, pureté, filaments Mk2-Mk3, fusionneur, étages).
+- 27/12/2026 : lot 2 du grand chantier validé, en pull request (PR n°8, version 0.8.0) : phases 2 et 3 du Grand Phare, paliers 2 et 3 (11 jalons), pureté des gisements, filaments Mk2 et Mk3 (retracer une ligne l'améliore), constructeur, fusionneur, passerelle (croisement sur une case, pas de vrais étages), poutres, rotors, cadres de nacre.

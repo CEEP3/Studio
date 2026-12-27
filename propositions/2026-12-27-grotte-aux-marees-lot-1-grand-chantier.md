@@ -1,4 +1,4 @@
-Statut : validé (« Ok pour le lot 1 », patron humain, 27/12/2026)
+Statut : réalisé (lot 1 en ligne le 27/12/2026, version 0.7.0)
 
 ## La Grotte aux marées, grand chantier lot 1 : le moteur des grandes usines et le Grand Phare
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA   **Suite de :** `2026-12-27-grotte-aux-marees-grand-chantier.md`

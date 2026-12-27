@@ -80,3 +80,4 @@ Export Windows et web.
 - 25/12/2026 : lot 4 fusionné (PR n°4) et en ligne (version 0.4.0, avec `GrotteAuxMarees.x86_64` pour Linux). Lot 5 proposé.
 - 25/12/2026 : lot 5 en pull request (PR n°5) : mini-carte, vitesse ×1 à ×3, flèche-guide, trois parties, taille du texte.
 - 27/12/2026 : lot 5 fusionné (PR n°5) et en ligne (version 0.5.0). Lot 6 (défis entre amis) proposé.
+- 27/12/2026 : lot 6 refusé (« vraiment un jeu comme Satisfactory »). Grand chantier validé en première personne ; lot 0 (la première personne) en pull request (PR n°6, version 0.6.0).

@@ -1,4 +1,4 @@
-Statut : en attente
+Statut : validé, en première personne (« Vue première personne si c'est possible », patron humain, 27/12/2026)
 
 ## La Grotte aux marées, le grand chantier : un vrai jeu d'usine de plusieurs dizaines d'heures
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA, à la demande du patron humain
@@ -28,6 +28,8 @@ mieux. Le but : 40 à 100 heures pour finir, et une partie libre ensuite.
 - Les outils des grandes usines restent : copier-coller, débits, mini-carte, vitesse, trois parties, compte en ligne.
 
 **Comment :** en lots de une ou deux sessions, chacun jouable à sa sortie :
+0. **La première personne** (choisie par le patron humain) : marcher, sauter, nager dans la grotte, construire
+   en visant (comme Satisfactory). La vue de dessus reste sur une touche, pour planifier.
 1. **Le moteur des grandes usines** : simulation plus rapide (des milliers de machines), carte découpée en zones,
    sauvegarde compacte ; le Grand Phare, les paliers et les jalons.
 2. **Paliers 1 à 3** refaits pour être plus longs, pureté des gisements, filaments Mk2 et Mk3, fusionneur, étages.

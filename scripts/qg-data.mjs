@@ -31,7 +31,7 @@ function propositions() {
     .map((f) => {
       const t = lire(`${dossier}/${f}`);
       const statut = ((t.match(/^Statut\s*:\s*(.+)$/im) || [])[1] || 'en attente').trim();
-      const titre = ((t.match(/^##\s+(.+)$/m) || [])[1] || f).trim();
+      const titre = ((t.match(/^#{1,2}\s+(.+)$/m) || [])[1] || f).trim();
       const jeu = ((t.match(/\*\*Jeu\s*:\*\*\s*([^*\n]+?)(\s{2,}|\*\*|$)/m) || [])[1] || '').trim();
       const par = ((t.match(/\*\*Propos[ée] par\s*:\*\*\s*([^\n]+)/m) || [])[1] || '').trim();
       const pourquoi = ((t.match(/\*\*Pourquoi\s*:\*\*\s*([\s\S]+?)(\n\n|\n\*\*)/m) || [])[1] || '').replace(/\s+/g, ' ').trim();

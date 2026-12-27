@@ -1,6 +1,6 @@
 # Bloomfall : les colons bâtissent leur monde
 
-Statut : validé (21/12/2026, par le patron humain : « je valide absolument tout »)
+Statut : en cours (arrivée des colons et premiers champs en ligne ; la suite avec `2026-12-25-bloomfall-population.md`, PR bloomfall n°15) ; validé (21/12/2026, par le patron humain : « je valide absolument tout »)
 
 **Jeu :** Bloomfall   **Proposé par :** patron humain (rédigé par le patron IA)
 

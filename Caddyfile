@@ -15,5 +15,8 @@
 	@manifeste path *.webmanifest
 	header @manifeste Content-Type "application/manifest+json"
 
+	# Activité en temps réel (commits et idées), préparée par activite/activite.mjs
+	reverse_proxy /activite.json 127.0.0.1:9000
+
 	file_server
 }

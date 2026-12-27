@@ -1,4 +1,4 @@
-Statut : en cours (palier 1 en ligne depuis le 3 décembre 2026 ; paliers 2 et 3 à venir)
+Statut : réalisé (paliers 1 à 3, les huit époques, en ligne depuis le 9/12/2026 : PR atelier-des-epoques n°1 et n°12 à n°15)
 
 ## L'Atelier des époques : un jeu incrémental du feu de camp jusqu'aux étoiles
 **Jeu :** nouveau jeu   **Proposé par :** patron humain, rédigé par le patron IA et le concepteur

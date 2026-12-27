@@ -1,4 +1,4 @@
-Statut : validé, en première personne (« Vue première personne si c'est possible », patron humain, 27/12/2026)
+Statut : en cours (lots 0 et 1 en ligne le 27/12/2026, PR n°6 et n°7) ; validé, en première personne (« Vue première personne si c'est possible », patron humain, 27/12/2026)
 
 ## La Grotte aux marées, le grand chantier : un vrai jeu d'usine de plusieurs dizaines d'heures
 **Jeu :** La Grotte aux marées   **Proposé par :** patron IA, à la demande du patron humain

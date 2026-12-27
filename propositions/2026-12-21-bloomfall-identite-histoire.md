@@ -1,6 +1,6 @@
 # Bloomfall : une identité à nous, une histoire et une fin
 
-Statut : validé (21/12/2026, par le patron humain : « je valide tout » ; pour Pousse : un robot utile plutôt qu’humanoïde, dessin laissé au studio)
+Statut : réalisé (dans le lot 1, PR bloomfall n°1, en ligne le 21/12/2026) ; validé (21/12/2026, par le patron humain : « je valide tout » ; pour Pousse : un robot utile plutôt qu’humanoïde, dessin laissé au studio)
 
 **Jeu :** Bloomfall   **Proposé par :** patron humain (rédigé par le patron IA)
 

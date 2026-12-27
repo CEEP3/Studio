@@ -1,4 +1,4 @@
-Statut : validé (8/12/2026, avec les choix listés dans « Décisions prises »)
+Statut : en cours (licence Wikipédia, pages légales et Cloudflare en ligne, PR ricochet n°6 et n°8 ; restent le domaine, l'appli Android et la communication) ; validé (8/12/2026, avec les choix listés dans « Décisions prises »)
 
 ## Ricochet : dossier de lancement public
 

@@ -1,4 +1,4 @@
-Statut : en cours ; validé (« Vasy », patron humain, 26/12/2026) ; partie A en ligne (1.9, 27/12/2026) ; partie B en construction
+Statut : en cours ; validé (« Vasy », patron humain, 26/12/2026) ; partie A en ligne (1.9, 27/12/2026) ; partie B construite (bloomfall, pull request n°16), en attente de son essai
 
 ## Bloomfall : une vraie gestion de population à l'arrivée des colons
 **Jeu :** Bloomfall   **Proposé par :** patron humain (« Le jeu se finit trop rapidement, vois si tu peux rajouter de la vraie

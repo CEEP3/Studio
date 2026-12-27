@@ -1,11 +1,13 @@
 // QG du studio : bureaux en pixel art animés, tableau des propositions, salle des jeux, fil d'activité et
 // boîte à idées. Sans dépendance. Les données viennent de data.json (généré à chaque mise à jour du studio)
-// et de l'API publique de GitHub (commits et issues), lue toutes les 2 minutes avec cache et ETag.
+// et de l'activité en temps réel préparée par le serveur du QG (activite.json, lue toutes les 15 secondes). Si elle
+// manque (préversion, panne), le QG lit lui-même l'API publique de GitHub toutes les 2 minutes, avec cache et ETag.
 'use strict';
 
 const COMPTE = 'CEEP3';
 const DEPOT_STUDIO = 'studio';
-const RAFRAICHIR_MS = 120000;
+const RAFRAICHIR_MS = 120000; // lecture directe de GitHub (secours)
+const DIRECT_MS = 15000; // lecture de l'activité préparée par le serveur
 const W = 384, H = 216;
 
 // ---------------------------------------------------------------- L'équipe
@@ -132,10 +134,39 @@ async function chargerDirect() {
   etat.derniereMaj = new Date();
 }
 
+// L'activité préparée par le serveur du QG : un seul fichier, tous les dépôts publics, à jour à 20 secondes près.
+let etagServeur = null;
+async function chargerServeur() {
+  const entetes = etagServeur ? { 'If-None-Match': etagServeur } : {};
+  const rep = await fetch('activite.json', { cache: 'no-store', headers: entetes });
+  if (rep.status === 304) { etat.derniereMaj = new Date(); return; }
+  if (!rep.ok) throw new Error('activité ' + rep.status);
+  const a = await rep.json();
+  const commits = [];
+  for (const [depot, liste] of Object.entries(a.commits || {})) for (const c of liste) commits.push(analyserCommit(depot, c));
+  etat.commits = commits.sort((x, y) => new Date(y.date) - new Date(x.date));
+  etat.issues = a.issues || [];
+  etat.erreur = a.erreur || null;
+  etat.derniereMaj = new Date();
+  etagServeur = rep.headers.get('etag');
+}
+
+let parServeur = true;
+let signature = '';
 async function rafraichir() {
   await chargerData();
-  await chargerDirect();
-  rendreTout();
+  try { await chargerServeur(); parServeur = true; }
+  catch { parServeur = false; await chargerDirect(); }
+  // On ne redessine que si quelque chose a changé : la page ne clignote pas toutes les 15 secondes.
+  const sig = [etat.data.genere_le, etat.erreur, etat.issues.length, ...etat.commits.slice(0, 40).map((c) => c.sha)].join('|');
+  if (sig !== signature) { signature = sig; rendreTout(); } else rendreEtatDirect();
+}
+
+let prochain = null;
+async function tourner() {
+  clearTimeout(prochain);
+  if (!document.hidden) { try { await rafraichir(); } catch { /* on réessaie au prochain tour */ } }
+  prochain = setTimeout(tourner, parServeur ? DIRECT_MS : RAFRAICHIR_MS);
 }
 
 // ---------------------------------------------------------------- Activité des rôles
@@ -557,7 +588,7 @@ $('#form-idee').addEventListener('submit', (e) => {
   const f = new FormData(e.target);
   const projet = f.get('projet');
   const cible = projet === 'nouveau-jeu' ? 'Un nouveau jeu' : projet === 'studio' ? 'Le studio' : projet;
-  const corps = `**Pour :** ${cible}\n\n${(f.get('details') || '').trim() || '_Pas de détails._'}\n\n---\n_Envoyée depuis le QG du studio. Le patron la transformera en proposition._`;
+  const corps = `**Pour :** ${cible}\n\n${(f.get('details') || '').trim() || '_Pas de détails._'}\n\n---\n_Envoyée depuis le QG du studio. Elle sera lue quand le patron humain le demandera._`;
   const url = new URL(`https://github.com/${COMPTE}/${DEPOT_STUDIO}/issues/new`);
   url.searchParams.set('title', `💡 ${f.get('titre').trim()}`);
   url.searchParams.set('body', corps);
@@ -572,7 +603,7 @@ function rendreEtatDirect() {
   n.className = 'etat-direct' + (etat.erreur ? ' erreur' : '');
   n.textContent = '';
   n.append(el('span', { class: 'point' }),
-    etat.erreur ? `Données partielles (${etat.erreur})` : `En direct · mis à jour ${ilYa(etat.derniereMaj)}`);
+    etat.erreur ? `Données partielles (${etat.erreur})` : `${parServeur ? 'En temps réel' : 'En direct'} · mis à jour ${ilYa(etat.derniereMaj)}`);
 }
 
 function rendreTout() {
@@ -588,9 +619,8 @@ function rendreTout() {
 
 async function demarrer() {
   requestAnimationFrame(boucle);
-  await rafraichir();
-  setInterval(() => { if (!document.hidden) rafraichir(); }, RAFRAICHIR_MS);
+  await tourner();
   setInterval(rendreEtatDirect, 30000);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) rafraichir(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) tourner(); });
 }
 demarrer();

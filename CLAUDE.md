@@ -47,6 +47,7 @@ de commit par son nom entre crochets (`[patron]`, `[concepteur]`, `[design]`, `[
 | `annonces/` | Les annonces Discord : chaque nouveau fichier poussé sur `main` est publié sur le serveur. |
 | `.claude/agents/` | Les rôles : patron (producteur), concepteur, design, logique, son, testeur, communication. Chaque fiche finit par un **carnet d'astuces** que le rôle complète lui-même. |
 | `docs/` | Les notices communes (compte joueur du studio…). |
+| `qg/`, `activite/` | Le QG (site animé). `activite/activite.mjs` suit en temps réel les dépôts **publics** (commits, idées) avec la clé en lecture seule du serveur (`.env` du serveur, jamais sur GitHub). |
 
 Chaque jeu a **son équipe** : les mêmes rôles, spécialisés par la fiche du jeu. Avant toute tâche sur un jeu,
 chaque rôle lit `jeux/<jeu>.md` et le README du dépôt du jeu (et `DECISIONS.md` s'il existe).
@@ -127,21 +128,12 @@ serveur, en gardant la trame des publications déjà présentes : elle ajoute `d
 **Risques :** ce qui pourrait casser, ou ce qui reste incertain.
 ```
 
-## Passage du patron (boîte à idées)
+## Boîte à idées
 
-Deux fois par jour, une tâche planifiée fait passer le patron IA :
-
-1. Lire les issues ouvertes du dépôt `CEEP3/studio` qui ont le label `idée` (ou un titre qui commence par 💡),
-   par l'API publique : `https://api.github.com/repos/CEEP3/studio/issues?state=open&labels=idée`.
-2. Ignorer celles déjà traitées : une proposition de `propositions/` contient déjà la ligne
-   `**Idée d'origine :** #<numéro>`.
-3. Pour chaque nouvelle idée, rédiger la proposition avec le modèle (en ajoutant la ligne `**Idée d'origine :**
-   #<numéro> <lien>`), dans `propositions/AAAA-MM-JJ-titre-court.md` avec `Statut : en attente`. Si l'idée est
-   impossible gratuitement ou trop floue, la rédiger quand même en le disant dans « Risques ».
-4. Un seul commit `[patron] …` pour tout le passage, poussé sur `main` : le QG l'affiche dans « À décider ».
-5. Rien de nouveau : ne rien committer.
-
-Le patron ne réalise jamais une idée lors de ce passage : il ne fait que la rédiger.
+Le patron humain donne ses idées directement dans une discussion avec Claude, qui les traite tout de suite. Les idées
+envoyées depuis le QG ou le panneau arrivent en issues `💡` dans ce dépôt : elles sont lues quand le patron humain
+le demande (« regarde la boîte à idées »), jamais par une tâche planifiée, pour ne pas user le quota pour rien.
+Elles suivent le circuit normal : proposition avec la ligne `**Idée d'origine :** #<numéro>`, puis validation.
 
 ## Revue d'un jeu
 

@@ -4,6 +4,10 @@ services:
   web:
     build: .
     restart: unless-stopped
+    # Clé GitHub en lecture seule pour l'activité en temps réel (fichier du serveur, jamais sur GitHub).
+    env_file:
+      - path: .env
+        required: false
     ports:
       - "127.0.0.1:3013:8080"
     logging:

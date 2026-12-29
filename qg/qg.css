@@ -28,6 +28,8 @@ a { color: var(--accent); }
 h1 { margin: 0; font-size: 26px; letter-spacing: .5px; }
 h1::before { content: "▣ "; color: var(--accent); }
 .sous-titre { margin: 2px 0 0; color: var(--doux); }
+.lien-vitrine { color: #f2b84b; font-weight: 600; text-decoration: none; margin-left: 6px; white-space: nowrap; }
+.lien-vitrine:hover { text-decoration: underline; }
 .etat-direct {
   font-size: 13px; color: var(--doux); background: var(--panneau); border: 1px solid var(--bord);
   padding: 6px 10px; border-radius: 999px;

@@ -53,3 +53,6 @@ Le compte lui-même (champ `pseudo`, collection `amis`, limites anti-spam) est d
 ## Limites anti-spam
 
 Par adresse : 10 connexions par minute, 30 créations par 10 secondes, 300 requêtes par 10 secondes.
+
+Par compte : après 10 mauvais mots de passe en 15 minutes, le compte refuse toute connexion pendant 15 minutes
+(réponse 429 avec un message en français à afficher tel quel). Le compteur repart à zéro après une connexion réussie.

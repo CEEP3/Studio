@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La vitrine du studio CEEP3</title>
+<meta name="description" content="Tous les jeux et applis du studio CEEP3, un par un : images, vidéos, histoire et coulisses.">
+<meta name="theme-color" content="#0b0a12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230b0a12'/%3E%3Ccircle cx='8' cy='8' r='4' fill='%23f2b84b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vitrine.css">
+</head>
+<body>
+<a class="evitement" href="#galerie">Aller aux projets</a>
+
+<header class="barre" id="barre">
+  <a class="marque" href="#haut" aria-label="Haut de la page"><span class="marque-point"></span>Studio CEEP3</a>
+  <nav aria-label="Sections">
+    <a href="#galerie">Projets</a>
+    <a href="#coulisses">Coulisses</a>
+    <a href="#chronologie">Chronologie</a>
+    <a href="../">Le QG</a>
+  </nav>
+</header>
+
+<main id="haut">
+  <section class="intro" aria-labelledby="titre-intro">
+    <canvas id="ciel" aria-hidden="true"></canvas>
+    <div class="intro-texte">
+      <p class="surtitre">La vitrine du studio</p>
+      <h1 id="titre-intro"><span class="ligne">Des jeux nés</span> <span class="ligne">dans un vieux PC.</span></h1>
+      <p class="chapo" id="chapo"></p>
+      <div class="compteurs" id="compteurs"></div>
+      <a class="bouton-descente" href="#galerie"><span>Découvrir les projets</span><span class="fleche" aria-hidden="true">↓</span></a>
+    </div>
+    <div class="defile-mosaique" aria-hidden="true"><div class="mosaique" id="mosaique"></div></div>
+  </section>
+
+  <section class="galerie" id="galerie" aria-labelledby="titre-galerie">
+    <div class="galerie-tete">
+      <h2 id="titre-galerie">Les projets</h2>
+      <div class="filtres" role="group" aria-label="Filtrer les projets" id="filtres"></div>
+    </div>
+    <div class="chapitres" id="chapitres"></div>
+  </section>
+
+  <section class="coulisses" id="coulisses" aria-labelledby="titre-coulisses">
+    <h2 id="titre-coulisses">Comment naît un jeu ici</h2>
+    <p class="sous">Un patron humain qui décide, une équipe d'IA qui fabrique, et un serveur dans le salon qui fait tout tourner. Zéro euro.</p>
+    <ol class="circuit" id="circuit"></ol>
+  </section>
+
+  <section class="chronologie" id="chronologie" aria-labelledby="titre-chrono">
+    <h2 id="titre-chrono">Décembre 2026, jour après jour</h2>
+    <p class="sous">Glisse pour remonter le temps. Touche un moment pour ouvrir le projet.</p>
+    <div class="frise-cadre"><div class="frise" id="frise"></div></div>
+  </section>
+</main>
+
+<footer class="pied">
+  <p>Studio CEEP3 · tout est servi par le serveur de la maison · images et vidéos filmées dans les vrais jeux.</p>
+  <p><a href="https://github.com/CEEP3/Studio">Le dépôt du studio</a> · <a href="../">Le QG en direct</a></p>
+</footer>
+
+<div class="fiche" id="fiche" role="dialog" aria-modal="true" aria-labelledby="fiche-titre" hidden>
+  <div class="fiche-fond"></div>
+  <div class="fiche-defile" id="fiche-defile"></div>
+  <button class="fiche-fermer" id="fiche-fermer" aria-label="Fermer la fiche (Échap)">✕</button>
+</div>
+
+<div class="visionneuse" id="visionneuse" role="dialog" aria-modal="true" aria-label="Image agrandie" hidden>
+  <button class="vis-btn vis-prec" aria-label="Image précédente">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="vis-btn vis-suiv" aria-label="Image suivante">›</button>
+  <button class="vis-fermer" aria-label="Fermer">✕</button>
+</div>
+
+<div class="curseur" id="curseur" aria-hidden="true"></div>
+<script type="module" src="vitrine.js"></script>
+</body>
+</html>

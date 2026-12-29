@@ -1,4 +1,4 @@
-Statut : proposé (attend la validation du patron humain)
+Statut : validé le 29/12/2026 (audition des voix, puis étape 1 : montagnes, taille de planète gardée) ; étapes 2 et 3 à confirmer
 
 ## Bloomfall : montagnes, lacs, rivière, grottes, et de vraies voix
 **Jeu :** Bloomfall   **Demandé par :** patron humain (29/12/2026), rédigé par le patron IA
